@@ -1,0 +1,130 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Cohere Releases Transcribe 2.0 (MarkTechPost)
+https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/
+Unsealed texts show Alice Huang's alleged role in smuggling Nvidia chips to China (Ars Technica)
+https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/
+OpenAI and Moonshot: earlier interventions against violence-related harm (OpenAI)
+https://openai.com/index/violence-interventions-in-chatgpt
+La singularidad de la IA empezó en matemáticas (YouTube)
+https://www.youtube.com/watch?v=ZIwvpS1-qUM
+
+IA para mí
+Try your Google AI Ultra plan in eligible coding agents (Google)
+https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+How Metaview hit 90% AI adoption company-wide (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company
+Running local LLMs like Qwen inside Datasette (Simon Willison)
+https://simonwillison.net/2026/Dec/9/running-local-llms/
+Quick Subtitles 4.1 adds Cohere Transcribe (Birchtree)
+https://birchtree.me/quick-subtitles-4-1-adds-cohere-transcribe/
+
+Empresas y tecnologías de Elon Musk
+Global EV sales hit a 2026 high (Electrek)
+https://electrek.co/2026/12/09/global-ev-sales-hit-a-2026-high-as-plug-in-hybrids-stumble/
+Tesla starts rolling out FSD V15.1 to employees (Not a Tesla App)
+https://www.notateslaapp.com/news/5166/tesla-starts-rolling-out-fsd-v151-to-employees-adds-support-for-other-models
+Rivian Autonomy & AI Day 2026 Recap (Not a Tesla App)
+https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more
+
+Apple
+iOS 27.3 Launches Next Week (MacRumors)
+https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/
+Apple Gives Inside Look at French iPhone Camera Sensor Lab (MacRumors)
+https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/
+Judge orders ex-Apple executive to revisit his handling of 600 files (9to5Mac)
+https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/
+
+Apps iOS y macOS
+LibreOffice downloads and donations surge (The Register)
+https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
+Nothing is better than text files (Birchtree)
+https://birchtree.me/nothing-is-better-than-text-files/
+ChatGPT y Gemini, apps más descargadas en iPhone 2026 (Hipertextual)
+https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/
+
+Side hustles
+Es aburrido, pero hará millonarios hasta a los principiantes en 2027 (YouTube, contenido promocional)
+https://www.youtube.com/watch?v=X-RG3qviNMM
+
+Inversiones
+Fed's Warsh holds hawkish line (Cointelegraph)
+https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027
+AI Productivity Gains Won't Prevent More Rate Hikes, Fed Chair Says (Decrypt)
+https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed
+Ethereum Foundation Enters 'War Mode' Against Quantum Threat (Decrypt)
+https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade
+Anthropic's elliptic curve attack could cost hundreds of millions to billions (Cointelegraph)
+https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions
+Sen. Lummis pushes crypto ETF protections amid quantum threats (The Block)
+https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120
+France bill would jail Monero and crypto-mixer users for five years (MSN)
+https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s
+
+Inversiones para mí
+Precios recogidos de Yahoo Finance y CoinGecko esta madrugada.
+
+Ciencia y Tecnología
+NASA's Mars Odyssey orbiter ends record-setting mission (Ars Technica)
+https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/
+Google will spin up quantum computer at MIT in 2028 (Ars Technica)
+https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/
+Crisis eléctrica europea del 7 de diciembre (Xataka)
+https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman
+Espuma metálica para reducir la gravedad de accidentes de tráfico (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/espuma-metalica-reducir-gravedad-accidentes-trafico.html
+
+Mejora personal
+El ejercicio se asocia con menos trastornos psiquiátricos (Psicología y Mente)
+https://psicologiaymente.com/clinica/el-ejercicio-se-asocia-con-menos-trastornos-psiquiatricos-en-un-estudio-genetico-con-medio-millon-de-personas
+Amistad entre hombres (Psicología y Mente)
+https://psicologiaymente.com/social/amistad-entre-hombres
+Ferran Torres y la terapia de mantenimiento (Psicología y Mente)
+https://psicologiaymente.com/clinica/ferran-torres-terapia-mantenimiento
+
+Aeronáutica y Espacio
+NASA's Mars Odyssey orbiter ends record-setting mission (Ars Technica)
+https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/
+SpaceX to launch classified payload for the NRO (Spaceflight Now)
+https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/
+Etiopía, primer operador internacional del dron chino Wing Loong 3 (Defensa.com)
+http://www.defensa.com/africa/etiopia-convierte-primer-operador-internacional-dron-chino-wing
+
+Simulación 3D, CAE y FEM
+COMSOL Multiphysics v2027
+https://www.comsol.com/blogs/introducing-comsol-multiphysics-v2027-system-level-modeling-and-agentic-ai-workflows
+Surface mesh in Simcenter STAR-CCM+ (Siemens)
+https://blogs.sw.siemens.com/simcenter/surface-mesh-in-simcenter-star-ccm/
+What's new in Simcenter Flotherm 2612 (Siemens)
+https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-flotherm-2612/
+What's new in Simcenter Culgi 2612 (Siemens)
+https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-culgi-2612/
+
+Fútbol (Real Madrid)
+Mbappé y las críticas (Marca)
+https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html
+Arteta felicitó al Madrid (Marca)
+https://www.marca.com/futbol/champions-league/2026/12/10/arteta-felicito-madrid-hicimos-contribuir-derrota.html
+Bellingham sobre el plan de Mourinho (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261235/bellingham-mou-planteo-plan-excelente-ejecutamos-perfeccion.html
+
+Cine y series
+TF1 en conversaciones para comprar M6 por 2.000 millones (Deadline)
+https://deadline.com/2026/12/frances-tf1-talks-buy-m6-2b-deal-1237246266/
+Videojuego de Twin Peaks (Deadline)
+https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/
+Butcher and Blackbird (Deadline)
+https://deadline.com/feature/butcher-and-blackbird-movie-news-adaptation-updates-1237246317/
+Scrubs, final de la temporada 2 (Deadline)
+https://deadline.com/2026/12/scrubs-zach-braff-season-2-finale-jd-elliot-season-3-1237241394/
+
+Política en España
+Vox apunta al Ministerio de Exteriores en plena negociación con el PP (ABC)
+https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html
+Las dos grandes exigencias de Feijóo a Sánchez (ABC)
+https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html
+Marruecos relaja la seguridad en la frontera de Ceuta (ABC)
+https://www.abc.es/espana/marruecos-relaja-vez-seguridad-frontera-ceuta-20261210011742-nt.html
+Trump, nuevos ataques contra Irán (The Objective)
+https://theobjective.com/internacional/2026-12-10/trump-nuevos-ataques-iran/

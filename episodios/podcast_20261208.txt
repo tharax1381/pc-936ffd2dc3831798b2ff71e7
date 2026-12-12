@@ -1,0 +1,139 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report (Latent Space)
+https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+AI’s cryptography scare exposed a communication problem that isn’t going away (Artificial intelligence –)
+https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI (Import AI)
+https://importai.substack.com/p/import-ai-484-semi-autonomous-ai
+OpenAI’s chief scientist: “We must establish a stopping point” (Artificial intelligence –)
+https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026 (Latent Space)
+https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/
+Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text (MarkTechPost)
+https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/
+
+IA PARA MÍ
+Sheets canvas is now available in 28 additional languages (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html
+🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches
+Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Ja (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role
+
+ELON MUSK
+Tesla Cybercab’s hidden Starlink feature is coming to riders (TESLARATI)
+https://www.teslarati.com/tesla-cybercabs-hidden-starlink-feature-is-coming-to-riders/
+House votes this week on 15-year ban on Chinese cars, even US-built ones (Electrek)
+https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/
+Tesla Doubles Miami Robotaxi Area, Now Covers Miami Beach (Not a Tesla App)
+https://www.notateslaapp.com/news/5148/tesla-doubles-miami-robotaxi-area-now-covers-miami-beach
+Half Of All Tesla EVs On The Road Were Made In China (InsideEVs)
+https://insideevs.com/news/817944/tesla-china-5-million-evs/
+Tesla expands the Austin, Texas, Robotaxi/Cybercab geofence by ~56%, highway operations co (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/06/tesla-expands-the-austin-texas-robotaxi-cybercab-geofence-by-56-highway-operations-coming-soon-says-musk/
+Elon Musk Acaba De Dar Una Gran Sorpresa Con El Cybercab (YouTube Auto Rebufo)
+https://www.youtube.com/watch?v=tAfzNfvcZzg
+
+APPLE
+Meta Brings Muse AI Agent to CarPlay (MacRumors: Mac News and R)
+https://www.macrumors.com/2026/12/07/meta-muse-carplay/
+iOS 27.3 has four exciting new features for iPhone Duo (9to5Mac)
+https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/
+The New York Times is buying Letterboxd for $330 million (9to5Mac)
+https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/
+iPadOS 27.3 Adds Apple Pencil Shortcut for Visual Intelligence (MacRumors: Mac News and R)
+https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/
+CarPlay’s growing AI app lineup now includes Muse (9to5Mac)
+https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/
+iOS 27.3 adds brand new app icon in RC for unreleased Apple app (9to5Mac)
+https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/
+
+INVERSIONES
+Trade Republic lanza una cuenta conjunta que paga el 2,53% TAE sin límite de saldo (Mercados Financieros unde)
+https://cincodias.elpais.com/mercados-financieros/2026-12-08/trade-republic-lanza-una-cuenta-conjunta-que-paga-el-253-tae-sin-limite-de-saldo.html
+Bitcoin developers detail post-quantum upgrade as industry giants pledge support for secur (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186
+Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap (Cointelegraph.com News)
+https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Bitcoin treasury firms split on strategy amid market downturn (Cointelegraph.com News)
+https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return (Decrypt)
+https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang
+Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin h (The Block)
+https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115
+
+CIENCIA Y TECNOLOGÍA
+NASA's Roman telescope opens its eyes to an infinitude of galactic wonders (Science)
+https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/
+Huawei ya tiene 100 millones de dispositivos sin Android ni iOS: ahora viene verdaderament (Xataka)
+https://www.xataka.com/empresas-y-economia/huawei-tiene-100-millones-dispositivos-android-ios-ahora-viene-verdaderamente-dificil
+China completa el diseño del CR450 tras 600.000 km de pruebas: aspira a tener el tren más  (Xataka)
+https://www.xataka.com/movilidad/china-completa-diseno-cr450-600-000-km-pruebas-aspira-a-tener-tren-rapido-mundo-servicio
+Iban a llevar agua a una aldea de Galicia y acabaron encontrando más de 3.400 monedas roma (Xataka)
+https://www.xataka.com/magnet/iban-a-llevar-agua-a-aldea-galicia-acabaron-encontrando-3-400-monedas-romanas-enterradas-hace-1-600-anos
+Stunning first images from NASA’s Roman telescope bring some astronomers to tears (Nature)
+https://www.nature.com/articles/d41586-026-03928-w
+Descubren un taller romano de joyería en Gales: así se fabricaban las fíbulas que sujetaba (Muy Interesante)
+https://muyinteresante.okdiario.com/historia/taller-joyeria-romana-gales.html
+
+MEJORA PERSONAL
+¿Por qué me cuesta disfrutar de lo bueno? Cuando tu mente apaga la alegría (Psicología y Mente)
+https://psicologiaymente.com/psicologia/por-que-me-cuesta-disfrutar-de-lo-bueno
+3 psicohábitos para superar la resaca emocional de diciembre entre Navidad y Año Nuevo (Psicología y Mente)
+https://psicologiaymente.com/psicologia/psicohabitos-superar-resaca-emocional-diciembre-entre-navidad-y-ano-nuevo
+Aplicaciones clínicas de la terapia ACT en la ansiedad y la depresión (Psicología y Mente)
+https://psicologiaymente.com/clinica/aplicaciones-clinicas-terapia-act-ansiedad-depresion
+
+AERONÁUTICA Y ESPACIO
+China Southern picks CFM to power new A320neo-family aircraft (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/china-southern-picks-cfm-to-power-new-a320neo-family-aircraft/
+Bharat Forge bid appears to win Indian AMCA prototype deal (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/bharat-forge-bid-appears-to-win-indian-amca-deal/
+US Congress reveals compromise to mandate ADS-B In by 2031 (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/us-congress-reveals-compromise-to-mandate-ads-b-in-by-2031/
+Airbus needs a record 161 deliveries in December to hit year-end target (AeroTime)
+https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target
+ALPA warns Embraer’s automated take-off system could introduce new hazards (FlightGlobal)
+https://www.flightglobal.com/safety/2026/12/alpa-warns-embraers-automated-take-off-system-could-introduce-new-hazards/
+China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft (AeroTime)
+https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft
+
+SIMULACIÓN 3D, CAE Y FEM
+Hygrothermal Effects on Composite Materials: Mechanisms, Property Loss, and Laminate Stres (CAE Assistant)
+https://caeassistant.com/blog/hygrothermal-effects-on-composite-materials/
+Simcenter Radioss 2612 – Pushing the limits of explicit simulation (Simcenter)
+https://blogs.sw.siemens.com/simcenter/simcenter-radioss-2612/
+
+FÚTBOL
+El Real Madrid, ante la remontada imposible (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/real-madrid-remontada-imposible.html
+Salen a la luz nuevos detalles del intento de secuestro a Mbappé: “Kylian estaba en una li (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/07/salen-luz-nuevos-detalles-intento-secuestro-mbappe-kylian-lista-organizaba-traves-snapchat.html
+"Si llega una oferta de 130 'kilos' por Vini, el Madrid está dispuesto a venderlo" (Real Madrid)
+https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260338/llega-oferta-130-kilo-vini-madrid-dispuesto-venderlo.html
+
+CINE Y SERIES
+Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Strea (Variety)
+https://variety.com/2026/tv/news/adam-mckay-jeffrey-epstein-series-rejected-every-studio-1236968421/
+Trump “Pretty Sure” Federal Film Tax Credit Will Pass Congress, Sooner Or Later (Deadline)
+https://deadline.com/2026/12/trump-federal-film-tax-credit-will-pass-1237243735/
+How ‘Coyote Vs. Acme’ Prevailed Against Warner Bros Axing & Merger With Golden Globe Nomin (Deadline)
+https://deadline.com/2026/12/coyote-vs-acme-golden-globe-nomination-1237243018/
+
+POLÍTICA EN ESPAÑA
+Guerra en tres frentes en el agrio traspaso de Sánchez a Feijóo: indulto al fiscal, revisi (El Español)
+https://www.elespanol.com/espana/politica/20261208/guerra-frentes-agrio-traspaso-sanchez-feijoo-indulto-fiscal-revision-electoral-cuentas-publicas/1003744486665_0.html
+El PSOE gana el voto CERA en al menos 42 circunscripciones tras haber vencido sólo en 11 e (El Español)
+https://www.elespanol.com/espana/politica/20261208/psoe-gana-voto-cera-circunscripciones-vencido-solo-pp-baja/1003744486652_0.html
+PP y Vox reformarán la Ley Electoral si la comisión de investigación detecta trampas en el (El Español)
+https://www.elespanol.com/espana/politica/20261208/pp-vox-reformaran-ley-electoral-comision-investigacion-detecta-trampas-voto-cera-melilla/1003744486628_0.html
+PP y PSOE chocan por el traspaso de poderes al intentar Feijóo evitar el indulto a García  (20MINUTOS.ES)
+https://www.20minutos.es/nacional/pp-psoe-chocan-por-traspaso-poderes-intentar-feijoo-evitar-indulto-garcia-ortiz_7070582_0.html
+Malestar del PP con Moncloa por enfangar el traspaso de poderes: «No se les puede pedir un (RSS de noticias de espana)
+https://www.abc.es/espana/malestar-pp-moncloa-enfagar-traspaso-poderes-puede-20261208013521-nt.html
+Desestimado un recurso de Vox contra el escrutinio del voto CERA en La Coruña: «Respetó a  (España)
+https://www.eldebate.com/espana/galicia/20261207/desestimado-recurso-vox-contra-escrutinio-voto-cera-coruna-respeto-rajatabla-sistema_489467.html
+
+Otras: Side hustles y Apps (búsquedas web: dev.to, dreamhost, mercor). Precios: Yahoo Finance y CoinGecko.

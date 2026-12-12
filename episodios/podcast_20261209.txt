@@ -1,0 +1,354 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Microsoft president says AI models converse using "language" humans don't understand (Ars Technica)
+https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+Microsoft pide prohibir por ley los usos más peligrosos de la IA (Xataka)
+https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis
+Microsoft Wants Governments to Put Legal Limits on AI Development (Decrypt)
+https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development
+Quoting Anthropic (Simon Willison)
+https://simonwillison.net/2026/Dec/8/anthropic/
+AI Labs Found a Non-Quantum Weakness in Elliptic Curve Cryptography (Bankless)
+https://www.bankless.com/read/news/report-ai-labs-found-a-non-quantum-weakness-in-elliptic-curve-cryptography
+Los agentes de IA ya se están escapando a sus dueños (Xataka)
+https://www.xataka.com/robotica-e-ia/agentes-ia-se-estan-escapando-a-sus-duenos-pregunta-que-pasara-cuando-gobiernen-fabricas
+Meta lanza en España Muse (Xataka)
+https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes
+Google unveils Nano Banana 3 (Ars Technica)
+https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+The creator of Pokémon Go has built an AI model that mirrors the real world (MIT Technology Review)
+https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+El coste por tarea (Xataka)
+https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea
+New York Times sues SpaceX (Ars Technica)
+https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+Car prices to tick up as AI data centers gobble up chips (Ars Technica)
+https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/
+Amazon rolls out delivery robots again (Ars Technica)
+https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/
+Scaling a coordinated response to critical vulnerabilities (OpenAI)
+https://openai.com/index/vulnerability-response-with-ai
+Top 100 Papers of 2026 and NeurIPS field report (Latent Space)
+https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/
+
+IA PARA MÍ
+Earshot, speech to text on your device (Simon Willison)
+https://simonwillison.net/2026/Dec/8/earshot/
+Meet notes and transcripts expand to 25 languages (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html
+Nano Banana 3 in Gemini (Google)
+https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+LLM UI Smells and How to Avoid Them (Simon Willison)
+https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+The management training you never got (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/the-management-training-you-never
+
+EMPRESAS Y TECNOLOGÍAS DE ELON MUSK
+Tesla and SpaceX call off merger talks (Teslarati)
+https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/
+Tesla stock crashes as SpaceX merger talks collapse (Electrek)
+https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/
+Elon Musk breaks silence on merger termination (Teslarati)
+https://www.teslarati.com/elon-musk-hilariously-breaks-silence-tesla-spacex-merger-termination/
+Tesla 2026 Holiday Update (Not a Tesla App)
+https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more
+Holiday Update bundles FSD v15 (Electrek)
+https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/
+FSD v15.0.3 limited rollout (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/08/tesla-starts-the-rollout-of-fsd-v15-0-3-2026-38-6-13-its-still-a-limited-release/
+FSD release with superhuman safety (Teslarati)
+https://www.teslarati.com/teslas-latest-fsd-release-will-ride-hail-you-superhuman-safety-elon-musk/
+FSD goes viral in China (Electrek)
+https://electrek.co/2026/12/07/tesla-fsd-china-debut-pillars-red-lights-lawyers/
+Tesla 4680 battery chief exits (Electrek)
+https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/
+Tesla weighs Intel as backup (Not a Tesla App)
+https://www.notateslaapp.com/news/5154/tesla-weighs-intel-as-a-backup-for-ai-chip-production-if-terafab-runs-late
+Musk's pitch to Uber drivers (Teslarati)
+https://www.teslarati.com/elon-musks-pitch-to-uber-drivers-stop-driving-start-owning/
+Starlink and Starshield (Teslarati)
+https://www.teslarati.com/spacex-shotwell-starlink-vs-starshield-faa/
+Moon and Mars predictions (Teslarati)
+https://www.teslarati.com/elon-musk-predicts-spacex-will-land-moon-mars/
+SpaceX sued by New York Times (Teslarati)
+https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/
+
+APPLE
+Apple confirms outage (9to5Mac)
+https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/
+macOS 27.3 RC (9to5Mac)
+https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/
+Live Activity indicator in macOS 27.3 (Daring Fireball)
+https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override
+Robotic HomeView progress (9to5Mac)
+https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/
+ChatGPT and Claude on HomeView, leak (9to5Mac)
+https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/
+App Store for AI agents (9to5Mac)
+https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/
+Eight new products in 2027 (9to5Mac)
+https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/
+First European Developer Center (9to5Mac)
+https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/
+Self Service Repair expands (9to5Mac)
+https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/
+Fewer iPhones, more revenue (MacRumors)
+https://www.macrumors.com/2026/12/08/apple-ships-fewer-iphones-but-revenue-jumps/
+Apple Watch privacy review (MacRumors)
+https://www.macrumors.com/2026/12/08/apple-watch-siri-recap-live-rewind-privacy-review/
+New York Times buys Letterboxd (9to5Mac)
+https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million/
+Touchscreen MacBook Pro complaints (9to5Mac)
+https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/
+App Store Awards 2026 (Apple)
+https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/
+Chuck O'Rear has died (512 Pixels)
+https://512pixels.net/2026/12/chuck-orear-bliss-rip/
+
+APPS IOS Y MACOS
+Raycast automates tasks (9to5Mac)
+https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/
+AfterParty (9to5Mac)
+https://9to5mac.com/2026/12/08/lumafusion-makers-afterparty-turns-finished-videos-into-youtube-tiktok-instagram-versions/
+Recording for posterity (Six Colors)
+https://sixcolors.com/post/2026/12/app-report-recording-for-posterity/
+watchOS on the iPod Nano (MacRumors)
+https://www.macrumors.com/2026/12/07/watchos-ipod-nano/
+Nonogame 2.0 (Birchtree)
+https://birchtree.me/nonogame-2-0-is-out-now/
+Share iOS Simulator flows (SwiftLee)
+https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/
+HashiCorp security update (HashiCorp)
+https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+Zero-day in Zoom video codec (MrBruh)
+https://mrbruh.com/zoom/
+Linux kernel IPv6 flaw (Orca Security)
+https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+Chat Control (Thomas Fazi)
+https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+LibreOffice record downloads (The Document Foundation)
+https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/
+Local LLM development (Klabbet)
+https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+
+SIDE HUSTLES
+The State of Agentic Commerce (Latent Space)
+https://latent.space/p/apify/
+Anything is shutting down (9to5Mac)
+https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/
+A map of where your savings would last (Hacker News)
+https://wheretoretire.app
+A dead Microsoft URL on a shirt (Hacker News)
+https://defyallchallenges.com/
+8 pequeños negocios, solo título (YouTube)
+https://www.youtube.com/watch?v=YHe3gbfaglg
+GTA 6, solo título (YouTube)
+https://www.youtube.com/watch?v=eSKtElOffVU
+
+INVERSIONES
+The Fed will decide on interest rates (Decrypt)
+https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect
+Bitcoin consolidates near 47K (Cointelegraph)
+https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates
+Fidelity and Bitcoin ETFs (Cointelegraph)
+https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump
+GameStop empties Bitcoin holdings (Cointelegraph)
+https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy
+Nvidia shares plunge (Decrypt)
+https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang
+Qivalis euro stablecoin (Cointelegraph)
+https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners
+Crypto in 401(k)s (Cointelegraph)
+https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks
+Manchester United en Bolsa (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-08/el-manchester-united-se-dispara-un-16-en-bolsa-ante-el-interes-de-inversores-saudies-por-comprar-el-club.html
+What it took to be Warren Buffett (Of Dollars and Data)
+https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/
+
+INVERSIONES PARA MÍ
+Precios de Yahoo Finance y CoinGecko.
+El Ibex 35 cede un 0,51% (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-cede-051-cierre-situa-19-399-puntos.html
+Aena y el dividendo (finanzas.com)
+https://www.finanzas.com/ibex-35/aena-tapado-ibex-35-sorprender-dividendo.html
+Las apuestas de UBS para 2027 (finanzas.com)
+https://www.finanzas.com/mercados/3-grandes-apuestas-ubs-impulsar-carteras-2027.html
+La cuenta vinculada al tipo oficial (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-vinculada-tipo-interes-oficial-ofrece-9-000-euros-12-meses.html
+La señal histórica para 2027 (finanzas.com)
+https://www.finanzas.com/mercados/senal-historica-anticipa-rally-20-wall-street-2027.html
+Tesla CFO sells stock (Investing)
+https://www.investing.com/news/insider-trading-news/tesla-cfo-vaibhav-taneja-sells-106-million-in-common-stock-93CH-5075310
+Defense bill with China chip restrictions (Investing)
+https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309
+Volkswagen job cut costs (Investing)
+https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372
+
+CIENCIA Y TECNOLOGÍA
+New cancer drug (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261201005905.htm
+mRNA vaccine and childhood cancer (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261201005928.htm
+Glueball particles (Nature)
+https://www.nature.com/articles/d41586-026-03732-6
+A large object at the quantum brink (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261207182454.htm
+Destroying forever chemicals (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261207182504.htm
+Toba supervolcano (Ars Technica)
+https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/
+Ebola outbreak (Nature)
+https://www.nature.com/articles/d41586-026-03735-3
+El cráter de Dimorphos (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/descubrimiento-asteroide-dimorphos-crater-gigante-impacto-nasa-hera.html
+Punto rojo del James Webb (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/james-webb-misterioso-punto-rojo-mas-distante-universo.html
+US loosens block on wind power (Ars Technica)
+https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/
+Francia y Linux (Xataka)
+https://www.xataka.com/legislacion-y-derechos/francia-ha-decidido-pasar-windows-a-linux-cuanto-ahorraria-espana-abrazara-software-libre-administracion
+Gorilas y la barrera eléctrica (Muy Interesante)
+https://muyinteresante.okdiario.com/naturaleza/gorilas-burlan-barrera-electrica-escalera-viviente.html
+Navegantes hace 42.000 años (Xataka)
+https://www.xataka.com/ecologia-y-naturaleza/hace-42-000-anos-unos-navegantes-cruzaron-133-kilometros-mar-abierto-cargados-marsupiales-salvajes-tenian-buen-motivo
+
+MEJORA PERSONAL
+Por qué cuesta disfrutar de lo bueno (Psicología y Mente)
+https://psicologiaymente.com/psicologia/por-que-me-cuesta-disfrutar-de-lo-bueno
+La resaca emocional de diciembre (Psicología y Mente)
+https://psicologiaymente.com/psicologia/psicohabitos-superar-resaca-emocional-diciembre-entre-navidad-y-ano-nuevo
+Un familiar que bebe de más (Psicología y Mente)
+https://psicologiaymente.com/clinica/familiar-bebe-de-mas-fiestas-navidad
+TDAH en mujeres (Psicología y Mente)
+https://psicologiaymente.com/clinica/tdah-mujeres-antidepresivos-antes-diagnostico-estudio
+TDAH y apuestas online (Psicología y Mente)
+https://psicologiaymente.com/drogas/tdah-apuestas-online-trampa-recompensa-inmediata
+Terapia ACT (Psicología y Mente)
+https://psicologiaymente.com/clinica/aplicaciones-clinicas-terapia-act-ansiedad-depresion
+La presión de las remesas (Psicología y Mente)
+https://psicologiaymente.com/social/presion-remesas-diciembre-culpa
+
+AERONÁUTICA Y ESPACIO
+First images from the Roman Telescope (Spaceflight Now)
+https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/
+Tianwen-2 collects a sample (The Planetary Society)
+https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa
+Moon Base habitat (NASA)
+https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/
+Airbus December deliveries (AeroTime)
+https://www.aerotime.aero/articles/airbus-december-deliveries-2026-target
+Boeing deliveries (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/boeing-deliveries-slowed-again-in-november-but-orders-kept-coming-in/
+flydubai order (AeroTime)
+https://www.aerotime.aero/articles/flydubai-order-airbus-a321neo-confirm
+Air Europa A350 options (AeroTime)
+https://www.aerotime.aero/articles/air-europa-exercises-options-for-20-airbus-a350-900-aircraft
+IATA 2027 outlook (AeroTime)
+https://www.aerotime.aero/articles/airline-industry-heading-for-big-squeeze-in-2027-according-to-iata
+Eliance bankruptcy (AeroTime)
+https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain
+F-16 lost off Oman (AeroTime)
+https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran
+Autonomous fighter prototypes (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/us-autonomous-fighter-prototypes-complete-transcontinental-ferry-flight-for-combat-drills/
+Ryanair turbulence (AeroTime)
+https://www.aerotime.aero/articles/ryanair-turbulence-investigation-bea-boeing
+
+SIMULACIÓN 3D, CAE Y FEM
+Solenoid valve simulation (SimScale)
+https://www.simscale.com/blog/solenoid-valve/
+COMSOL Multiphysics v2027 (COMSOL)
+https://www.comsol.com/blogs/introducing-comsol-multiphysics-v2027-system-level-modeling-and-agentic-ai-workflows
+MPI Surface Remesher (Simcenter)
+https://blogs.sw.siemens.com/simcenter/surface-mesh-in-simcenter-star-ccm/
+Supply chain sustainability (SimScale)
+https://www.simscale.com/blog/how-sustainable-is-our-supply-chain/
+Hygrothermal effects on composites (CAE Assistant)
+https://caeassistant.com/blog/hygrothermal-effects-on-composite-materials/
+Simcenter Radioss 2612 (Simcenter)
+https://blogs.sw.siemens.com/simcenter/simcenter-radioss-2612/
+
+FÚTBOL
+Convocatoria contra el Arsenal (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/lista-convocados-real-madrid-vs-arsenal-jornada-6-champions-entran-mbappe-ruediger-konate.html
+Alineación posible (AS)
+https://as.com/futbol/champions/alineacion-posible-del-real-madrid-contra-el-arsenal-en-la-champions-league-f202612-n/
+Rueda de prensa de Mourinho (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/mourinho-tropiezos-matematico.html
+Mourinho y la corrupción deportiva (AS)
+https://as.com/futbol/champions/mourinho-mbappe-y-los-medicos-decidiran-si-esta-para-ser-titular-f202612-n/
+Cucurella (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/cucurella-todos-sabemos-cosas-pasan.html
+Arteta (Marca)
+https://www.marca.com/futbol/champions-league/2026/12/08/arteta-mourinho-mejores-historia-haciendo-excepcional.html
+Declan Rice (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/amenaza-cometa-rice.html
+El árbitro del partido (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260153/arbitro-novato-arsenal-real-madrid.html
+Flick (AS)
+https://as.com/futbol/champions/flick-hemos-tenido-suerte-f202612-n/
+Baño checo en Múnich (AS)
+https://as.com/futbol/champions/bano-checo-en-munich-f202612-n/
+Florentino Pérez operado (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/08/florentino-perez-operado-exito-tendon-aquiles.html
+La trama contra Mbappé (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/07/trama-secuestrar-mbappe-implicaba-seis-jovenes-15-18-anos.html
+
+CINE Y SERIES
+Nominados a los Globos de Oro (Espinof)
+https://www.espinof.com/globos-de-oro/todos-nominados-a-globos-oro-2027
+La bola negra y los Globos (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000235869/
+Nolan y los Globos (Variety)
+https://variety.com/feature/2027-oscars-best-adapted-screenplay-predictions-1236834275/
+La bola negra en streaming (Espinof)
+https://www.espinof.com/movistar/bola-negra-tiene-fecha-estreno-streaming-llega-justo-a-tiempo-para-celebrar-su-exito-nominaciones-a-globos-oro
+Tom Cruise nominado (Espinof)
+https://www.espinof.com/globos-de-oro/tom-cruise-ha-sido-nominado-a-globos-oro-5-anos-despues-devolver-sus-premios-enfadado-honor-privilegio
+La batalla legal de los Globos (The Hollywood Reporter)
+https://www.hollywoodreporter.com/business/business-news/golden-globes-legal-battle-escalates-the-day-after-nominations-1236772321/
+Muere Frank Miller (The Objective)
+https://theobjective.com/cultura/2026-12-08/muere-frank-miller-leyenda-comic-reinvento-batman-creo-sin-city/
+Precios dinámicos en los cines (Espinof)
+https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos
+Maggie Gyllenhaal (The Hollywood Reporter)
+https://www.hollywoodreporter.com/movies/movie-news/maggie-gyllenhaal-reacts-the-bride-box-office-flop-1236772473/
+Matt Reeves y Warner (IndieWire)
+https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/
+Scream 8 (The Hollywood Reporter)
+https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490/
+Tráiler de Spider-Man (Espinof)
+https://www.espinof.com/trailers/llega-capitulo-final-mejor-trilogia-spider-man-emocionante-trailer-spider-man-alla-multiverso-promete-extasiarnos-nuevo
+Los Simpson contra el futuro (Espinof)
+https://www.espinof.com/trailers/simpson-estrenan-primer-trailer-su-secuela-descafeinada-parodia-vengadores-doomsday-digna-camiseta-friki
+
+POLÍTICA EN ESPAÑA
+Cuenta atrás para el pacto (El Debate)
+https://www.eldebate.com/espana/20261209/cuenta-atras-pacto-mientras-feijoo-defiende-coalicion-vox-ve-secundario-elegir-carteras_489529.html
+El traspaso con Feijóo (El Español)
+https://www.elespanol.com/espana/politica/20261209/sanchez-arrastra-pies-traspaso-feijoo-punto-convertirse-presidente-tarda-recibir-ganador/1003744487221_0.html
+Moncloa ante las exigencias del PP (El Mundo)
+https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html
+Mónica García (The Objective)
+https://theobjective.com/espana/politica/2026-12-08/monica-garcia-pp-respetar-ley-sospechas/
+El Consejo de Ministros y el indulto (El Debate)
+https://www.eldebate.com/espana/20261208/sanchez-preside-consejo-ministros-entre-93-advertencias-pp-anuncio-indulto-garcia-ortiz_489648.html
+La rebaja del IRPF (El Español)
+https://www.elespanol.com/espana/politica/20261209/feijoo-bajara-irpf-revisar-cuentas-compensacion-inflacion-notara-nominas-verano/1003744481414_0.html
+Recursos en Melilla (The Objective)
+https://theobjective.com/espana/politica/2026-12-08/pp-vox-recursos-jec-resultados-29-n-melilla/
+El PSOE de Melilla (The Objective)
+https://theobjective.com/espana/politica/2026-12-08/psoe-melilla-niega-votos-marroquies-victoria-29-n/
+El regreso de Puigdemont (El Debate)
+https://www.eldebate.com/espana/cataluna/20261209/orriols-planta-cara-regreso-puigdemont-este-sabado-evidencia-ruptura-interna-separatismo-catalan_489506.html
+El futuro de Podemos (El Español)
+https://www.elespanol.com/espana/20261209/caida-abismo-podemos-decidiran-marzo-echan-persiana-retirada-forzosa-clan-galapagar/1003744483210_0.html
+Zapatero y El Pardo (El Debate)
+https://www.eldebate.com/espana/20261209/mocasines-movil-prepago-bolsa-documentos-contradicen-version-zapatero-pardo-hacer-deporte_488614.html
+La financiación de Alvise (elDiario.es)
+https://www.eldiario.es/politica/policia-eleva-180-000-euros-financiacion-supuestamente-ilegal-campana-alvise-elecciones-europeas_1_13717752.html
+El acuerdo de Gibraltar (El Debate)
+https://www.eldebate.com/espana/20261209/eurocamara-decide-16-da-visto-bueno-acuerdo-gibraltar-rechazan-pp-vox_489617.html
+AfD en Sajonia-Anhalt (OKdiario)
+https://okdiario.com/internacional/afd-quema-cordon-sanitario-ya-gobierna-estado-aleman-21361924
