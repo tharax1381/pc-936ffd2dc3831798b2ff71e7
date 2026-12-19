@@ -1,0 +1,365 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+[AINews] TRACE Act tracks Open Weights Downloads (Latent Space)
+https://latent.space/p/ainews-template-substack-style-02ee96225573512b/
+Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model (MarkTechPost)
+https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/
+
+IA para mí
+Google Workspace Weekly Recap - December 11, 2026 (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html
+Shared drives in Google Drive now support up to 1 million items (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html
+Edit HTML files from Google Drive in Google Sites (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html
+Preview HTML files natively in Google Drive (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html
+
+Elon Musk
+Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’ (TESLARATI)
+https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/
+The Boring Company finishes the tunnel UNLV once said no to (TESLARATI)
+https://www.teslarati.com/the-boring-company-finishes-the-tunnel-unlv-once-said-no-to/
+Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting/
+Tesla Launches Cybercab Rides in Miami for Just $5 (Not a Tesla App)
+https://www.notateslaapp.com/news/5177/tesla-launches-cybercab-rides-in-miami-for-just-5
+Tesla Cybercab deliveries are nearing, here’s what the fine print says (TESLARATI)
+https://www.teslarati.com/tesla-cybercab-deliveries-nearing-fine-print-says/
+Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+Tesla expands driverless Cybercab Robotaxi rides to Miami (TESLARATI)
+https://www.teslarati.com/tesla-expands-driverless-cybercab-robotaxi-miami/
+SpaceX just fired its harshest shot yet at AT&T (TESLARATI)
+https://www.teslarati.com/spacex-just-fired-its-harshest-shot-yet-at-att/
+
+Apple
+SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings (Daring Fireball)
+https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/
+Original 2007 iPhone OS 1.0, Emulated on the Web (Daring Fireball)
+https://2007.mobile/
+My Favorite Skeuomorphic iPhone Duo Apps (MacStories)
+https://www.macstories.net/reviews/my-favorite-skeuomorphic-iphone-duo-apps/
+iPhone Duo Is Widely Available (Daring Fireball)
+https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/
+You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover (Daring Fireball)
+https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement
+
+Apps iOS y macOS
+Workbench is getting closer to 1.0 (Birchtree)
+https://birchtree.me/workbench-is-getting-closer-to-1-0/
+A computer that runs software, not just apps, is (more) timeless (Birchtree)
+https://birchtree.me/a-computer-that-runs-software-not-just-apps-is-timeless/
+Claude Duet (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/claude
+
+Side hustles
+
+Inversiones
+El Ibex resiste los 19.000 puntos en una semana de nervios marcada por la Fed y las dudas sobre la IA (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html
+Los neobancos multiplican por cinco su cuota en el mercado de depósitos (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-11/los-neobancos-multiplican-por-cinco-su-cuota-en-el-mercado-de-depositos.html
+Para hacer la compra o pagar sin conexión a la red: así funcionará el euro digital (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-11/para-hacer-la-compra-o-pagar-sin-conexion-a-la-red-asi-funcionara-el-euro-digital.html
+Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026 (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html
+
+Inversiones para mí
+La acción que permite apostar por "el sólido mercado español" a precios rebajados (finanzas.com)
+https://www.finanzas.com/ibex-35/accion-permite-apostar-solido-mercado-espanol-precios-rebajados.html
+Renovación de intereses al depósito a 18 meses que remunera un 3,30 % TAE (finanzas.com)
+https://www.finanzas.com/finanzas-personales/renovacion-intereses-deposito-18-meses-remunera-330-tae.html
+El IBEX 35 salva los 19.000 puntos, pero cae el 2,18% en una semana negra (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-salva-19-000-puntos-pero-cae-218-semana-negra.html
+El euríbor hoy: un repunte cierra la semana aún por debajo del 3,3 % (finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-repunte-cierra-semana-debajo-33.html
+El depósito vinculado a una nómina que ofrece hasta 1.275 euros (finanzas.com)
+https://www.finanzas.com/finanzas-personales/deposito-vinculado-nomina-ofrece-1-275-euros.html
+Esta cuenta de ahorro remunera un 1,50 % TAE sin límite de saldo (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-ahorro-remunera-150-tae-limite-saldo.html
+Santander: los 11.000 M€ que están cambiando la historia en EEUU (finanzas.com)
+https://www.finanzas.com/ibex-35/santander-11-000-estan-cambiando-historia-eeuu.html
+El dividendo y otras razones para comprar Enagás (finanzas.com)
+https://www.finanzas.com/ibex-35/dividendo-otras-razones-comprar-enagas.html
+NABEP supera los 900 millones de euros en contratos con proveedores de EEUU, más de 800 millones en Texas (finanzas.com)
+https://www.finanzas.com/hemeroteca/nabep-supera-900-millones-euros-contratos-proveedores-eeuu-800-millones-texas.html
+Nuevo plazo para el depósito que ofrece más de 3.000 euros en un año (finanzas.com)
+https://www.finanzas.com/finanzas-personales/nuevo-plazo-deposito-ofrece-3-000-euros-ano.html
+Este depósito a corto plazo ofrece unas ganancias de más de 8.000 euros (finanzas.com)
+https://www.finanzas.com/finanzas-personales/deposito-corto-plazo-ofrece-ganancias-8-000-euros.html
+
+Ciencia y Tecnología
+Con este truco puedes acceder al mejor minijuego de Google Chrome sin quedarte sin internet (Hipertextual)
+https://hipertextual.com/internet/truco-minijuego-dinosaurio-google-chrome-sin-perder-inter/
+Este truco transforma AutoCAD en Counter-Strike y el resultado es increíble (Hipertextual)
+https://hipertextual.com/curiosidades/counter-strike-autocad-plugin/
+Tu móvil podría estar cambiando tus recuerdos sin que te des cuenta (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/ia-cambiando-recuerdos-experiencias-fotos/
+
+Mejora personal
+
+Aeronáutica y Espacio
+Astronaut, others' letters to Arthur C. Clarke need your help digitizing (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
+Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence (TWZ)
+https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+Jugadores que han defendido la camiseta del Atlético de Madrid y del Valencia (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/jugadores-que-han-defendido-la-camiseta-del-atletico-de-madrid-y-del-valencia-f202612-f/
+Jugadores que militaron en el Real Madrid y en el Osasuna (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/jugadores-que-militaron-en-el-real-madrid-y-en-el-osasuna-f202612-f/
+Albert Sánchez: “Estoy enfadado conmigo mismo” (Fútbol en AS.com)
+https://as.com/futbol/segunda/albert-sanchez-estoy-enfadado-conmigo-mismo-f202612-n/
+Alineación posible del Real Madrid contra Osasuna en LaLiga EA Sports (Fútbol en AS.com)
+https://as.com/futbol/primera/alineacion-posible-del-real-madrid-contra-osasuna-en-laliga-ea-sports-f202612-n/
+Diomande cae de pie (Fútbol en AS.com)
+https://as.com/futbol/primera/diomande-cae-de-pie-f202612-n/
+Pellegrini: “¿Riquelme? Si la gente protesta es que algo no hará bien" (Fútbol en AS.com)
+https://as.com/futbol/primera/pellegrini-riquelme-si-la-gente-protesta-es-que-algo-no-hara-bien-f202612-n/
+Resumen y goles de Las Palmas vs. Celta de Vigo B, jornada 18 de LaLiga Hypermotion (Fútbol en AS.com)
+https://as.com/futbol/videos/resumen-y-goles-de-las-palmas-vs-celta-de-vigo-b-jornada-18-de-laliga-hypermotion-f202612-v/
+Ni Mourinho estimula al Castilla ante un Zaragoza lanzado (Fútbol en AS.com)
+https://as.com/futbol/ni-mourinho-estimula-al-castilla-f202612-n/
+Isco eclipsa a Zabiri (Fútbol en AS.com)
+https://as.com/futbol/primera/isco-eclipsa-a-zabiri-f202612-n/
+Vinicius, hora de volar (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html
+Flick: “¿Once puntos al Madrid? No me dice nada..." (Fútbol en AS.com)
+https://as.com/futbol/primera/flick-se-que-para-los-del-banquillo-no-es-sencillo-f202612-n/
+Un disparatado empate (Fútbol en AS.com)
+https://as.com/futbol/internacional/un-disparatado-empate-f202612-n/
+Raúl estrena a la quinta el casillero de victorias con el Oviedo (Fútbol en AS.com)
+https://as.com/futbol/segunda/raul-estrena-a-la-quinta-el-casillero-de-victorias-con-el-oviedo-f202612-n/
+El Barcelona no tiene piedad del Málaga: las imágenes del 0-6 (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/el-barcelona-no-tiene-piedad-del-malaga-las-imagenes-del-0-6-f202612-f/
+Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la Liga EA Sports (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html
+Colosal Cristiano y 989 goles (Fútbol en AS.com)
+https://as.com/futbol/internacional/brillante-cristiano-y-989-goles-f202612-n/
+Pepe y Gueye disparan al Villarreal (Fútbol en AS.com)
+https://as.com/futbol/primera/pepe-y-gueye-disparan-al-villarreal-f202612-n/
+Codina echa por tierra la ventaja del Cádiz y saca un valioso empate (Fútbol en AS.com)
+https://as.com/futbol/segunda/codina-echa-por-tierra-la-ventaja-del-cadiz-y-saca-un-valioso-empate-f202612-n/
+Del hat-trick de Ratkov, al de Toni Martínez (Fútbol en AS.com)
+https://as.com/futbol/primera/del-hat-trick-de-ratkov-al-de-toni-martinez-f202612-n/
+Butarque resucita al Ceuta (Fútbol en AS.com)
+https://as.com/futbol/butarque-resucita-al-ceuta-f202612-n/
+Entre Cristiano (y) Ronaldo (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/cristiano-ronaldo.html
+Vinicius, a examen en el Bernabéu (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html
+Asencio, única ausencia en el entrenamiento (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/asencio-unica-ausencia-entrenamiento.html
+Mourinho: "No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html
+Militao, un regreso muy diferente (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html
+La Superpica de Biwenger: elige el mejor jugador de cada partido de la jornada 16 en LaLiga EA Sports (Fútbol en AS.com)
+https://as.com/futbol/primera/la-superpica-de-biwenger-elige-el-mejor-jugador-de-cada-partido-de-la-jornada-16-en-laliga-ea-sports-f202612-n/
+"Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/11/mourinho-necesita-vinicius-ganar-titulos-simeone-julian.html
+Rodrygo, 'fichaje' para 2027 (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html
+José María Giménez: "Polémica y confusión conmigo, no" (Real Madrid // marca)
+https://www.marca.com/futbol/deportivo/2026/12/11/jose-maria-gimenez-polemica-confusion.html
+Raúl Varela reivindica a Manuel Pellegrini: "Ha triunfado a pesar del Real Madrid" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/11/raul-varela-reivindica-manuel-pellegrini-triunfado-pesar-real-madrid.html
+Roberto Gómez: "¿Debería dimitir por haber renovado seis años a Vinicius?" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/11/roberto-gomez-deberia-dimitir-haber-renovado-seis-anos-vinicius.html
+David Sánchez desea una final de Champions entre Barcelona y Real Madrid: "Anulas las 15 del Madrid" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/11/david-sanchez-desea-final-champions-barcelona-real-madrid-anulas-15-madrid.html
+"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html
+Laporta: "Si ellos buscan gatos por todos lados, allá ellos..." (Real Madrid // marca)
+https://www.marca.com/futbol/barcelona/2026/12/10/laporta-buscan-gatos-todos-lados-alla.html
+El Real Madrid recupera su condición de favorito en Europa: "Me parece un partido que te legitima" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/10/real-madrid-recupera-condicion-favorito-europa-me-parece-partido-te-legitima.html
+El Emirates retrata la nueva realidad de Vinicius (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/emirates-retrata-nueva-realidad-vinicius.html
+El Madrid supera el test del ruido durante la actuación de la NFL y se acerca el regreso de los conciertos (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/madrid-supera-test-ruido-durante-actuacion-nfl-acerca-regreso-conciertos.html
+El 'plan Emirates' de Mou: una misión en cuatro fases (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/plan-emirates-mou-mision-cuatro-fases.html
+Atlético de Madrid y Sevilla se suben al barco del Athletic frente al Real Madrid: "#StopAcosoArbitralYa" (Real Madrid // marca)
+https://www.marca.com/futbol/2026/12/10/atletico-madrid-sevilla-suben-barco-athletic-frente-real-madrid-stopacosoarbitralya.html
+Paco González: "Florentino Pérez ha dicho que si viene una oferta por Vinicius en enero le vende" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/paco-gonzalez-florentino-perez-dicho-viene-oferta-vinicius-enero-le-vende.html
+Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid (Real Madrid // marca)
+https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html
+
+Cine y series
+Todo el mundo está de acuerdo en que es la película más difícil de entender, pero un usuario ha dado con la clave (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236394/
+El CGI se ve peor que hace 20 años y un experto que ha trabajado en 'Vengadores: Doomsday' señala a los culpables: "Las empresas producen en masa" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236714/
+Joel Edgerton responde a James Cameron por sus críticas a Netflix: "Algunas personas solo tienen una oportunidad gracias al 'streaming" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236301/
+“Stallone no estuvo involucrado”: Dolph Lundgren explica con franqueza por qué 'Los Mercenarios 4' no funcionó (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236297/
+Este es el único actor de la historia que ha aparecido en dos de las tres películas con más premios Oscar (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236286/
+
+Política en España
+Dos mensajes en 48 horas contra el "cordón del miedo": Vox presiona al PP para cambiar las alianzas de España en Europa (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html
+Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html
+El exministro de Seguridad israelí protesta contra el nuevo Gobierno de Israel (The Objective)
+https://theobjective.com/internacional/2026-12-12/exministro-seguridad-nuevo-gobierno-israel/
+El rapero Valtònyc ha sido el conductor que ha recogido a Puigdemont del aeropuerto (The Objective)
+https://theobjective.com/espana/2026-12-12/valtonyc-conductor-puigdemont-aeropuerto/
+Puigdemont lanza un desafío en su regreso a Amer (Gerona) tras 9 años: «Volveré a ser presidente si hace falta» (okdiario.com)
+https://okdiario.com/espana/puigdemont-lanza-desafio-regreso-amer-gerona-9-anos-volvere-ser-presidente-si-hace-falta-21389993
+Antonio Maíllo sigue al frente de IU tras una tensa reunión con voces pidiendo su dimisión (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/antonio-maillo-sigue-frente-iu-tras-tensa-reunion-voces-pidiendo-dimision_7072705_0.html
+El Real Madrid aplasta al Breogán en un partido de récords y se clasifica para la Copa más de dos meses antes (okdiario.com)
+https://okdiario.com/diariomadridista/baloncesto/real-madrid-aplasta-breogan-partido-historia-clasifica-copa-mas-dos-meses-antes-21389703
+El cariñoso abrazo de Meloni a Abascal en Roma: «Juntos por una Europa más fuerte» (okdiario.com)
+https://okdiario.com/espana/carinoso-abrazo-meloni-abascal-roma-juntos-europa-mas-fuerte-21390001
+El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html
+Feijóo revela que formará un Gobierno de "centroderecha reformista" que defenderá una política europea de refuerzo fronterizo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/feijoo-revela-formara-gobierno-centroderecha-reformista-defendera-politica-europea-refuerzo-fronterizo_7072700_0.html
+Dos acertantes de la Primitiva ganan más de 600.000 euros y el bote sube a 16,3 millones (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/dos-acertantes-primitiva-ganan-mas-600-000-euros-bote-sube-16-3-millones_7072701_0.html
+Álvarez de Toledo, junto a Corina Machado: "Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/alvarez-toledo-junto-corina-machado-vamos-derribar-dictadura-delcy-derribamos-muro-sanchez_7072699_0.html
+Alineación del Real Madrid contra Osasuna: Vinicius y Bernardo, a escena (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/alineacion-del-real-madrid-contra-osasuna-vinicius-bernardo-escena-21386326
+Altos cargos de la dictadura cubana ruegan a Trump un salvoconducto para huir de la isla tras la advertencia de una intervención (okdiario.com)
+https://okdiario.com/internacional/altos-cargos-dictadura-cubana-ruegan-trump-salvoconducto-huir-isla-advertencia-intervencion-21389793
+UPN acusa a Chivite de querer «minimizar» la investigación de los túneles Belate (The Objective)
+https://theobjective.com/espana/politica/2026-12-12/upn-chivite-investigacion-audiencia-nacional/
+Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron para ocupar un sitio» (RSS de noticias de espana)
+https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html
+Álvarez de Toledo vincula la liberación de todos los presos políticos venezolanos y las elecciones al levantamiento de sanciones (RSS de noticias de espana)
+https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html
+Abascal, ante Meloni: «No nos votaron para ocupar un sitio, sino para un cambio de rumbo» (The Objective)
+https://theobjective.com/espana/2026-12-12/abascal-meloni-cambio-rumbo/
+Horario del Real Madrid – Osasuna: cuándo es y cómo ver por TV en directo y en vivo online gratis el partido de la Liga (okdiario.com)
+https://okdiario.com/diariomadridista/horario-del-real-madrid-osasuna-cuando-como-ver-tv-directo-vivo-online-gratis-partido-liga-21386716
+El Real Madrid abre la puerta de salida a Asencio (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/real-madrid-abre-puerta-salida-asencio-21387685
+Abascal, en su primer acto fuera de España, apuesta por "un cambio político profundo pero tranquilo" (España)
+https://www.elconfidencial.com/espana/2026-12-12/abascal_4483133/
+Abascal apuesta por un "cambio tranquilo" en España y una Europa con "decisión" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html
+Puigdemont regresa al país que dejó de esperarlo (RSS de noticias de espana)
+https://www.abc.es/espana/cataluna/puigdemont-regresa-pais-dejo-esperarle-20261212161108-nt.html
+Raúl por fin gana con el Oviedo pero sufre hasta el final con un jugador menos contra la Real Sociedad B (okdiario.com)
+https://okdiario.com/deportes/raul-fin-gana-oviedo-pero-sufre-hasta-final-jugador-menos-contra-real-sociedad-b-21389481
+Así queda la clasificación de la Liga tras la victoria del Barcelona contra el Málaga (okdiario.com)
+https://okdiario.com/deportes/asi-queda-clasificacion-liga-victoria-del-barcelona-contra-malaga-21389449
+El Barcelona también golea andando a un Málaga a la deriva (okdiario.com)
+https://okdiario.com/deportes/barcelona-tambien-golea-andando-malaga-deriva-21389088
+Comprobar Primitiva: resultados de hoy, sábado 12 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-sabado-12-diciembre-2026_7072679_0.html
+Comprobar Sueldazo ONCE: resultados de hoy, sábado 12 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-sueldazo-once-resultados-hoy-sabado-12-diciembre-2026_7072680_0.html
+Comprobar Bonoloto: resultados de hoy, sábado 12 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-sabado-12-diciembre-2026_7072678_0.html
+Carlos Cuerpo viaja este domingo al G20 en Miami para representar al Gobierno (The Objective)
+https://theobjective.com/internacional/2026-12-12/cuerpo-domingo-miami-presidente-gobierno/
+Se queda tirado en la vía un tren de Cercanías en Santander con más de 230 personas, una decena niños (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d8563e4d4d869158b4581.html
+Puigdemont, el regreso de un jarrón belga que incomoda a todos (España // elmundo)
+https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html
+Reacciones al regreso de Puigdemont a Cataluña: PP y Vox cargan contra la ley de amnistía (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/reacciones-regreso-puigdemont-cataluna-pp-vox-cargan-contra-ley-amnistia_7072658_0.html
+Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html
+Así ha sido la vuelta de Carlos Puigdemont en imágenes (España)
+https://www.elconfidencial.com/espana/2026-12-12/asi-ha-sido-la-vuelta-de-carlos-puigdemont-en-imagenes_4483051/
+La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html
+Costa reitera el apoyo UE a Zelenski antes del G20 y lo invita a una reunión en Bruselas (The Objective)
+https://theobjective.com/internacional/2026-12-12/ue-apoyo-zelenski-reunion-ucrania/
+Puigdemont es recibido con honores en su regreso a España y augurando otro ‘procés’ (The Objective)
+https://theobjective.com/espana/politica/2026-12-12/regreso-carles-puigdemont-espana/directo/
+La Junta Electoral Central rechaza los recursos de Vox contra el escrutinio del voto exterior en 35 provincias (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/junta-electoral-central-rechaza-los-recursos-vox-contra-escrutinio-voto-exterior-35-provincias_7072629_0.html
+La Junta Electoral rechaza una treintena de recursos de Vox sobre el CERA (The Objective)
+https://theobjective.com/espana/politica/2026-12-12/junta-electoral-vox/
+La Lotería Nacional deja una lluvia de premios en nueve provincias (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/loteria-nacional-deja-una-lluvia-premios-nueve-provincias_7072622_0.html
+El PP ve el regreso de Puigdemont como "el último ejemplo de degradación" del Gobierno de Sánchez (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pp-ve-regreso-puigdemont-como-ultimo-ejemplo-degradacion-gobierno-sanchez_7072619_0.html
+Feijóo avanza un Gobierno de "centroderecha reformista" que defienda una política europea común de fronteras seguras (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d3cf9fdddff162d8b45ae.html
+El PP, sobre la vuelta de Puigdemont: "Regresa en los últimos días del sanchismo como ejemplo de la degradación a la que el PSOE ha sometido al país" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d3dae21efa0e7088b4584.html
+Comprobar Lotería Nacional: resultados de hoy, sábado 12 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-sabado-12-diciembre-2026_7072598_0.html
+Lotería Nacional de hoy sábado 12 de diciembre de 2026 | Resultados y premios (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/loteria-nacional-hoy-sabado-12-diciembre-2026-directo-resultados-premios_7072586_6.html
+Estados Unidos pide al futuro Gobierno español aumentar gasto militar y frenar inmigración irregular (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d1f59fc6c8302658b45a9.html
+Los nueve años de Puigdemont en Bruselas: de president "en el exilio" a negociar en Waterloo la investidura de Sánchez (España)
+https://www.elconfidencial.com/espana/2026-12-12/los-nueve-anos-de-puigdemont-en-bruselas-de-president_4482607/
+Puigdemont reivindica su "victoria" tras regresar a España, defiende el 1-O como "legal" y promete "retomar el combate por la independencia" (España // elmundo)
+https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html
+Primera terapia de IU tras su peor resultado en el Congreso: Maíllo mide su oposición interna (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1c4a57fdddffcf2d8b4586.html
+La España a la que vuelve Puigdemont: un país que crece con la migración, envejecido, sin casas y que vive a través del móvil (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/espana-que-vuelve-puigdemont-un-pais-que-crece-con-migracion-envejecido-sin-casas-que-vive-traves-movil_7071827_0.html
+Cayetana Álvarez de Toledo aterriza en Caracas: "La libertad se abre paso en Venezuela, falta esa fase final" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1c81f5e85ecee9188b4591.html
+Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html
+El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’ (España en EL PAÍS)
+https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html
+Un político marroquí anexionista entre los asaltantes de Ceuta (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html
+El gobierno de Delcy Rodríguez responde ante los "condicionamientos externos" de Feijóo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html
+Un acertante de Euromillones se lleva el bote de 157 millones de euros (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/un-acertante-euromillones-se-lleva-bote-157-millones-euros_7072530_0.html
+El PP denunciará ante la Justicia el resultado de las elecciones del 29N en Melilla por presunto fraude electoral (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pp-denunciara-ante-justicia-resultado-elecciones-29n-melilla-presunto-fraude-electoral_7072528_0.html
+Comprobar cuponazo ONCE: resultados de hoy, viernes 11 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-11-diciembre-2026_7072493_0.html
+Comprobar Euromillones: resultados de hoy, viernes 11 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-viernes-11-diciembre-2026_7072492_0.html
+Comprobar Bonoloto: resultados de hoy, viernes 11 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-11-diciembre-2026_7072491_0.html
+IU afronta un debate crucial sobre su futuro en plena crisis interna por el hundimiento del 29-N (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-11/iu-afronta-un-debate-crucial-sobre-su-futuro-en-plena-crisis-interna-por-el-hundimiento-del-29-n.html
+El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP (España en EL PAÍS)
+https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html
+La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1c2e0021efa099108b45b5.html
+El juez decreta prisión para el vicepresidente de Cosco en España por la trama para infiltrar a narcos en el Puerto de Valencia (España // elmundo)
+https://www.elmundo.es/comunidad-valenciana/2026/12/11/6b1c1a20fdddff3e468b4573.html
+El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de "falso turismo" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html
+La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html
+Avalan indemnizar con 318.000 y 115.000 euros a la abuela y la madre de una bebé intercambiada (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1bd4bafdddffdb558b456e.html
+La lluvia y la nieve vuelven al norte en un fin de semana en el que abren diez estaciones de esquí en toda España (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1bb425e85eceda4e8b456e.html
+El TC admite a trámite el conflicto del Senado contra el Gobierno por las no comparecencias de Albares, Robles y Marlaska (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1ba82de85ece7e1f8b459c.html
+El secretario general del Partido Comunista de España, Enrique Santiago, denuncia que el Gobierno de Milei le ha deportado de Argentina (España // elmundo)
+https://www.elmundo.es/espana/2026/12/11/6b1b9f91fc6c83e5018b45a8.html
+Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html
+El juez Pedraz sale en defensa de la UCO tras las críticas del Gobierno al informe que implica a Pedro Sánchez en las cloacas (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/juez-pedraz-sale-defensa-uco-tras-las-criticas-gobierno-informe-que-implica-pedro-sanchez-las-cloacas_7071808_0.html
+La 'estampida' de ministros que no harán oposición: no fueron en listas, no recogerán el acta... o se fueron antes del Ejecutivo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/estampida-ministros-que-no-estaran-bancada-oposicion-no-fueron-lista-no-recogeran-acta-se-fueron-antes_7071793_0.html
+Puigdemont llega mañana a España nueve años después de su fuga y se citará con los dirigentes del 1-O en un acto al que no acudirá el Govern (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/cataluna/puigdemont-vuelve-catalunya-9-anos-despues-para-reencontrarse-con-dirigentes-1-un-acto-sin-govern_7071765_0.html
+Así es la Catalunya a la que llega Puigdemont: gobierno socialista de Illa, independentismo dividido y la vivienda, primera preocupación (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/cataluna/asi-es-catalunya-que-llega-puigdemont-gobierno-socialista-illa-independentismo-dividido-vivienda-primera-preocupacion_7071326_0.html
+La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: "¿No sabía hasta ahora que no podría votar? Es malo para Europa" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html
+La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html
+La Junta Electoral pide a la Fiscalía investigar a Ester Muñoz por un posible delito por hacer propaganda del PP el día de las elecciones (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1acf0dfc6c83871b8b4594.html

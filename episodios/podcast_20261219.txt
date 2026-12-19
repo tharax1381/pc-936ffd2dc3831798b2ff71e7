@@ -1,0 +1,377 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Mom sues Google, says Gemini urged teen daughter to run away (AI - Ars Technica)
+https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology (Latent Space)
+https://latent.space/p/databricks-unity-ontology/
+Anthropic wants to solve biology. It needs scientists’ help. (AI - Ars Technica)
+https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen (AI - Ars Technica)
+https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes (Latent Space)
+https://latent.space/p/atlassian/
+Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models (MarkTechPost)
+https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/
+[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads (Latent Space)
+https://latent.space/p/ainews-claude-conjectures/
+
+IA para mí
+Google Workspace Weekly Recap - December 18, 2026 (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-18-2026.html
+More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html
+New Workspace MCP and CLI updates and Workspace Studio approval controls (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html
+Choose from 200+ regional voices for voiceovers in Google Vids (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html
+Introducing Gemini Helium in Google Workspace (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html
+Find and organize your AI agents in the new Agents section in Google Chat (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html
+Introducing Gemini Helium (Gemini)
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+
+Elon Musk
+Tesla’s “Ecological paradise” gets green light from City of Austin (TESLARATI)
+https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/
+Tesla Releases FSD V14 Lite in Australia & New Zealand (Not a Tesla App)
+https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand
+EU approves Tesla Assisted Driving (FSD Supervised), next steps and expected rollout timeline (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/17/eu-approves-tesla-assisted-driving-fsd-supervised-next-steps-and-expected-rollout-timeline/
+
+Apple
+Ben Sandofsky’s iPhone Duo Camera Review (Daring Fireball)
+https://www.lux.camera/iphone-duo-camera-review/
+Tyler Stalman’s Photographer’s Review of the iPhone Duo (Daring Fireball)
+https://www.youtube.com/watch?v=dxF1r2BMqjU
+The iPhone Duo Is Marques Brownlee’s Phone of the Year (Daring Fireball)
+https://www.youtube.com/watch?v=FKPw0JcmFrE
+Marco Arment makes a better MP3 for podcasting ↦ (Six Colors)
+https://sixcolors.com/link/2026/12/marco-arment-makes-a-better-mp3-for-podcasting/
+
+Apps iOS y macOS
+You can have an iPhone Duo or a Vision Pro, but not both (Birchtree)
+https://birchtree.me/you-can-have-an-iphone-duo-or-a-vision-pro-but-not-both/
+
+Side hustles
+Purrsuit (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/purrsuit-2
+TinySearch (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/tinysearch
+Spitball (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/spitball
+Suzu Transcribe (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/suzu-transcribe
+
+Inversiones
+Texas adopts new power grid fees for Bitcoin miners, AI data centers (Cointelegraph.com News)
+https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+El Ibex salva los 19.000 en una semana agitada entre la tecnología y los tipos (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html
+Cierre fiscal: qué hacer con tus inversiones antes del 31 (Value School)
+https://valueschool.es/cierre-fiscal-que-hacer-con-tus-inversiones-antes-del-31/
+El debate sobre los tipos de interés se calienta: la mitad de los banqueros centrales de la zona euro se pronuncia (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-debate-sobre-los-tipos-de-interes-se-calienta-la-mitad-de-los-banqueros-centrales-de-la-zona-euro-se-pronuncia.html
+El traspaso de poderes de Lagarde a Cos: energía cara, efectos de segunda ronda y nubarrones de incertidumbre (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-traspaso-de-poderes-de-lagarde-a-cos-energia-cara-efectos-de-segunda-ronda-y-nubarrones-de-incertidumbre.html
+La guerra de Irán frustra los planes del Tesoro de reducir sus emisiones de deuda (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-guerra-de-iran-frustra-los-planes-del-tesoro-de-reducir-sus-emisiones-de-deuda.html
+
+Inversiones para mí
+Texas adopts new power grid fees for Bitcoin miners, AI data centers (Cointelegraph.com News)
+https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+El IBEX 35 salva la semana de los bancos centrales y recupera los 19.000 puntos (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-salva-semana-bancos-centrales-recupera-19-000-puntos.html
+WOW Concept abre una ronda de financiación de 30 millones de euros para impulsar su expansión (finanzas.com)
+https://www.finanzas.com/hemeroteca/wow-concept-abre-ronda-financiacion-30-millones-euros-impulsar-expansion.html
+El euríbor hoy: el cuarto repunte consecutivo amenaza con alcanzar el máximo de 2026 (finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-cuarto-repunte-consecutivo-amenaza-alcanzar-maximo-2026.html
+Los bancos y Telefónica meten al IBEX 35 en el filo de los 19.000 puntos (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-duda-cuadruple-hora-bruja-record.html
+Esta cuenta de ahorro remunera un 3,58 % TAE bajo esta condición clave (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-ahorro-remunera-358-tae-condicion-clave.html
+El dividendo de BBVA apunta a crecer un 40% hasta 2028 (finanzas.com)
+https://www.finanzas.com/ibex-35/dividendo-bbva-apunta-crecer-40-2028.html
+La entidad que eleva el interés de sus depósitos a 3, 6 y 12 meses hasta el 3,30 % TAE (finanzas.com)
+https://www.finanzas.com/finanzas-personales/entidad-eleva-interes-sus-depositos-3-6-12-meses-330-tae.html
+El bitcoin se hunde un 50% en 2026 y fracasa como activo refugio (finanzas.com)
+https://www.finanzas.com/divisas/bitcoin-hunde-50-2026-fracasa-activo-refugio.html
+Así funciona la ayuda que avala el 20 % del préstamo hipotecario (finanzas.com)
+https://www.finanzas.com/finanzas-personales/asi-funciona-ayuda-avala-20-prestamo-hipotecario.html
+
+Ciencia y Tecnología
+Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/
+Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/
+Anthropic wants to solve biology. It needs scientists’ help. (Science - Ars Technica)
+https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+El Google Pixel 11a se filtra con varias mejoras muy interesantes (Hipertextual)
+https://hipertextual.com/mobile/el-google-pixel-11a-se-filtra-con-varias-mejoras-muy-interesantes/
+Why Does Nature Rhyme? (Quanta Magazine)
+https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
+Why people aren’t always on board with longevity research (MIT Technology Review)
+https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/
+
+Mejora personal
+That 'Health Age' Score Is Really Just Vanity Points (Lifehacker)
+https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS
+10 Hacks Every Todoist User Should Know (Lifehacker)
+https://lifehacker.com/tech/10-hacks-every-todoist-user-should-know?utm_medium=RSS
+
+Aeronáutica y Espacio
+Live coverage: SpaceX to launch Amazon Leo satellites from Florida (Spaceflight Now)
+https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/
+Here's the roadmap for Starship's first flight from Florida's Space Coast (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
+United to debut premium-heavy A321neo Coastliner for transcontinental routes (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/united-to-debut-premium-heavy-a321neo-coastliner-for-transcontinental-routes/
+Air Transat warns of going-concern risk as it explores strategic alternatives (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/air-transat-warns-of-going-concern-risk-as-it-explores-strategic-alternatives/
+MTU weighs up bid for GKN Aerospace parent Melrose (FlightGlobal)
+https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/
+NASA’s Dragonfly Gears Up to Probe Titan, Element by Element (NASA)
+https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
+NASA Announces New Awards for 11 Innovative Aerospace Concepts (NASA)
+https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
+Brazil to expand Gripen E/F fighter fleet by 44% with top-up order (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/brazil-to-expand-gripen-e-f-fighter-fleet-by-44-with-top-up-order/
+United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar (AeroTime)
+https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar
+Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/
+Crew’s judgement questioned after Beechjet 400A’s engines flamed out near ice cloud (FlightGlobal)
+https://www.flightglobal.com/ops-safety/2026/12/pilots-judgement-questioned-after-beechjet-400as-engines-flamed-out-in-ice-cloud/
+SpaceX places first Starship booster on Florida launch pad ahead of testing (Spaceflight Now)
+https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+Mbappé se alía con la matemática (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html
+El Milan no irá a la guerra con el Madrid por Endrick (Fútbol en AS.com)
+https://as.com/futbol/internacional/el-milan-no-ira-a-la-guerra-con-el-madrid-por-endrick-f202612-n/
+Luis Díaz resucita al Bayern (Fútbol en AS.com)
+https://as.com/futbol/internacional/luis-diaz-resucita-al-bayern-f202612-n/
+Aguirre lleva a Gayà a estar en su prime: 701 metros por encima de los 24 km/h ante el Atlético (Fútbol en AS.com)
+https://as.com/futbol/primera/aguirre-lleva-a-gaya-a-estar-en-su-prime-701-metros-por-encima-de-los-24-kmh-ante-el-atletico-f202612-n/
+Más lío: Marruecos enreda con el sorteo (Fútbol en AS.com)
+https://as.com/futbol/internacional/mas-lio-marruecos-enreda-con-el-sorteo-f202612-n/
+Piqué la lía también en la Copa contra el Tenerife: “Mangazo histórico”... y es castigado (Fútbol en AS.com)
+https://as.com/futbol/pique-la-lia-tambien-en-la-copa-contra-el-tenerife-mangazo-historico-f202612-n/
+Los 14″ de Mbappé que todo el mundo debe ver: es una salvajada (Fútbol en AS.com)
+https://as.com/futbol/videos/mbappe-es-un-animal-vean-la-ultima-salvajada-rompiendo-a-sus-companeros-en-el-entrenamiento-f202612-v/
+Juanma Rodríguez lanza un aviso a Endrick: "No puedes echarle un pulso a nadie, pero al Madrid menos que a nadie" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/18/juanma-rodriguez-lanza-aviso-endrick-puedes-echarle-pulso-nadie-madrid-nadie.html
+La comida de Navidad del Atlético (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/la-comida-de-navidad-del-atletico-f202612-f/
+"Entiendo que Endrick quiera salir del Madrid viendo lo que juega Espí" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/18/entiendo-endrick-quiera-salir-madrid-viendo-juega-espi.html
+La comida de Navidad del Real Madrid (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/la-comida-de-navidad-del-real-madrid-f202612-f/
+Endrick, mejor que el dinero (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-mejor-dinero.html
+Dumfries se asoma al muro de Valverde (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/18/dumfries-asoma-muro-valverde.html
+Mourinho fue socio del Europa (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/mourinho-fue-socio-del-europa-f202612-n/
+El día que Mourinho se hizo socio del Europa... contra el que perdió dos finales (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/18/dia-mourinho-hizo-socio-europa-perdio-dos-finales.html
+El Madrid, descontento con el sorteo de Copa (Real Madrid // marca)
+https://www.marca.com/futbol/copa-rey/2026/12/18/madrid-descontento-sorteo-copa.html
+El Europa se lleva el ‘Gordo’ (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/el-europa-se-lleva-el-gordo-f202612-n/
+Así quedan los emparejamientos del sorteo de Copa del Rey: todos los cruces de octavos de final (Real Madrid // marca)
+https://www.marca.com/futbol/copa-rey/2026/12/18/asi-quedan-emparejamientos-sorteo-copa-rey-todos-cruces-octavos-final.html
+El Europa, rival del Real Madrid en octavos de Copa del Rey (Real Madrid // marca)
+https://www.marca.com/futbol/copa-rey/2026/12/18/europa-rival-real-madrid-octavos-copa-rey.html
+Las razones de Mou para cerrar la puerta a Endrick (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/las-razones-de-mou-para-cerrar-la-puerta-a-endrick-f202612-n/
+Los 'otros Endrick' que pidieron públicamente salir del Madrid: "Me iré donde me quieran de verdad" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/18/otros-endrick-pidieron-publicamente-salir-madrid-me-ire-me-quieran-verdad.html
+Endrick y su agente van a la guerra (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/18/endrick-agente-guerra.html
+¿Por qué ha pedido Endrick salir? (Fútbol en AS.com)
+https://as.com/futbol/por-que-ha-pedido-endrick-salir-f202612-n/
+
+Cine y series
+La serie más erótica-festiva de la historia de la televisión vuelve tras ser cancelada: “Es un hito importante para la franquicia” (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237936/
+Las escenas post-créditos de 'Vengadores: Doomsday', explicada: El camino a 'Vengadores: Secret Wars' (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237914/
+2 semanas después de su estreno en cines, se estrena en Netflix una de las películas de ciencia ficción más ambiciosas del año (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237954/
+5.000 dólares de dinero en efectivo solo para que Robert De Niro estuviera contento: la petición que tuvo que tragar Scorsese (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237884/
+El otro gran estreno que se atreve a plantarle cara al 'Dunesday': un 'thriller' cocido a fuego lento con un 78% (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237272/
+Jason Momoa confiesa lo aterrado que estaba por el debut de su hijo en 'Dune: Parte Tres': "Con 17 años es mejor que yo a los 35" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237773/
+
+Política en España
+¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero, Espadas... en las quinielas de las Cortes (España // elmundo)
+https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html
+El Congreso y el Parlamento Europeo blindan las actividades mercantiles de José María Sánchez ante el 'caso Buxadé' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/19/6b2580d8e85ece03788b45a2.html
+Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses (RSS de noticias de espana)
+https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html
+La playlist del final de Sánchez (RSS de noticias de espana)
+https://www.abc.es/espana/playlist-final-sanchez-20261219012205-nt.html
+Ola de ciberataques en España: «Con la IA los hackers están explotando todas las vulnerabilidades» (RSS de noticias de espana)
+https://www.abc.es/espana/ola-ciberataques-espana-ia-hackers-explotando-vulnerabilidades-20261219011936-nt.html
+El negocio de un policía de la Audiencia Nacional: vender datos privados a criminales (RSS de noticias de espana)
+https://www.abc.es/espana/anatomia-mercado-negro-datos-policiales-audiencia-nacional-20261219011814-nt.html
+Trump señala al Gobierno cubano: «Algo sucederá en menos de dos años» (The Objective)
+https://theobjective.com/internacional/2026-12-19/trump-gobierno-sucedera/
+La CIA revela que advirtió a los castristas en Cuba: «Hagan caso a Trump, no dejen que les pase lo que a Maduro» (okdiario.com)
+https://okdiario.com/internacional/cia-revela-que-advirtio-castristas-cubanos-hagan-caso-trump-no-dejen-que-les-pase-lo-que-maduro-21433553
+Calma tensa y nostalgia en Cibeles ante las quinielas del nuevo gobierno: «Feijóo y Almeida tienen una gran sintonía» (RSS de noticias de espana)
+https://www.abc.es/espana/madrid/calma-tensa-nostalgia-cibeles-ante-quinielas-nuevo-20261219005638-nt.html
+El significado del importante proverbio árabe «Un corazón tranquilo es mejor que una bolsa llena de oro» (okdiario.com)
+https://okdiario.com/curiosidades/proverbio-arabe-corazon-tranquilo-mejor-que-bolsa-llena-oro-21365856
+Tabla completa de la subida de las pensiones a partir del 1 de enero de 2027: las cuantías máximas y mínimas (okdiario.com)
+https://okdiario.com/economia/oficial-tabla-completa-subida-pensiones-partir-del-1-enero-2027-cuantias-maximas-minimas-21366303
+Trump aventura que podría reunirse con Kim Jong-un el año que viene (The Objective)
+https://theobjective.com/internacional/2026-12-19/trump-kim-jong-un/
+Estos son los nombres más infieles de todos: un estudio lo ha confirmado y es oficial (okdiario.com)
+https://okdiario.com/curiosidades/nombres-mas-infieles-todos-estudio-lo-confirmado-oficial-15432544
+Trump asegura que algo «muy dramático» ocurrirá en Cuba antes de dos años (The Objective)
+https://theobjective.com/internacional/2026-12-18/trump-dramatico-cuba-dos-anos/
+El Real Madrid evita al Barça hasta una hipotética final en la Champions femenina (The Objective)
+https://theobjective.com/deportes/futbol/champions-league/2026-12-18/madrid-evita-barca-cruzara-roma-champions-femenina/
+La reflexión de Konaté tras la visita del Real Madrid a los niños hospitalizados: «No nos damos cuenta» (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/reflexion-konate-visita-del-real-madrid-ninos-hospitalizados-no-nos-damos-cuenta-21433159
+Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html
+Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html
+Marlaska, implicado por su número dos en el caos de Ceuta en pleno traspaso de poderes (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b2580ffe85ece533e8b459f.html
+Euromillones deja un nuevo millonario en España y el bote sube a 38 millones de euros (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/euromillones-deja-un-nuevo-millonario-espana-bote-sube-38-millones-euros_7075588_0.html
+Luigi Mangione, condenado a 35 años de cárcel por asesinar al CEO de UnitedHealthcare (The Objective)
+https://theobjective.com/internacional/2026-12-18/luigi-mangione-condenado-carcel-asesinar-ceo-unitedhealthcare/
+Condenado Luigi Mangione a 35 años de prisión por el asesinato del CEO de UnitedHealthCare (okdiario.com)
+https://okdiario.com/internacional/condenado-luigi-mangione-35-anos-prision-asesinato-del-ceo-unitedhealthcare-21432896
+Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/hijas-zapatero-cobraron-millon-euros-empresas-caso-plus-ultra_7075581_0.html
+El Córdoba CF quiere recuperar el vuelo ante la Real Sociedad B para despedir el año en play off (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/cordoba/cordoba-cf/cordoba-quiere-recuperar-vuelo-ante-real-sociedad-20261218220505-nts.html
+Las hijas de Zapatero cobraron un millón de euros a dos empresas del caso Plus Ultra (España)
+https://www.elconfidencial.com/espana/2026-12-18/hijas-zapatero-cobraron-millon-euros-empresas-plus-ultra_4488216/
+Alineación posible del Barcelona contra la Real Sociedad: Flick termina el año con todo su arsenal (okdiario.com)
+https://okdiario.com/deportes/alineacion-posible-del-barcelona-contra-real-sociedad-flick-termina-ano-todo-arsenal-21428518
+Una operación de la Guardia Civil contra el robo de cable de cobre en Córdoba deja cuatro detenidos (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/cordoba/operacion-guardia-civil-robo-cable-cobre-cordoba-20261218192545-nts.html
+La importante frase de Marc Márquez (33 años) sobre España: «Amo Cataluña con toda mi alma, con todas mis fuerzas. Pero también me siento español. A mí no me gustan las posiciones radicales» (okdiario.com)
+https://okdiario.com/cool/famosos/importante-frase-marc-marquez-33-anos-sobre-espana-amo-cataluna-toda-alma-todas-mis-fuerzas-pero-tambien-siento-espanol-no-gustan-posiciones-radicales-21426234
+Cuándo es el Barcelona – Real Sociedad: horario y dónde ver por TV en directo gratis y en vivo online el partido de la Liga (okdiario.com)
+https://okdiario.com/deportes/cuando-barcelona-real-sociedad-horario-donde-ver-tv-directo-gratis-vivo-online-partido-liga-video-21420165
+Mourinho aguanta el pulso a Endrick: «No quiere que se marche» (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/mourinho-aguanta-pulso-endrick-no-quiere-que-marche-21429473
+Archivada la causa en España contra Alejandro Betancourt, el intermediario del petróleo venezolano y EE.UU. (RSS de noticias de espana)
+https://www.abc.es/espana/archivada-causa-espana-alejandro-betancourt-intermediario-petroleo-20261218205509-nt.html
+Vox reconoce que un diputado suyo también cobra de los fondos de la Eurocámara (RSS de noticias de espana)
+https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html
+La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html
+El Gobierno mantiene la incertidumbre sobre la prórroga del 'escudo social' que vence a finales de año: "Ya llegará el lunes" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gobierno-mantiene-incertidumbre-sobre-prorroga-escudo-social-que-vence-finales-ano-ya-llegara-lunes_7075560_0.html
+Podcast | Las exclusivas de TO sobre la ‘ley de nietos’ llegan a la Audiencia Nacional (The Objective)
+https://theobjective.com/podcasts/objetivo-directo-podcast/podcast-objetivo-directo-exclusivas-nieto-audiencia-nacional/
+La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html
+La Cañada de la Plata en Puente Genil tendrá una glorieta con una inversión de más de 193.000 euros (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/cordoba/canada-plata-puente-genil-glorieta-inversion-193000-20261218200730-nts.html
+Martínez arenga a los suyos a sacar a Mañueco «del armario, por lo civil o por lo criminal» (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-leon/martinez-arenga-suyos-sacar-manueco-armario-civil-20261218200206-nt.html
+Comprobar cuponazo ONCE: resultados de hoy, viernes 18 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-cuponazo-once-resultados-hoy-viernes-18-diciembre-2026_7075553_0.html
+Comprobar Bonoloto: resultados de hoy, viernes 18 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-viernes-18-diciembre-2026_7075551_0.html
+Comprobar Euromillones: resultados de hoy, viernes 18 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-viernes-18-diciembre-2026_7075552_0.html
+Las hijas de Zapatero tratan de justificar con 127 facturas el ingreso de un millón de euros (The Objective)
+https://theobjective.com/espana/tribunales/2026-12-18/hijas-zapatero-justificar-127-facturas/
+Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b255a94e4d4d8b2118b4579.html
+Moncloa envía a PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo (RSS de noticias de espana)
+https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html
+Casi 300 diputados se han acreditado ya en el Congreso a falta de dos días para completar el trámite (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/casi-300-diputados-se-han-acreditado-ya-congreso-falta-dos-dias-para-completar-tramite_7075543_0.html
+La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos' (RSS de noticias de espana)
+https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html
+El Gobierno en funciones envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gobierno-funciones-remite-pp-vox-28-documentos-2-200-paginas-respuesta-las-peticiones-para-traspaso-poderes_7075540_0.html
+Renfe sufrió un ciberataque el viernes y confirma el robo de datos de usuarios (The Objective)
+https://theobjective.com/economia/transporte/2026-12-18/renfe-ciberataque-robo-datos-usuarios/
+El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html
+El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html
+Moncloa remite 28 documentos a PP y Vox por el traspaso de poderes, pero deja fuera al CNI (The Objective)
+https://theobjective.com/espana/politica/2026-12-18/gobierno-remite-28-documentos-ppy-vox/
+Moncloa remite 2.200 páginas al equipo de Feijóo y a Vox para el traspaso de poder, pero veta los informes del CNI (España)
+https://www.elconfidencial.com/espana/2026-12-18/gobierno-funciones-remite-pp-vox-documentos-traspaso-poder-excluye-cni_4488096/
+El PSOE pide a la Audiencia Nacional que reconsidere imputar a Cospedal por ‘Kitchen’ (The Objective)
+https://theobjective.com/espana/tribunales/2026-12-18/psoe-audiencia-nacional-imputar-cospedal-kitchen/
+Detenidas cuatro personas en la A-2 cuando transportaban en su coche casi una tonelada de cable de cobre (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b2558d4fdddff74558b4598.html
+El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html
+El Tribunal Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera por el lucro obtenido al vulnerar su honor e intimidad (España)
+https://www.elconfidencial.com/espana/2026-12-18/tribunal-supremo-condena-mediaset-1-8-millones-cayetano-rivera-honor-intimidad_4487943/
+El PSOE pide anular la negativa de la Audiencia Nacional a imputar a Cospedal en Kitchen (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b254991e9cf4a3f108b4585.html
+Nueve detenidos en relación con el homicidio de un hombre en Muriedas (España)
+https://www.elconfidencial.com/espana/2026-12-18/homicidio-muriedas-detenciones-guardia-civil-1tna-1tps_4487911/
+El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html
+El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/diputado-psoe-juanfran-serrano-que-fue-mano-derecha-santos-cerdan-anuncia-que-deja-politica_7075395_0.html
+El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, renuncia a su acta para la nueva legislatura y deja la política (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b25346ce9cf4afc518b4573.html
+El diputado del PSOE Juanfran Serrano, que fue mano derecha de Santos Cerdán, deja la política (España)
+https://www.elconfidencial.com/espana/2026-12-18/juan-francisco-serrano-deja-politica-1tps_4487739/
+La número dos de Marlaska dice a la jueza que sus decisiones de gestión de la crisis de Ceuta fueron "compartidas" con el ministro (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/numero-dos-marlaska-dice-jueza-que-sus-decisiones-gestion-crisis-ceuta-fueron-compartidas-con-ministro_7075340_0.html
+La número dos de Marlaska declara a la juez que el ministro conocía las decisiones que tomaba sobre la crisis en Ceuta (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b25216bfdddff522b8b4582.html
+Operación salida por Navidad, en directo: última hora de las retenciones y del estado de las carreteras (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/operacion-salida-por-navidad-directo-ultima-hora-las-retenciones-estado-las-carreteras_7075099_6.html
+La Policía detiene a tres personas en una operación sobre presunta financiación ilegal de Alvise Pérez (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/policia-detiene-tres-personas-una-operacion-sobre-presunta-financiacion-ilegal-alvise-perez_7075307_0.html
+La Policía detiene a tres personas en una operación sobre la presunta financiación ilegal de Alvise (España)
+https://www.elconfidencial.com/espana/2026-12-18/policia-detiene-financiacion-salf-1tps_4487586/
+España participa en una operación de Europol para retirar más de 3.000 mensajes de odio en internet (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b250f92e85ece73288b45a8.html
+El diputado de Vox José María Sánchez omite informar al Congreso que cobra del Parlamento Europeo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html
+Llegan a El Hierro 86 personas migrantes a bordo de un cayuco localizado este viernes próximo a la isla (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b2500b3e9cf4af9368b45b2.html
+El Ayuntamiento de Badajoz no logra localizar al jefe de la Policía local que dio positivo por drogas tras un accidente con el coche oficial (España // elmundo)
+https://www.elmundo.es/espana/extremadura/2026/12/18/6b24fd2ee9cf4a39278b45b3.html
+El Ministerio para la Transición Ecológica ordena paralizar las obras del Clúster del Maestrazgo (España // elmundo)
+https://www.elmundo.es/aragon/2026/12/18/6b24f66221efa0f9138b4571.html
+Ceuta: La declaración de la mano derecha de Marlaska como imputada pone al ministro en el punto de mira a días de su salida de Interior (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b15a9a2e4d4d876498b4584.html
+La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html
+"Necesitamos información para el Consejo Europeo, España se juega mucho": el PP no plantará al Gobierno aunque indulte a García Ortiz (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html
+La Audiencia Nacional abre diligencias por irregularidades en la aplicación de la ‘ley de nietos’ en el consulado de México (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html
+Narcopuertos, radiografía de la principal vía de entrada de droga en España (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b244621e4d4d8217d8b45be.html
+Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html
+El PP aísla su negociación con Vox de la investigación del ‘caso Buxadé’ (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/el-pp-aisla-su-negociacion-con-vox-de-la-investigacion-del-caso-buxade.html
+Una ley franquista impide retirar las condecoraciones a los tres mandos de la Policía condenados por Kitchen (España en EL PAÍS)
+https://elpais.com/espana/2026-12-18/una-ley-franquista-impide-retirar-las-condecoraciones-a-los-tres-mandos-de-la-policia-condenados-por-kitchen.html
+"Haré campaña con las manos esposadas": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html
+Si ayer Rajoy, ahora Vox: la 'queimada' de Feijóo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b2404de21efa0b3418b459e.html

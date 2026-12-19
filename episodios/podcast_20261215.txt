@@ -1,0 +1,489 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) (MarkTechPost)
+https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/
+DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls (MarkTechPost)
+https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/
+The free Gemini Agent begins rolling out in Gemini app today (AI - Ars Technica)
+https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+Doctors are getting paid $500 an hour to create AI clones of themselves (Artificial intelligence – MIT Technology)
+https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
+OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price (MarkTechPost)
+https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/
+
+IA para mí
+More control over Workspace Studio flows with per-step approvals, custom Gmail label triggers, and webhook headers (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html
+Meet the new Gemini agent, built to stay steps ahead (Gemini)
+https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+The biggest upgrade to Gemini Live yet (Gemini)
+https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+Easily view your Google Calendar in another time zone (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/easily-view-your-google-calendar-in-another-time-zone.html
+
+Elon Musk
+Tesla Tops Consumer Reports' Owner Satisfaction Rankings (Not a Tesla App)
+https://www.notateslaapp.com/news/5199/tesla-tops-consumer-reports-owner-satisfaction-rankings
+Tesla FSD V15.1.1 Reaches Model 3/Y & Cybertruck, Wide Release Soon (Not a Tesla App)
+https://www.notateslaapp.com/news/5197/tesla-rolls-out-fsd-v1511-to-model-3y-cybertruck-needs-more-time-for-wide-release
+Elon Musk says when Tesla Full Self-Driving v15.1 will release wide (TESLARATI)
+https://www.teslarati.com/elon-musk-says-when-tesla-full-self-driving-v15-1-will-release-wide/
+Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls (TESLARATI)
+https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/
+Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk (TESLARATI)
+https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk/
+Tesla (TSLA) launches Cybercab robotaxi in Miami with a $5 flat fare and a 300-car fleet (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/13/tesla-tsla-launches-cybercab-robotaxi-in-miami-with-a-5-flat-fare-and-a-300-car-fleet/
+Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing (TESLARATI)
+https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/
+Elon Musk debunks Tesla-SpaceX merger rumors: ‘Fake news’ (TESLARATI)
+https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/
+Cybercab is 10 times more profitable than the Cybertruck, Elon Musk at the 2026 Tesla Shareholder Meeting (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/12/cybercab-is-10-times-more-profitable-than-the-cybertruck-elon-musk-at-the-2026-tesla-shareholder-meeting/
+
+Apple
+Siri Recap and Live Rewind Both Delayed by Apple (512 Pixels)
+https://512pixels.net/2026/12/siri-recap-live-rewind-both-delayed-by-apple/
+(Podcast) Upgrade 650: The Function of the Bumping (Six Colors)
+https://sixcolors.com/podcast/2026/12/upgrade-650-the-function-of-the-bumping/
+Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’ (Daring Fireball)
+https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
+Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch (Daring Fireball)
+https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/
+OpenAI’s Skydive Redefines Computer Use, Again (MacStories)
+https://www.macstories.net/stories/openais-skydive-redefines-computer-use-again/
+Copilot Money: The Apple Editors’ Choice Money App, Now for Your Whole Household [Sponsor] (MacStories)
+https://www.macstories.net/sponsored/copilot-money-the-apple-editors-choice-money-app-now-for-your-whole-household-sponsor/
+Copilot Money (Daring Fireball)
+https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING
+Original 2007 iPhone OS 1.0, Emulated on the Web (Daring Fireball)
+https://2007.mobile/
+
+Apps iOS y macOS
+Scale your subscriptions with Group Purchases (Latest News - Apple Developer)
+https://developer.apple.com/news/scale-subscriptions-with-group-purchases
+Google Antigravity v2.39.0 (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/google-antigravity
+Workbench is getting closer to 1.0 (Birchtree)
+https://birchtree.me/workbench-is-getting-closer-to-1-0/
+A computer that runs software, not just apps, is (more) timeless (Birchtree)
+https://birchtree.me/a-computer-that-runs-software-not-just-apps-is-timeless/
+
+Side hustles
+Google Antigravity v2.39.0 (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/google-antigravity
+PixVerse V7 (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/pixverse
+A grounding conversation on what AI is not changing | Jeff Patton (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what
+
+Inversiones
+El Ibex sostiene los 19.000 puntos en una jornada de indecisión a la espera del BCE (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-bolsa-y-el-ibex-35.html
+España crecerá un 2% en 2027 impulsada por las bajadas de impuestos del futuro Gobierno, según Deutshe Bank (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-14/espana-crecera-un-2-en-2027-impulsada-por-las-bajadas-de-impuestos-del-futuro-gobierno-segun-deutshe-bank.html
+El Consejo de Estabilidad Financiera plantea estrechar la vigilancia sobre las operaciones en deuda de los ‘hedge funds’ (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-14/el-consejo-de-estabilidad-financiera-plantea-estrechar-la-vigilancia-sobre-las-operaciones-en-deuda-de-los-hedge-funds.html
+La Fed vuelve a subir tipos: un objetivo claro, un camino incierto (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-fed-vuelve-a-subir-tipos-un-objetivo-claro-un-camino-incierto.html
+Compañías para invertir en 2027 con el gancho del dividendo (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-13/companias-para-invertir-en-2027-con-el-gancho-del-dividendo.html
+Olivier de Berranger (LFDE): “El mejor resultado para Francia sería un presidente sin mayoría parlamentaria” (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-13/olivier-de-berranger-lfde-el-mejor-resultado-para-francia-seria-un-presidente-sin-mayoria-parlamentaria.html
+
+Inversiones para mí
+La alta joyería y la relojería encaran la Navidad en un año de crecimiento para el sector (finanzas.com)
+https://www.finanzas.com/hemeroteca/alta-joyeria-relojeria-encaran-navidad-ano-crecimiento-sector.html
+El IBEX 35 salva los 19.000 puntos antes de los resultados de Oracle (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-salva-19-000-puntos-antes-resultados-oracle.html
+El euríbor hoy: un nuevo descenso aleja la tasa del 3,3 % (finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-nuevo-descenso-aleja-tasa-33.html
+El IBEX 35 intenta levantar cabeza en la semana del BCE (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-intenta-levantar-cabeza-semana-bce.html
+La hipoteca con una financiación de hasta el 95 % que triunfa entre los menores de 45 años (finanzas.com)
+https://www.finanzas.com/finanzas-personales/hipoteca-financiacion-95-triunfa-menores-45-anos.html
+IBEX 35: del rally de Santa Claus a la pesadilla antes de Navidad (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-rally-santa-claus-pesadilla-antes-navidad.html
+Esta cuenta de ahorro remunera un 5,10 % durante el primer año (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-ahorro-remunera-510-primer-ano.html
+La acción que permite apostar por "el sólido mercado español" a precios rebajados (finanzas.com)
+https://www.finanzas.com/ibex-35/accion-permite-apostar-solido-mercado-espanol-precios-rebajados.html
+Renovación de intereses al depósito a 18 meses que remunera un 3,30 % TAE (finanzas.com)
+https://www.finanzas.com/finanzas-personales/renovacion-intereses-deposito-18-meses-remunera-330-tae.html
+
+Ciencia y Tecnología
+OpenAI presenta una IA que maneja tu Mac como si fuera una persona (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/
+Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/
+El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/
+The best science images of 2026 — Nature ’s picks (Nature)
+https://www.nature.com/articles/d41586-026-03984-2
+‘Unplug’ — the best way to resist the rise of the artificial state (Nature)
+https://www.nature.com/articles/d41586-026-04038-3
+Las mejores actuaciones del 2026 (Hipertextual)
+https://hipertextual.com/cine-television/las-mejores-actuaciones-del-2026/
+5 momentos del cine que hicieron historia en 2026 (Hipertextual)
+https://hipertextual.com/cine-television/5-momentos-del-cine-que-hicieron-historia-en-2026/
+Los 12 personajes del cine que hicieron historia en 2026 (Hipertextual)
+https://hipertextual.com/cine-television/los-12-personajes-del-cine-que-hicieron-historia-en-2026/
+Linux ya quiere conquistar el espacio: nace un sistema operativo para satélites y misiones espaciales (Hipertextual)
+https://hipertextual.com/software/space-grade-linux-distribucion-satelites-espacio/
+
+Mejora personal
+Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place (Lifehacker)
+https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS
+What Does It Take to Become a Personal Trainer (and Is It Worth It)? (Lifehacker)
+https://lifehacker.com/what-does-it-take-to-become-a-personal-trainer?utm_medium=RSS
+The Internet is Dying. Maybe That’s Okay? (Cal Newport)
+https://calnewport.com/the-internet-is-dying-maybe-thats-okay/
+
+Aeronáutica y Espacio
+Boeing to cut 835 jobs in Washington state as part of broader commercial aircraft layoffs (FlightGlobal)
+https://www.flightglobal.com/airframers/2026/12/boeing-to-cut-835-jobs-in-washington-state-as-part-of-broader-commercial-aircraft-layoffs/
+NASA Invites Media to Boeing’s Starliner Launch (NASA)
+https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/
+SpaceX's next Starship flight will shut main engines down 1 second earlier (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/
+Somali Airlines flies again after 35 years (AeroTime)
+https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi
+Stealth jets, robots and combat drones headline splashy Chinese air show (Defense News)
+https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/
+Virgin Galactic to examine potential for spaceflight operation in Abu Dhabi (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/virgin-galactic-to-examine-potential-for-spaceflight-operation-in-abu-dhabi/
+Boeing reaches 737 MAX order agreement with Uzbekistan Airways: reports (AeroTime)
+https://www.aerotime.aero/articles/boeing-737-max-order-agreement-uzbekistan-airways
+Global arms makers notch record sales | Defense Dollars (Defense News)
+https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/
+Vietnam Airlines to debut Boeing MAX 8 two years early after signing lease deal (AeroTime)
+https://www.aerotime.aero/articles/vietnam-airlines-to-debut-boeing-max-8-two-years-early-after-signing-lease-deal
+Microsoft Azure outage forces IndiGo to cancel 287 flights (AeroTime)
+https://www.aerotime.aero/articles/indigo-flight-cancellations-microsoft-azure-outage
+China shows stealth jets, copters, drones at in-your-face air show for the world (Defense News)
+https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/
+Boeing lands Sun PhuQuoc Airways 777-9 order for 20 widebody aircraft (AeroTime)
+https://www.aerotime.aero/articles/boeing-sun-phuquoc-airways-777-9-order-widebody-aircraft
+Boeing 777X faces fresh setback after GE9X engine fix fails testing (AeroTime)
+https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails
+Boeing and Uzbekistan’s My Freighter unveil plans for 777-8F order (AeroTime)
+https://www.aerotime.aero/articles/boeing-uzbekistan-my-freighter-777-8f-order
+SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing (Spaceflight Now)
+https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/
+Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy (Spaceflight Now)
+https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+Sarabia: “¿El penalti? Ahora todos diremos que debía tirarlo Roberto” (Fútbol en AS.com)
+https://as.com/futbol/primera/eder-sarabia-el-penalti-de-puado-despues-de-verlo-seguramente-todos-diremos-que-debio-tirar-roberto-f202612-n/
+Resumen y goles del Espanyol vs. Celta de Vigo, jornada 16 de LaLiga EA Sports (Fútbol en AS.com)
+https://as.com/futbol/videos/resumen-y-goles-del-espanyol-vs-celta-de-vigo-jornada-16-de-laliga-ea-sports-f202612-v/
+Puado, pesadilla antes de Navidad (Fútbol en AS.com)
+https://as.com/futbol/primera/puado-pesadilla-antes-de-navidad-f202612-n/
+Aprobados y suspensos de un Espanyol que tropieza dos veces en la misma piedra (Fútbol en AS.com)
+https://as.com/futbol/primera/aprobados-y-suspensos-de-un-espanyol-imposible-f202612-n/
+Iago Aspas, el jugador más positivo (Fútbol en AS.com)
+https://as.com/futbol/primera/iago-aspas-el-jugador-mas-positivo-f202612-n/
+Pedro: “Ojalá este año sea el de otra Champions League para el Barça” (Fútbol en AS.com)
+https://as.com/futbol/pedro-ojala-este-ano-sea-el-de-otra-champions-league-para-el-barca-f202612-n/
+Los López del Andorra encuentran petróleo en Elda (Fútbol en AS.com)
+https://as.com/futbol/segunda/los-lopez-del-andorra-encuentran-petroleo-en-elda-f202612-n/
+La afición del Espanyol ya prepara el derbi: “El día 2 de enero, culé prepárate” (Fútbol en AS.com)
+https://as.com/futbol/primera/la-aficion-del-espanyol-ya-prepara-el-derbi-el-dia-2-de-enero-cule-preparate-f202612-n/
+Mbappé, reconocido en los Premios AS del Deporte 2026 (Fútbol en AS.com)
+https://as.com/futbol/mbappe-reconocido-en-los-premios-as-del-deporte-2026-f202612-n/
+Bellingham, reconocido en los Premios AS del Deporte 2026 (Fútbol en AS.com)
+https://as.com/futbol/bellingham-reconocido-en-los-premios-as-del-deporte-2026-f202612-n/
+Carvajal, Cestero y Naasei, los castillistas elegidos por Mou para la primera sesión con vistas a la Copa (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/14/carvajal-cestero-naasei-castillistas-elegidos-mou-primera-sesion-vistas-copa.html
+Fernando Roig sentó al Villarreal en la mesa de la élite del fútbol: “Me queda por ganar una Copa” (Fútbol en AS.com)
+https://as.com/futbol/primera/fernando-roig-sento-al-villarreal-en-la-mesa-de-la-elite-del-futbol-me-queda-por-ganar-una-copa-f202612-n/
+El Real Madrid llevará a cabo el 31 de diciembre el tradicional entrenamiento a puerta abierta (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/14/real-madrid-llevara-cabo-31-diciembre-tradicional-entrenamiento-puerta-abierta.html
+El mejor Madrid del año (Fútbol en AS.com)
+https://as.com/futbol/primera/el-mejor-madrid-del-ano-f202612-n/
+Vinicius devuelve el abrazo (Fútbol en AS.com)
+https://as.com/futbol/primera/vinicius-devuelve-el-abrazo-f202612-n/
+Otra temporada sin el 'póker' más difícil del fútbol español y van... 87 años (Real Madrid // marca)
+https://www.marca.com/futbol/primera-division/2026/12/14/temporada-poker-dificil-futbol-espanol-87-anos.html
+Cuatro meses de guerra fratricida: un último desplante y una pelea (Fútbol en AS.com)
+https://as.com/futbol/primera/cuatro-meses-de-guerra-fratricida-un-ultimo-desplante-y-una-pelea-f202612-n/
+"Mourinho está refundando el Real Madrid" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/14/mourinho-refundando-real-madrid.html
+La apuesta del Madrid por Sergio Castellón empieza a explotar (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html
+Así ha cambiado el estadio Bernabéu a lo largo de 79 años (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/asi-ha-cambiado-el-estadio-bernabeu-a-lo-largo-de-79-anos-f202612-f/
+Roberto Gómez, sobre el penalti al Real Madrid: "Es un penalti político que el árbitro pita para callar bocas" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html
+David Sánchez: "Penalti para el Real Madrid no es un meme" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html
+Un partido redondo del Real Madrid (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html
+José Mourinho: "¿Ganar la Liga? El Barça es un gran equipo, y eso no tiene nada que ver con el resto" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/jose-mourinho-ganar-liga-barca-gran-equipo-ver-resto.html
+Mourinho le cierra la puerta a Thiago Pitarch: "Si viene a hablar conmigo, le digo que no" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/mourinho-le-cierra-puerta-thiago-pitarch-viene-hablar-le-digo.html
+Así fueron los cinco goles del Real Madrid ante Osasuna (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/asi-fueron-los-cinco-goles-del-real-madrid-ante-osasuna-f202612-f/
+Mou bate un récord de Guardiola de casi tres lustros (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/mou-bate-record-guardiola-tres-lustros.html
+Los debates que se podría ahorrar el Madrid (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/debates-podria-ahorrar-madrid.html
+Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempre con ese victimismo” (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/13/fernando-sanz-carga-duramente-moncayola-siempre-ese-victimismo.html
+Vinicius, un golazo con mensaje (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/vinicius-golazo-mensaje.html
+Una piña con Bernardo Silva (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/pina-bernardo-silva.html
+Moncayola: "Ya sabemos dónde estamos y los penaltis que le pitan al Madrid" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/moncayola-sabemos-penaltis-le-pitan-madrid.html
+Mbappé, 'penaltito' y gol 23 en 23 partidos (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/mbappe-penaltito-gol-23-23-partidos.html
+González Fuertes, sobre el penalti de Mbappé: "Me parece poca cosa para pitar penalti" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html
+Uno a uno del Real Madrid contra Osasuna: valoración y comentarios (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html
+Real Madrid - Osasuna: horario y dónde ver hoy en TV el partido de la jornada 16 de LaLiga EA Sports (Real Madrid // marca)
+https://www.marca.com/futbol/primera-division/2026/12/13/real-madrid-osasuna-horario-donde-ver-hoy-tv-partido-jornada-16-laliga-ea-sports.html
+La 'Superliga española', de ocho equipos, de Aperribay y Florentino (Real Madrid // marca)
+https://www.marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html
+Un extremo de Osasuna que era una bala y admiró a Bernabéu, los requetés, la radio en Pamplona... (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/13/extremo-osasuna-bala-admiro-bernabeu-requetes-radio-pamplona.html
+Vinicius, hora de volar (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-hora-volar.html
+El Zaragoza refuerza su liderato tras conquistar el Di Stéfano (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/zaragoza-refuerza-liderato-conquistar-di-stefano.html
+Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la Liga EA Sports (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html
+Vinicius, a examen en el Bernabéu (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html
+Asencio, única ausencia en el entrenamiento (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/asencio-unica-ausencia-entrenamiento.html
+Mourinho: "No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html
+
+Cine y series
+Inde Navarrette sobre 'La bola negra': “Me hizo pensar que tenía que volver a verla, porque había muchísimas cosas que se me habían escapado” (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237133/
+Karla Sofía Gascón, actriz: "Van a por mí porque están buscando objetivos para desfogar sus frustraciones" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237099/
+“Cuando pedimos verla primero, Netflix se negó”: La familia de JonBenét Ramsey habla sobre la serie protagonizada por Melissa McCarthy y Clive Owen (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237111/
+Tras conseguir más de 90 millones de visualizaciones y ser renovada por una temporada 2, Netflix decide no seguir adelante con la serie de Nicole Kidman (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237080/
+Había motivos suficientes para tener dudas, pero esta miniserie de ciencia ficción ha sido toda una sorpresa (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237128/
+Rosa Rodríguez, tras ganar 2,7 millones en ‘Pasapalabra’: "El tema de los impuestos es algo que ya cuando sueñas con ese bote dices: lo que tú ves en la pantallita, te queda la mitad" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237071/
+Así llegamos a 'Vengadores: Doomsday': todo lo que ha pasado en el universo antes del estreno de la película (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236988/
+Una película navideña de Netflix triunfa desde hace semanas: casi el 90 % de las críticas la recomiendan (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236653/
+Esta semana en Netflix, una deliciosa ganadora del Oscar a Mejor película: una obra monumental con Leonardo DiCaprio (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236739/
+
+Política en España
+Feijóo advierte a Sánchez sobre el indulto a García Ortiz: «Va en contra del resultado electoral» (RSS de noticias de espana)
+https://www.abc.es/espana/feijoo-advierte-sanchez-error-indultar-fiscal-general-20261215012712-nt.html
+La presencia de Vox en el traspaso de poderes allana el camino a la coalición (RSS de noticias de espana)
+https://www.abc.es/espana/presencia-vox-traspaso-poderes-allana-camino-coalicion-20261215012718-nt.html
+El adiós a Maragall trastoca el protagonismo que se había reservado Puigdemont para su regreso (RSS de noticias de espana)
+https://www.abc.es/espana/cataluna/adios-maragall-trastoca-protagonismo-reservado-puigdemont-regreso-20261215012203-nt.html
+Las dos Cataluñas de Maragall (RSS de noticias de espana)
+https://www.abc.es/espana/cataluna/jordi-canal-dos-catalunas-maragall-20261215012141-nt.html
+José Bono niega las acusaciones de corrupción: «Los corruptos son los medios» (The Objective)
+https://theobjective.com/espana/politica/2026-12-15/jose-bono-niega-corrupto-medios/
+Delcy Rodríguez anuncia la excarcelación de más de 300 presos políticos y militares tras su compromiso con EEUU (okdiario.com)
+https://okdiario.com/internacional/delcy-rodriguez-anuncia-excarcelacion-masiva-presos-politicos-presion-eeuu-21401270
+Dos personas mueren en el incendio de una vivienda en La Pesga (Cáceres) (España)
+https://www.elconfidencial.com/espana/2026-12-14/fallecidos-incendio-vivienda-pesga-caceres-1tna-1tps_4484373/
+El Círculo de Empresarios designa a José María López de Letona como nuevo presidente (The Objective)
+https://theobjective.com/economia/2026-12-14/circulo-de-empresarios-jose-maria-lopez-de-letona-nuevo-presidente/
+Feijóo impone a Sánchez romper el 'cordón sanitario' a Vox tras seis años y La Moncloa asume: "Van a tener mando en plaza" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b203088fdddff28108b4592.html
+Jornada 16 de la Liga: resumen de todos los partidos (okdiario.com)
+https://okdiario.com/deportes/resumen-resultados-jornada-liga-ea-sports-19187329
+Los Reyes trasladan su «pésame y cariño» a la familia de Pasqual Maragall y destacan su «vocación de servicio público» (RSS de noticias de espana)
+https://www.abc.es/espana/casa-real/reyes-trasladan-pesame-carino-familia-pasqual-maragall-20261214230256-nt.html
+Sánchez evita prometer que no indultará a García Ortiz tras pedírselo en persona Feijóo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b20304cfdddff4a458b45bb.html
+Los socialistas "maniobraron" en el Parlamento Europeo para tratar de forzar el voto sobre Gibaltrar: "Se la han querido jugar otra vez a Feijóo" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b201eabfdddff9e3d8b459d.html
+Feijóo encaja la "remigración" para atar a Abascal a la coalición pero Vox también exige el "retorno de los que vivan de subsidios" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html
+El sí masivo de los españoles para "una democracia plena" hace 50 años (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b2030a4fdddfff0148b45b7.html
+8,4 millones en 'mordidas' al PSOE: así 'engrasó' Forestalia el Ministerio de Teresa Ribera y el Aragón de Lambán (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b203e09e4d4d8b5268b4570.html
+Muere un estudiante español de Erasmus en una avalancha de nieve en Bulgaria (The Objective)
+https://theobjective.com/sociedad/suceso/2026-12-14/muere-estudiante-espanol-avalancha-nieve-bulgaria/
+Dani Martín cuenta en ‘El Hormiguero’ cómo vivió la muerte de su padre: «La despedida fue bonita» (okdiario.com)
+https://okdiario.com/cool/television/dani-martin-cuenta-enel-hormiguero-como-vivio-muerte-padre-despedida-fue-bonita-21400926
+Marruecos nombra a Zeinab Bintehila su primera embajadora en Israel (The Objective)
+https://theobjective.com/internacional/2026-12-14/marruecos-nombra-primera-embajadora-israel-zeinab-bintehila/
+Alineación posible del Barcelona contra el Zaragoza: Flick tira de rotaciones controladas (okdiario.com)
+https://okdiario.com/deportes/alineacion-posible-del-barcelona-contra-zaragoza-flick-tira-rotaciones-controladas-21395881
+Moreno mira a las elecciones municipales tras el 29N: «Cada voto podrá ser decisivo» (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/moreno-mira-elecciones-municipales-tras-29n-voto-20261214215648-nts.html
+La Cámara de Comercio prevé un crecimiento del 2% en 2027 y Santacreu reivindica el legado de Pasqual Maragall (RSS de noticias de espana)
+https://www.abc.es/espana/cataluna/camara-comercio-preve-crecimiento-2027-santacreu-reivindica-20261214212035-nt.html
+Carta abierta a la nueva directora de la RAE (okdiario.com)
+https://okdiario.com/opinion/carta-abierta-nueva-directora-rae-21400900
+García de la Granja, analista económica: «A partir de enero las pensiones en España van a subir un 3,5% y el IMV un 14%; el total de las cuentas superará los 15.000 millones de euros al mes» (okdiario.com)
+https://okdiario.com/economia/garcia-granja-analista-economica-partir-enero-pensiones-espana-van-subir-35-imv-14-total-cuentas-superara-15-000-millones-euros-mes-21310834
+Un ciberataque logra robar datos de cientos de miles de tarjetas de crédito en España (The Objective)
+https://theobjective.com/tecnologia/2026-12-14/ciberataque-miles-tarjetas-de-credito/
+La Generalitat de Illa prepara un funeral «de país» y «sin precedentes» para despedir a Pasqual Maragall (okdiario.com)
+https://okdiario.com/espana/generalitat-cataluna-prepara-funeral-sin-precedentes-despedir-pasqual-maragall-21400546
+Un ciberataque a Redsys en pleno Black Friday compromete los datos de 500.000 tarjetas bancarias en España (okdiario.com)
+https://okdiario.com/economia/ciberataque-redsys-pleno-black-friday-compromete-datos-500-000-tarjetas-bancarias-espana-21400864
+Maragall, alcalde (RSS de noticias de espana)
+https://www.abc.es/espana/cataluna/josep-acebillo-maragall-alcalde-20261214205455-nt.html
+Page «reniega» de la forma de actuar de «buena parte» del PSOE en los últimos años (The Objective)
+https://theobjective.com/espana/politica/2026-12-14/page-motivos-renegar-practica-partido/
+Page dice que el pacto entre barones ha evitado el "caos" en el PSOE: "Es paradójico que este ciclo acabe así" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b204a06fc6c83f3458b45d3.html
+El «compromiso moral» lo tienes con España, no con García Ortiz (okdiario.com)
+https://okdiario.com/opinion/compromiso-moral-lo-tienes-espana-no-garcia-ortiz-21400116
+Sánchez no indultará mañana a García Ortiz pero está decidido a hacerlo pese a las presiones: «Es un compromiso moral» (okdiario.com)
+https://okdiario.com/espana/sanchez-no-indultara-manana-garcia-ortiz-pero-esta-decidido-hacerlo-pese-presiones-compromiso-moral-21400059
+Sánchez se niega a garantizar a Feijóo que no vaya a indultar a García Ortiz (okdiario.com)
+https://okdiario.com/espana/sanchez-niega-garantizar-feijoo-que-no-vaya-indultar-garcia-ortiz-21399664
+Podcast | Feijóo prepara su llegada a Moncloa (The Objective)
+https://theobjective.com/podcasts/objetivo-directo-podcast/podcast-objetivo-directo-feijoo-llegada-moncloa/
+iOS 27.3 ya está aquí y la IA de Apple empieza a tener cupo diario (okdiario.com)
+https://okdiario.com/tecnologia/ios-27-3-ya-esta-aqui-ia-apple-empieza-tener-cupo-diario-21397730
+Las noticias del 14 de diciembre de 2026 (The Objective)
+https://theobjective.com/podcasts/sumario-de-tarde-podcast/sumario-tarde-noticias-14-diciembre-2026/
+En Sumario de tarde: de la cordialidad entre Sánchez y Feijóo a la reactivación del ‘caso Forestalia’ (The Objective)
+https://theobjective.com/espana/2026-12-14/sumario-tarde-cordialidad-sanchez-feijoo-forestalia/
+Construir un millón de viviendas en cuatro años es «difícil de alcanzar», según KPMG (The Objective)
+https://theobjective.com/economia/2026-12-14/construir-millon-viviendas-kpmg/
+Comprobar Primitiva: resultados de hoy, lunes 14 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-lunes-14-diciembre-2026_7073410_0.html
+Comprobar ONCE: resultados de hoy, lunes 14 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-lunes-14-diciembre-2026_7073412_0.html
+Comprobar Bonoloto: resultados de hoy, lunes 14 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-14-diciembre-2026_7073411_0.html
+Comprobar Eurodreams: resultados de hoy lunes 14 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-lunes-14-diciembre-2026_7073413_0.html
+Vox avisa al PP tras cuestionar su postura en Bruselas: "Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html
+Última hora de la actualidad política, en directo hoy: reunión entre Feijóo y Sánchez para el traspaso de poderes y negociaciones del PP y Vox para formar Gobierno (okdiario.com)
+https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-reunion-feijoo-sanchez-traspaso-poderes-negociaciones-del-pp-vox-formar-gobierno-21393705
+Bruselas plantea la posibilidad de prohibir la entrada de turistas rusos en la Unión Europea (The Objective)
+https://theobjective.com/internacional/2026-12-14/bruselas-prohibir-entrada-turistas-rusos/
+Feijóo, "sin ninguna información" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034 (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html
+Vox, a Feijóo: «Si el PP europeo decide las políticas del PP, no estaremos en ese gobierno» (The Objective)
+https://theobjective.com/espana/politica/2026-12-14/vox-feijoo-pp-europeo-politicas-pp-no-estaremos-gobierno/
+Con el correo se recuperan las demás cuentas: la agencia británica de ciberseguridad e INCIBE piden blindarlo con dos pasos (okdiario.com)
+https://okdiario.com/techy/verificacion-dos-pasos-correo-incibe-ncsc-cisa-21387858
+Naturhouse anuncia el reparto de un nuevo dividendo de tres millones de euros (The Objective)
+https://theobjective.com/lifestyle/nutricion/2026-12-14/naturhouse-anuncia-reparto-dividendo-3-millones/
+El PSOE aplaza la reunión de su gestora y decidirá en el último momento los portavoces que harán oposición al PP en las Cortes (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/psoe-aplaza-reunion-su-gestora-decidira-ultimo-momento-los-portavoces-que-haran-oposicion-pp-las-cortes_7073382_0.html
+Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html
+Naturhouse repartirá un nuevo dividendo de tres millones de euros en febrero (okdiario.com)
+https://okdiario.com/economia/naturhouse-repartira-nuevo-dividendo-tres-millones-euros-febrero-21399993
+Traspaso de poderes del Gobierno «en funciones» al que debe «funcionar» (okdiario.com)
+https://okdiario.com/opinion/traspaso-poderes-del-gobierno-funciones-que-debe-funcionar-21398085
+Muere un deportista de 31 años en el parking minutos después de jugar un partido (okdiario.com)
+https://okdiario.com/deportes/muere-deportista-31-anos-parking-minutos-despues-jugar-partido-21399798
+Mayor diversificación estratégica de la Unión Europea (okdiario.com)
+https://okdiario.com/opinion/mayor-diversificacion-estrategica-union-europea-21399559
+Anticorrupción rechaza que las joyas de Zapatero sean un «regalo personal» y pide al juez que considere la malversación (okdiario.com)
+https://okdiario.com/espana/anticorrupcion-rechaza-que-joyas-zapatero-sean-regalo-personal-pide-juez-que-considere-malversacion-21399779
+Quién es Alma Ezcurra, la elegida por Feijóo para liderar la transición de gobierno que ya redactó su programa electoral (España)
+https://www.elconfidencial.com/espana/2026-12-14/quien-es-alma-ezcurra-encargada-transicion-gobierno-pp-1qrt_4441648/
+Galicia, primera comunidad en aprobar sus presupuestos para 2027 (España // elmundo)
+https://www.elmundo.es/galicia/2026/12/14/6b202008e85ece37318b4599.html
+Anticorrupción insiste en que se impute malversación a Zapatero por las joyas porque no pueden considerarse un regalo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/fiscalia-anticorrupcion-insiste-que-se-impute-malversacion-zapatero-por-las-joyas_7073335_0.html
+Hazte Oír denuncia a José Bono por tráfico de influencias y pide embargarle dos millones (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/hazte-oir-denuncia-jose-bono-por-trafico-influencias-pide-embargarle-dos-millones_7073323_0.html
+Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html
+España registra 1.003 muertos en carretera en lo que va de año, un 7% menos que en el mismo periodo de 2025 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/espana-alcanza-los-1-003-muertos-carretera-que-va-ano-un-7-menos-que-mismo-periodo-2025_7073247_0.html
+Asiron (EH Bildu), alcalde de Pamplona, coge más de 5.400 euros de de las arcas municipales para pagar las costas tras perder un juicio contra Vox (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b200917e85ece8e448b458f.html
+El fiscal pide que declare como testigo el jefe de las unidades militares durante la entrada masiva a Ceuta (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/el-fiscal-pide-que-declare-como-testigo-el-jefe-de-las-unidades-militares-durante-la-entrada-masiva-a-ceuta.html
+Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html
+Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html
+La renovación del socialismo español después de Pedro Sánchez (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/renovacion-socialismo-espanol-despues-pedro-sanchez_7073240_3.html
+El IEE calcula que España podría ahorrar 75.000 millones al año si elimina gasto público superfluo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/lainformacion/economia-y-finanzas/iee-calcula-que-espana-podria-ahorrar-75-000-millones-si-elimina-gasto-publico-superfluo_7073227_0.html
+Feijóo concentra en la política exterior y las cuentas públicas sus principales exigencias a Sánchez para el traspaso (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/feijoo-concentra-politica-exterior-las-cuentas-publicas-sus-principales-exigencias-sanchez-para-traspaso_7073221_0.html
+Feijóo ve "voluntad de acuerdo" en Vox y defiende que la "mayoría" de españoles apoya "expulsar" a los inmigrantes que delincan (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/feijoo-ve-voluntad-acuerdo-vox-defiende-que-mayoria-espanoles-apoya-expulsar-los-inmigrantes-que-delincan_7073198_0.html
+Estos son los seis asuntos sobre los que Feijóo le ha pedido información a Pedro Sánchez en la reunión para el traspaso de poderes (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/asuntos-feijoo-pedido-informacion-pedro-sanchez-reunion-traspaso-poderes_7073193_0.html
+La Audiencia Nacional paraliza el décimo juicio al comisario Villarejo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/la-audiencia-nacional-paraliza-el-decimo-juicio-al-comisario-villarejo.html
+Llega un cambio de tiempo radical en España con lluvias y nevadas antes de Navidad: habrá acumulados de hasta 50 cm (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/llega-un-cambio-tiempo-radical-espana-con-lluvias-nevadas-antes-navidad-habra-acumulados-hasta-50-cm_7073112_0.html
+Feijóo y Sánchez designan sus equipos para el traspaso de poderes y el PP incluye a Vox en las conversaciones (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/sanchez-encarga-diego-rubio-felix-bolanos-traspaso-con-pp-moncloa-tilda-su-reunion-con-feijoo-cordial_7073164_0.html
+La mitad de los españoles dice que conoce un caso cercano de violencia de género (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/mitad-los-espanoles-dice-que-conoce-un-caso-cercano-violencia-genero_7073087_0.html
+La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia (España // elmundo)
+https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html
+La inversión en promoción inmobiliaria crece un 12% en un año por el aumento de la construcción y la subida de los precios (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/inversion-promocion-inmobiliaria-crece-un-11-un-ano-por-aumento-construccion-subida-los-precios_7073025_0.html
+Catalunya despedirá a Pasqual Maragall con un "funeral de país" que empezará el martes en el Parlament (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/cataluna/catalunya-despedira-pasqual-maragall-con-un-funeral-pais-que-empezara-martes-parlament_7073031_0.html
+El Gobierno aprobará este martes la subida de las pensiones del 3,5% para 2027 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/lainformacion/economia-y-finanzas/gobierno-aprobara-manana-subida-las-pensiones-3-5-para-2027_7073049_0.html
+Una cita tensa con Feijóo tras los "días rarísimos" de Sánchez en La Moncloa (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html
+Sánchez y Feijóo mantienen las espadas en alto hasta el final (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html
+Reunión de Feijóo y Pedro Sánchez, en directo | Vox participará en el traspaso de poderes tras aceptar la propuesta de Feijóo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/reunion-feijoo-sanchez-directo-moncloa-ultimas-noticias-gobierno-pp-vox_7072976_6.html
+Illa llama a "fortalecer todo lo que nos une" y hacer de Catalunya "el país abierto" que quería Maragall: "Es el mejor homenaje" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/cataluna/illa-llama-fortalecer-todo-que-nos-une-hacer-catalunya-pais-abierto-que-queria-maragall-es-mejor-homenaje_7072951_0.html
+El PPE rechaza que Vox se quede con Exteriores: "No se puede pasar por ahí, han sacado un 16% de votos y no están entre los partidos más fuertes de Patriots" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b1ec412fc6c83b1258b4579.html
+La UE retrasa la votación sobre las sanciones a Delcy a petición de España pero Kallas insiste en que se deben levantar: "No solemos sancionar a los jefes de Estado" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/14/6b1f954ce4d4d84d4b8b459b.html
+Los alcaldes del PSOE empujan para alejar la sustitución de Sánchez del 23-M (España en EL PAÍS)
+https://elpais.com/espana/2026-12-14/los-alcaldes-del-psoe-empujan-para-alejar-la-sustitucion-de-sanchez-del-23-m.html
+La amnistía encalla con nueve activistas tras finiquitar el perdón a la dirección política del ‘procés’ (España en EL PAÍS)
+https://elpais.com/espana/catalunya/2026-12-14/la-amnistia-encalla-con-nueve-activistas-tras-finiquitar-el-perdon-a-la-direccion-politica-del-proces.html
+Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: "Podemos pagarle 18,6 millones de dólares en una cuenta en Rusia o en efectivo" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html
+Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes "y el intercambio de documentación" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html
+Muere una persona atrapada en su vehículo incendiado tras colisionar con otro en Toledo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1e6932e85eceef538b4591.html
+El Supremo avala que un Policía cobre en Barcelona un complemento específico de Madrid (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1e3b4de85eced17b8b458f.html
+El narco gallego, fuera de control: “Está más activo que nunca” (España en EL PAÍS)
+https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html
+Francina Armengol: “El PSOE tiene que estar en los valores y la defensa de las políticas que hemos hecho” (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-13/francina-armengol-el-psoe-tiene-que-estar-en-los-valores-y-la-defensa-de-las-politicas-que-hemos-hecho.html
+Dos mensajes en 48 horas contra el "cordón del miedo": Vox presiona al PP para cambiar las alianzas de España en Europa (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html
+Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad (España // elmundo)
+https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html
+El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html
+Abascal apuesta por un "cambio tranquilo" en España y una Europa con "decisión" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html
+Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html
+Se queda tirado en la vía un tren de Cercanías en Santander con más de 230 personas, una decena niños (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d8563e4d4d869158b4581.html
+La Junta Electoral Central desestima todos los recursos de Vox contra el escrutinio del voto exterior en 35 provincias (España // elmundo)
+https://www.elmundo.es/espana/2026/12/12/6b1d5338e9cf4ab07e8b4584.html

@@ -1,0 +1,361 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says. (AI - Ars Technica)
+https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
+Gemini Notebook upgrade promises 93% fewer hallucinations (AI - Ars Technica)
+https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
+Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double (Latent Space)
+https://latent.space/p/decision-models-security/
+[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews (Latent Space)
+https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/
+
+IA para mí
+Get more done in Chrome with 3 updates to skills (Gemini)
+https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+Shared drives in Google Drive now support up to 1 million items (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/shared-drives-in-google-drive-now-support-up-to-1-million-items.html
+Edit HTML files from Google Drive in Google Sites (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html
+Preview HTML files natively in Google Drive (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html
+Get more out of the Gemini app with new plugins (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html
+Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double (Latent Space)
+https://latent.space/p/decision-models-security/
+
+Elon Musk
+Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal (NASASpaceFlight.com)
+https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/
+Tesla Updates App: Adds New Interactive Unreal Visualizations (Not a Tesla App)
+https://www.notateslaapp.com/news/5172/tesla-adds-unreal-engine-visuals-to-tesla-app
+Watch how Cybercab Unsupervised FSD avoids an accident, but a human driver fails (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/10/watch-how-cybercab-unsupervised-fsd-avoids-an-accident-but-a-human-driver-fails/
+
+Apple
+‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’ (Daring Fireball)
+https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/
+iPhone Duo Is Widely Available (Daring Fireball)
+https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/
+You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover (Daring Fireball)
+https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement
+An Interview With Mark Gurman About Covering Apple’s Past and Future (Stratechery by Ben Thompson)
+https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/
+
+Apps iOS y macOS
+
+Side hustles
+
+Inversiones
+Wall Street sufre una fuerte caída ante las dudas sobre la IA y en plena resaca de la Fed (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/la-bolsa-y-el-ibex-35.html
+Las acciones de Nvidia aceleran su caída tras los resultados y ya pierden un 48% desde máximos (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/las-acciones-de-nvidia-reaccionan-tras-un-informe-de-resultados-que-deja-a-los-inversores-entre-el-temor-y-el-alivio.html
+Técnicas Reunidas volverá a formar parte del Ibex 35 en el primer cambio del índice en más de dos años (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/tecnicas-reunidas-volvera-a-formar-parte-del-ibex-35-en-el-primer-cambio-del-indice-en-mas-de-dos-anos.html
+Denuncian a siete bancos españoles por negar “de forma sistemática” la devolución del dinero de estafas (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/denuncian-a-siete-bancos-espanoles-por-negar-de-forma-sistematica-la-devolucion-del-dinero-de-estafas.html
+Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026 (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-10/los-espanoles-recuperan-el-apetito-por-las-letras-y-piden-30000-millones-en-2026.html
+
+Inversiones para mí
+El IBEX 35 se hunde ante la amenaza de más subidas de tipos por parte de la Fed (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-hunde-amenaza-subidas-tipos-parte-fed.html
+El euríbor hoy: el cuarto descenso consecutivo acerca la tasa al 3,2 % (finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-cuarto-descenso-consecutivo-acerca-tasa-32.html
+Europastry refuerza su producción en Estados Unidos con una inversión para ampliar la fabricación de Cristallino (finanzas.com)
+https://www.finanzas.com/hemeroteca/europastry-refuerza-produccion-estados-unidos-inversion-ampliar-fabricacion-cristallino.html
+Las mejores hipotecas mixtas de noviembre (finanzas.com)
+https://www.finanzas.com/finanzas-personales/mejores-hipotecas-mixtas-noviembre.html
+
+Ciencia y Tecnología
+Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/
+Ni uno, ni dos: Apple prepara cuatro iPhone Pro para 2027 (Hipertextual)
+https://hipertextual.com/apple/apple-prepara-cuatro-iphone-pro-2027/
+The US needs rare earth minerals. This startup has a cleaner way to get them. (Science - Ars Technica)
+https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/
+Huawei presenta el WATCH Air, un reloj inteligente premium con un diseño ultrafino, aunque no es la única novedad (Hipertextual)
+https://hipertextual.com/tecnologia/huawei-watch-air/
+‘GTA 6 Online’ ya tendría fecha de lanzamiento, pero no te ilusiones todavía (Hipertextual)
+https://hipertextual.com/tecnologia/gta-6-online-posible-lanzamiento-verano-2027/
+Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz (Nature)
+https://www.nature.com/articles/d41586-026-03855-w
+AI researchers’ big fear: being responsible for a technology they do not control (Nature)
+https://www.nature.com/articles/d41586-026-04063-2
+
+Mejora personal
+Entrevista a Luis Alejandro Ardila: cómo afrontar el duelo y superar una pérdida (Psicología y Mente)
+https://psicologiaymente.com/entrevistas/entrevista-luis-alejandro-ardila-como-afrontar-duelo-y-superar-perdida
+Entrevista a Arlethe Ferreyra: cómo salir del modo supervivencia (Psicología y Mente)
+https://psicologiaymente.com/entrevistas/entrevista-arlethe-ferreyra-como-salir-modo-supervivencia
+¿Se puede prevenir el TOC en niños? Lo que revela un programa online para padres (Psicología y Mente)
+https://psicologiaymente.com/clinica/prevenir-toc-ninos-programa-online-padres
+Manosfera: qué es, por qué atrae a chicos jóvenes y cómo hablar de ello (Psicología y Mente)
+https://psicologiaymente.com/social/manosfera
+Entrevista a María Noel Scarone: las adicciones y la salud mental (Psicología y Mente)
+https://psicologiaymente.com/entrevistas/entrevista-maria-noel-scarone-adicciones-y-salud-mental
+Pregnenolona y alcohol: qué dice un ensayo pequeño sobre este esteroide del cerebro (Psicología y Mente)
+https://psicologiaymente.com/drogas/pregnenolona-alcohol-ensayo-consumo-intenso
+Adolescentes y salud mental: por qué no piden ayuda y cómo animarles a hablar (Psicología y Mente)
+https://psicologiaymente.com/desarrollo/adolescentes-salud-mental-no-piden-ayuda
+Mónica Naranjo y el estigma de ir al psicólogo en España: por qué cuesta tanto pedir ayuda (Psicología y Mente)
+https://psicologiaymente.com/clinica/monica-naranjo-estigma-ir-al-psicologo-espana
+Instagram saca de Explorar y Reels la IA realista sin etiqueta: qué revisar en tu cuenta (Psicología y Mente)
+https://psicologiaymente.com/organizaciones/instagram-etiqueta-ia-psicologo
+El primer diciembre después de una muerte: duelo en Posadas, Nochebuena y Navidad (Psicología y Mente)
+https://psicologiaymente.com/clinica/primera-navidad-despues-de-una-muerte
+
+Aeronáutica y Espacio
+Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket (Spaceflight Now)
+https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/
+BAE Systems lands new 10-year support contract for RAF Typhoon fleet (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/bae-systems-lands-new-10-year-support-contract-for-raf-typhoon-fleet/
+BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet (Defense News)
+https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/
+Boeing’s first Everett-built 737 completes maiden flight (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/boeings-first-everett-built-737-completes-maiden-flight/
+JetBlue reportedly approached Southwest in 2025 about a buyout (AeroTime)
+https://www.aerotime.aero/articles/jetblue-southwest-buyout-approach-2025
+California fire department buys eVTOL to whisk paramedics to 911 calls (AeroTime)
+https://www.aerotime.aero/articles/san-bernardino-fire-pivotal-helix-paramedics-911
+EASA approves fuel-saving ‘sharkskin’ for Airbus A330s (AeroTime)
+https://www.aerotime.aero/articles/easa-approves-aeroshark-film-airbus-a330
+Airbus logs inaugural A330 MRTT+ flight (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/airbus-logs-inaugural-a330-mrtt-flight/
+Anduril to reveal Nyx platform next year as Thunder fades from contest (FlightGlobal)
+https://www.flightglobal.com/helicopters-defence/2026/12/anduril-to-reveal-nyx-platform-next-year-as-thunder-fades-from-contest/
+US Air Force restricts software delivery platform after discovering Chinese code, sources say (Defense News)
+https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/
+P&W’s Deurloo still sees later service entry for next-generation single-aisle (FlightGlobal)
+https://www.flightglobal.com/aircraft-programmes/2026/12/pws-deurloo-still-sees-later-service-entry-for-next-generation-single-aisle/
+Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills (TWZ)
+https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills
+Bombardier Global 8000: Brazil, India and UK approve world’s fastest private jet (AeroTime)
+https://www.aerotime.aero/articles/bombardier-global-8000-brazil-india-uk-certification-worlds-fastest-private-jet
+Elbit Systems sells UK drone engine plant following years of anti-Israel protests (Defense News)
+https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/
+France’s Mirage 2000D takes to the skies with artificial intelligence onboard (AeroTime)
+https://www.aerotime.aero/articles/france-mirage-2000d-first-ai-flight
+Switch on 13,000+ Airbus jets could cause accidental engine shutdown, says TAIC (AeroTime)
+https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic
+Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office (Spaceflight Now)
+https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+Resumen y goles del Leverkusen vs Besiktas, jornada 6 de la Europa League (Fútbol en AS.com)
+https://as.com/videos/europa-league/resumen-y-goles-del-leverkusen-vs-besiktas-jornada-6-de-la-europa-league-f202612-v/
+375 millones engullidos por Rodri (Fútbol en AS.com)
+https://as.com/futbol/375-millones-engullidos-por-rodri-f202612-n/
+El Milan arrasa con holgura (Fútbol en AS.com)
+https://as.com/futbol/uefa/el-milan-arrasa-con-holgura-f202612-n/
+Bordalás: “Estoy muy contento por los jugadores” (Fútbol en AS.com)
+https://as.com/futbol/internacional/bordalas-estoy-muy-contento-por-los-jugadores-f202612-n/
+Terrorífico Mbappé (Fútbol en AS.com)
+https://as.com/futbol/champions/terrorifico-mbappe-f202612-n/
+La Juve mira a octavos desde Bucarest (Fútbol en AS.com)
+https://as.com/futbol/uefa/la-juve-mira-a-octavos-desde-bucarest-f202612-n/
+Haro: “¿El Sevilla en La Cartuja? Tenemos un contrato..." (Fútbol en AS.com)
+https://as.com/futbol/primera/haro-el-sevilla-en-la-cartuja-tenemos-un-contrato-f202612-n/
+El Getafe se agarra a Europa (Fútbol en AS.com)
+https://as.com/futbol/el-getafe-se-agarra-a-europa-f202612-n/
+“Distrito Betis”: Un Villamarín de 216 millones para la 29-30 (Fútbol en AS.com)
+https://as.com/futbol/primera/distrito-betis-un-villamarin-de-216-millones-para-la-29-30-f202612-n/
+Atención España: viene una máquina (Fútbol en AS.com)
+https://as.com/futbol/internacional/atencion-espana-viene-una-maquina-f202612-n/
+Así se gestó la victoria en el Emirates: “¡Aquí empieza la remontada...!" (Fútbol en AS.com)
+https://as.com/futbol/asi-se-gesto-la-victoria-en-el-emirates-aqui-empieza-la-remontada-f202612-n/
+"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html
+España tiene un ángel (Fútbol en AS.com)
+https://as.com/futbol/seleccion/espana-tiene-un-angel-f202612-n/
+Mensaje de Laporta al Madrid: “Si buscan gatos, allá ellos” (Fútbol en AS.com)
+https://as.com/futbol/primera/laporta-si-buscan-gatos-alla-ellos-f202612-n/
+Santi Mina ingresa en prisión (Fútbol en AS.com)
+https://as.com/futbol/santi-mina-ingresa-en-prision-f202612-n/
+Imágenes que no quizás no viste de la victoria del Real Madrid ante el Arsenal (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/imagenes-que-no-quizas-no-viste-de-la-victoria-del-real-madrid-ante-el-arsenal-f202612-f/
+Camavinga cambia su destino (Fútbol en AS.com)
+https://as.com/futbol/champions/camavinga-es-un-trampantojo-f202612-n/
+El Real Madrid recupera su condición de favorito en Europa: "Me parece un partido que te legitima" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/10/real-madrid-recupera-condicion-favorito-europa-me-parece-partido-te-legitima.html
+El Emirates retrata la nueva realidad de Vinicius (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/emirates-retrata-nueva-realidad-vinicius.html
+El Madrid supera el test del ruido durante la actuación de la NFL y se acerca el regreso de los conciertos (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/madrid-supera-test-ruido-durante-actuacion-nfl-acerca-regreso-conciertos.html
+La escalada del Madrid (Fútbol en AS.com)
+https://as.com/futbol/champions/la-escala-del-madrid-cada-vez-mas-favorito-f202612-n/
+El 'plan Emirates' de Mou: una misión en cuatro fases (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/plan-emirates-mou-mision-cuatro-fases.html
+Los árbitros agradecen que el Athletic rompa el silencio: “La campaña tiene que frenarse” (Fútbol en AS.com)
+https://as.com/futbol/primera/los-arbitros-agradecen-que-el-athletic-rompa-el-silencio-la-campana-tiene-que-frenarse-f202612-n/
+Los jugadores del Real Madrid de baloncesto reciben sus nuevos BMW: ¡vaya 'regalo' de Navidad! (Real Madrid // marca)
+https://www.marca.com/coches-y-motos/coches/2026/12/10/jugadores-real-madrid-baloncesto-reciben-nuevos-bmw-vaya-regalo-navidad.html
+Atlético de Madrid y Sevilla se suben al barco del Athletic frente al Real Madrid: "#StopAcosoArbitralYa" (Real Madrid // marca)
+https://www.marca.com/futbol/2026/12/10/atletico-madrid-sevilla-suben-barco-athletic-frente-real-madrid-stopacosoarbitralya.html
+Lemaître asombra en el Mundial (Fútbol en AS.com)
+https://as.com/futbol/internacional/la-fifa-alucina-con-lemaitre-f202612-n/
+Paco González: "Florentino Pérez ha dicho que si viene una oferta por Vinicius en enero le vende" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/paco-gonzalez-florentino-perez-dicho-viene-oferta-vinicius-enero-le-vende.html
+¿Quién es más favorito para la Champions, Madrid o Barça? (Fútbol en AS.com)
+https://as.com/futbol/champions/quien-es-mas-favorito-para-la-champions-madrid-o-barca-f202612-n/
+Marco Company, el motor de España bajo el 'efecto Güler': "Mi familia me dice que mantenga la mente fría" (Real Madrid // marca)
+https://www.marca.com/futbol/seleccion/2026/12/10/marco-company-motor-espana-efecto-gueler-mi-familia-me-dice-mantenga-mente-fria.html
+Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid (Real Madrid // marca)
+https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html
+"Golpe en la mesa" de Courtois: "En la Champions se cumplen las normas a rajatabla, en España no pasa eso" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/10/golpe-mesa-courtois-champions-cumplen-normas-rajatabla-espana-pasa.html
+Mbappé y las críticas: "Quieren ir a por ti personalmente, quieren hacerte daño" (Real Madrid // marca)
+https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html
+
+Cine y series
+Mientras Hollywood experimenta con la Inteligencia Artificial en el ‘streaming’, ahora se enfrentan a un nuevo peligro: un agente que les hace perder dinero (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236501/
+'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una de las páginas más brillantes del género de la ciencia ficción (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236601/
+En 1 día llega al ‘streaming’ la despedida de una de las franquicias más extremas del cine (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236498/
+99 minutos de pura tensión que te deja clavado en el asiento: esta película nominada al Oscar no te deja impasible (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236323/
+"A Cate Blanchett le presenté la idea en 2011. Me dijo: 'Mis dos hijos son grandes fans. Cuéntame más": 15 años después, por fin la vemos en 'Cómo entrenar a tu dragón 2' (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236250/
+Hace 22 años, Will Smith no pudo responder a un robot. Ahora, su pregunta está más de actualidad que nunca con la IA (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236515/
+Regresa 40 años después: el primer tráiler de la secuela de esta ciencia ficción de culto se mofa de ‘Star Wars’, ‘Avatar’ y ‘Dune’ (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236446/
+Pocas películas me parecen hoy tan pertinentes y necesarias para intentar explicar el mundo en el que vivimos ahora mismo como 'Artificial' (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000236437/
+
+Política en España
+IU acusa al Gobierno de Milei de expulsar de forma «arbitraria» a Enrique Santiago (The Objective)
+https://theobjective.com/espana/2026-12-11/iu-gobierno-milei-forma-arbitraria-enrique-santiago/
+Informes de inteligencia barajan la hipótesis de la «injerencia de Marruecos» en el voto de Melilla el 29N (RSS de noticias de espana)
+https://www.abc.es/espana/informes-inteligencia-barajan-hipotesis-injerencia-marruecos-voto-20261211013428-nt.html
+El choque por el Consejo Europeo enturbia más el encuentro entre Feijóo y Sánchez (RSS de noticias de espana)
+https://www.abc.es/espana/choque-consejo-europeo-enturbia-encuentro-feijoo-sanchez-20261211013438-nt.html
+Podemos pide a sus donantes que no reclamen el dinero que les prestaron para la campaña (RSS de noticias de espana)
+https://www.abc.es/espana/podemos-pide-donantes-reclamen-dinero-prestaron-campana-20261211013405-nt.html
+Johnny Depp (63 años): «Sigue siempre lo que te dicta la intuición, porque al final es la única voz que vas a escuchar cuando estés a solas contigo mismo» (okdiario.com)
+https://okdiario.com/curiosidades/johnny-depp-63-anos-sigue-lo-que-te-dicta-realmente-intuicion-porque-final-unica-voz-que-vas-escuchar-cuando-estes-solas-contigo-mismo-20587531
+Illa no quiere tener su "procés" con el Gobierno de Feijóo (España // elmundo)
+https://www.elmundo.es/cataluna/2026/12/11/6b1afda2e9cf4a10788b4596.html
+Qué significa el proverbio indio del día: «El árbol no come su fruto, ni el lago bebe su agua; los sabios viven para el beneficio de los demás» (okdiario.com)
+https://okdiario.com/curiosidades/proverbio-indio-dia-arbol-no-come-fruto-ni-lago-bebe-agua-sabios-viven-beneficio-demas-19075430
+Óscar López reclama «lealtad» en el PSOE ante la decisión del sucesor de Sánchez (The Objective)
+https://theobjective.com/espana/politica/2026-12-10/oscar-lopez-lealtad-psoe-sanchez/
+Llamada surrealista en ‘El Hormiguero’ con Karlos Arguiñano: «Con la p… en la mano» (okdiario.com)
+https://okdiario.com/cool/television/llamada-surrealista-hormiguero-karlos-arguinano-polla-mano-21377800
+Un temblor de 4,3 se siente en Caracas casi seis meses después del doble terremoto (The Objective)
+https://theobjective.com/internacional/2026-12-10/temblor-caracas-seis-meses-doble-terremoto/
+La Real Sociedad se eleva al Kubo para remontarle al Torreense de Segunda portuguesa en la Europa League (okdiario.com)
+https://okdiario.com/deportes/real-sociedad-eleva-kubo-remontarle-torreense-segunda-portuguesa-europa-league-21377774
+Echeverría alerta del «aquelarre de extrema izquierda» de Bildu y Compromís en Guernica (The Objective)
+https://theobjective.com/espana/politica/2026-12-10/echeverria-extrema-izquierda-bildu-guernica/
+PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: "Basta ya de bandos" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html
+La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: "¿No sabía hasta ahora que no podría votar? Es malo para Europa" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html
+Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html
+El abandono escolar temprano repunta tras cuatro años subiendo: 521.100 jóvenes dejan las aulas a los 16 años (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1ad74321efa0a1368b459c.html
+El pequeño B., entre dos jueces tras ser sustraído (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1b07f2e85ece15618b45aa.html
+La alcaldesa de Zaragoza carga contra el Gobierno por el Mundial 2030: «No teníamos respuesta y no hay plan de Estado» (okdiario.com)
+https://okdiario.com/deportes/alcaldesa-zaragoza-carga-contra-gobierno-mundial-2030-no-teniamos-respuesta-no-hay-plan-estado-21377676
+Estupor y críticas en Bruselas por la maniobra de Sánchez (RSS de noticias de espana)
+https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html
+Macron convoca el 16 de diciembre en París a la coalición «antibalística» tras hablar con Zelenski (The Objective)
+https://theobjective.com/internacional/2026-12-10/macron-convoca-paris-coalicion-antibalistica/
+El Celta se condena a hacer pleno en la Europa League tras empatar en Marsella (okdiario.com)
+https://okdiario.com/deportes/celta-condena-hacer-pleno-europa-league-empatar-marsella-21377560
+Abengózar afea a Núñez su actitud con las diputadas socialistas: «Eso sí es machismo» (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-la-mancha/abengozar-afea-nunez-actitud-diputadas-socialistas-machismo-20261210213442-nt.html
+Una emocionada Ana Botella, a Marimar Blanco: «Hay que recordar quién mató a Miguel Ángel, quién lo justificó y quién calló» (okdiario.com)
+https://okdiario.com/eventos/emocionada-ana-botella-marimar-blanco-hay-que-recordar-quien-mato-miguel-angel-quien-lo-justifico-quien-callo-21377488
+Page afea el tono «bruto» y los «insultos» de Núñez y le avisa de que le pueden quitar de candidato del PP (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-la-mancha/page-afea-tono-bruto-insultos-nunez-avisa-20261210204956-nt.html
+Inda: «Estos premios no son para lucirnos ni para ganar dinero, son una obligación moral» (okdiario.com)
+https://okdiario.com/eventos/inda-estos-premios-no-son-lucirnos-ni-ganar-dinero-son-obligacion-moral-21377211
+Vox acusa a Page de haber «fracasado» y dirigir un «gobierno de incompetentes» (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-la-mancha/vox-acusa-page-haber-fracasado-dirigir-gobierno-20261210202117-nt.html
+El Getafe golea al Inter Club d’Escaldes en Conference para superar la crisis (The Objective)
+https://theobjective.com/deportes/futbol/conference-league/2026-12-10/getafe-golea-inter-club-descaldes-conference/
+La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html
+Las noticias del 10 de diciembre de 2026 (The Objective)
+https://theobjective.com/podcasts/sumario-de-tarde-podcast/sumario-tarde-noticias-10-diciembre-2026/
+Page se muestra “preocupado” por “qué pueda pasar” con la violencia machista y la discriminación a inmigrantes con el nuevo Gobierno (España en EL PAÍS)
+https://elpais.com/espana/2026-12-10/page-se-muestra-preocupado-por-que-pueda-pasar-con-la-igualdad-y-el-feminismo-con-el-nuevo-gobierno.html
+Comprobar Primitiva: resultados de hoy, jueves 10 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-jueves-10-diciembre-2026_7071970_0.html
+Comprobar ONCE: resultados de hoy, jueves 10 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-jueves-10-diciembre-2026_7071972_0.html
+Comprobar Bonoloto: resultados de hoy, jueves 10 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-10-diciembre-2026_7071971_0.html
+Comprobar Lotería Nacional: resultados de hoy, jueves 10 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-jueves-10-diciembre-2026_7071973_0.html
+Comprobar Eurodreams: resultados de hoy jueves 10 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-jueves-10-diciembre-2026_7071974_0.html
+En Sumario de tarde: de los avances entre PP y Vox a la primera cumbre europea de Feijóo (The Objective)
+https://theobjective.com/espana/2026-12-10/sumario-tarde-pp-vox-avances-cumbre-europea-feijoo/
+Inés Fernández-Ordóñez, elegida primera mujer al frente de la Real Academia Española (The Objective)
+https://theobjective.com/cultura/2026-12-10/ines-fernandez-ordonez-rae/
+El rey de España recibe en Zarzuela al ‘rey de las motos’ (The Objective)
+https://theobjective.com/galerias/deportes/2026-12-10/felipe-vi-marc-marquez/
+Sánchez logra aplazar a enero la negociación del presupuesto europeo (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html
+PP y Vox aseguran que las primeras reuniones marchan en la «línea correcta» (The Objective)
+https://theobjective.com/espana/politica/2026-12-10/pp-vox-desmienten-desencuentro-negociaciones/
+PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: "El ánimo de entendimiento es total" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html
+El PP y Vox avanzan en un programa conjunto en sus primeras reuniones "presenciales" y aplazan el debate sobre formar coalición (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html
+La Junta Electoral pide a la Fiscalía investigar a Ester Muñoz por un posible delito por hacer propaganda del PP el día de las elecciones (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1acf0dfc6c83871b8b4594.html
+Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la "obligación" de informar de los indicios contra Pedro Sánchez (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html
+La gripe casi se duplica en una semana y afecta sobre todo a los menores mientras se acerca a niveles epidémicos (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gripe-casi-se-duplica-una-semana-afecta-sobre-todo-los-menores-mientras-se-acerca-niveles-epidemicos_7071735_0.html
+El juez Pedraz cita a declarar en enero a Santos Cerdán, Leire Díez y Pérez Dolset (España en EL PAÍS)
+https://elpais.com/espana/2026-12-10/el-juez-pedraz-cita-a-declarar-en-enero-a-santos-cerdan-leire-diez-y-perez-dolset.html
+El Frente Amplio constata que Compromís irá por libre en el Congreso y anuncia un grupo parlamentario de 10 diputados (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a9abae85ece15618b458a.html
+El PP confirma que derogará la ley de memoria democrática y la de amnistía (España en EL PAÍS)
+https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html
+Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html
+El juez cita a Cerdán, Leire Díez y Dolset en enero y descarta decidir sobre la imputación de Sánchez antes de tomarles declaración (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/juez-cita-cerdan-leire-diez-dolset-enero-descarta-decidir-sobre-imputacion-sanchez-antes-tomarles-declaracion_7071749_0.html
+El 'popular' Carlos Velázquez, alcalde de Toledo, primer electo en recoger su acta de diputado en el Congreso (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a9cd621efa093268b45a5.html
+La presión fiscal toca máximos en España tras aumentar el triple que en la OCDE en un año (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/lainformacion/economia-y-finanzas/presion-fiscal-toca-maximos-espana-tras-aumentar-triple-que-ocde-un-ano_7071685_0.html
+Costa aplaza el Consejo Europeo de este mes tras recibir la petición de Sánchez de dejar en manos de Feijóo la votación del Presupuesto (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html
+El TSJ catalán amnistía a Jové y Salvadó (ERC), los 'cerebros del procés' (España // elmundo)
+https://www.elmundo.es/cataluna/2026/12/10/6b1a92e4e9cf4ac23e8b4588.html
+Ana Redondo cuestiona la absolución de Dani Alves por mandar "un mensaje de impunidad que puede frenar a otras víctimas" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/ana-redondo-cuestiona-absolucion-dani-alves-por-mandar-un-mensaje-impunidad-que-puede-frenar-otras-victimas_7071707_0.html
+Vox reprocha al PP su postura en Europa y exhibe el primer roce en plena negociación de gobierno (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a8931fc6c8333088b458c.html
+El PP se reafirma en derogar las leyes de Amnistía y Memoria Democrática y en "cambiar" la 'ley de nietos' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a9011fdddffe94d8b4588.html
+La Policía señala como principal hipótesis que "parte del Gobierno marroquí" generó o se aprovechó de la crisis de Ceuta (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/policia-senala-como-principal-hipotesis-que-parte-gobierno-marroqui-genero-se-aprovecho-crisis-ceuta_7071694_0.html
+La Policía ve como hipótesis más probable que "una parte del Gobierno marroquí" participara en la crisis migratoria de Ceuta (España // elmundo)
+https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html
+Francina Armengol defiende el "hiperliderazgo" de Sánchez, se descarta para sucederle y evita apostar por una mujer (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/francina-armengol-defiende-hiperliderazgo-sanchez-se-descarta-para-sucederle-evita-apostar-por-una-mujer_7071578_0.html
+Armengol descarta optar al liderazgo del PSOE y pide tiempo para decidir al sucesor de Sánchez (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-10/armengol-descarta-optar-al-liderazgo-del-psoe-y-pide-tiempo-para-decidir-al-sucesor-de-sanchez.html
+El PP llama a Vox a entender "el mandato" de las urnas y asegura que no habrá "ningún problema" para compartir Gobierno (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pp-llama-vox-entender-mandato-las-urnas-asegura-que-no-habra-ningun-problema-para-compartir-gobierno_7071566_0.html
+Abascal quiere sumar el Gobierno de Feijóo al futuro eje ultra París-Roma-Madrid (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html
+Los argumentos de PP y Vox contra el resultado de Melilla: supuesta “inscripción” de electores ausentes y un “triple” tránsito en frontera (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-10/los-argumentos-de-pp-y-vox-contra-el-resultado-de-melilla-supuesta-inscripcion-de-electores-ausentes-y-un-triple-transito-en-frontera.html
+El juez allana el camino ante una posible imputación de Sánchez: el Supremo podría investigar las cloacas sin asumir el caso SEPI (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/juez-allana-camino-ante-una-posible-imputacion-sanchez-supremo-podria-investigar-las-cloacas-sin-asumir-caso-sepi_7071312_0.html
