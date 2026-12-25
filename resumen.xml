@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Mi resumen en diez minutos</title>
+<link>https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/</link>
+<language>es</language>
+<description>Versión corta diaria.</description>
+<itunes:author>Privado</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<itunes:image href="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/portada2.jpg"/>
+<item>
+<title>2026-12-25 · Versión corta</title>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20261225</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20261225.mp3" length="4279917" type="audio/mpeg"/>
+<itunes:duration>534</itunes:duration>
+</item>
+</channel>
+</rss>

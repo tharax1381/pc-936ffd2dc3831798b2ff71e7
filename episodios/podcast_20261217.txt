@@ -1,0 +1,175 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Gemini Live Duplex 1 y Gemini Live 1 (DeepMind)
+https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+Gemini Titanium (DeepMind)
+https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+Gemini Decision 2 (DeepMind)
+https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+NVIDIA Nemotron 3.5 Decision (MarkTechPost)
+https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/
+Alibaba OpenGuardrail (MarkTechPost)
+https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/
+Rusia reclutó extranjeros con herramientas de IA (Ars Technica)
+https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/
+Los bots han tomado internet (MIT Technology Review)
+https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
+Harbor y las evaluaciones de agentes (Latent Space)
+https://latent.space/p/harbor/
+Descargas de Hugging Face como métrica (Interconnects)
+https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
+
+IA para mí
+Gemini agent en Workspace Business
+http://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html
+Antigravity y centro de descubrimiento de IA
+http://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html
+Agentes en Google Chat
+http://workspaceupdates.googleblog.com/2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html
+Fly Sprites como sandbox (Simon Willison)
+https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
+
+Empresas y tecnologías de Elon Musk
+Tesla suspende el Robotaxi en Round Rock (Electrek)
+https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/
+Permiso de pruebas sin conductor en California (Electrek)
+https://electrek.co/2026/12/16/tesla-california-driverless-testing-permit/
+FSD en el Reino Unido, probablemente en marzo de 2027
+https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027
+FSD V15.1.2 y Holiday Update
+https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes
+Paciente de Neuralink (Teslarati)
+https://www.teslarati.com/this-neuralink-patient-moved-his-bed-with-his-mind-thanks-to-an-unexpected-helper/
+
+Apple
+Acuerdo con Micron (9to5Mac)
+https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/
+Vision Pro, producto muerto (MacRumors)
+https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/
+Documentos de Epic (9to5Mac)
+https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/
+Impuesto digital de Brasil (9to5Mac)
+https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/
+Dónde está CarPlay Ultra (MacRumors)
+https://www.macrumors.com/2026/12/16/where-is-carplay-ultra/
+Cierre de foros de soporte (MacRumors)
+https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/
+HomeView (9to5Mac)
+https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/
+Donación del salón de baile (9to5Mac)
+https://9to5mac.com/2026/12/15/apple-asked-to-explain-white-house-ballroom-donation-in-potential-corruption-investigation/
+Modo oscuro de Safari en iOS 27.3 (Applesfera)
+https://www.applesfera.com/tutoriales/ios-27-3-pone-modo-oscuro-cualquier-web-safari-se-activa-segundos
+
+Apps iOS y macOS
+Skydive de OpenAI (Birchtree)
+https://birchtree.me/skydive-is-pretty-damn-impressive/
+Presentación de Skydive (Birchtree)
+https://birchtree.me/openai-introduced-skydive/
+
+Side hustles
+Proyecto en Hacker News
+https://news.ycombinator.com/item?id=50905886
+Undertone
+https://sparkyniner.github.io/undertone/
+
+Inversiones
+SEC y préstamos DeFi (Cointelegraph)
+https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration
+SEC y préstamos DeFi (The Block)
+https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866
+Investigador chino ataca la criptografía de Bitcoin con IA (Decrypt)
+https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography
+Robinhood y la licencia de banco fiduciario (The Block)
+https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856
+Reforma fiscal holandesa (Cointelegraph)
+https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax
+
+Inversiones para mí
+Ibex 35 y frenazo de la economía europea (Finanzas.com)
+https://www.finanzas.com/ibex-35/frenazo-economia-europea-acelera-castigo-ibex-35.html
+Euríbor en la víspera de la reunión del BCE (Finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-tasa-vuelve-subir-vispera-reunion-bce.html
+Deducción de autónomos para 2027 (El Blog Salmón)
+https://www.elblogsalmon.com/mundo-laboral/hacienda-cambia-normas-para-2027-sube-a-miles-autonomos-1-000-euros-deduccion-gastos-dificiles-justificar-aumenta-5-deduccion-irpf
+
+Ciencia y Tecnología
+GPT-6.3 Astra reconstruye una factura rota (Xataka)
+https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes
+IA y protección HDMI (Xataka)
+https://www.xataka.com/televisores/ia-no-solo-ha-acelerado-ciberataques-tambien-ha-ayudado-a-saltarse-proteccion-anticopia-hdmi
+Coches VEEF en el Parlamento Europeo (Xataka)
+https://www.xataka.com/movilidad/que-veef-coches-combustion-que-parlamento-europeo-quiere-contar-como-cero-emisiones
+Asteroides que giran muy rápido (Quanta Magazine)
+https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/
+
+Mejora personal
+Claude Duet (Lifehacker)
+https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey
+Diez trucos de copia de seguridad para Mac (Lifehacker)
+https://lifehacker.com/tech/10-backup-hacks-every-mac-user-should-know
+Internet se está muriendo (Cal Newport)
+https://calnewport.com/
+
+Aeronáutica y Espacio
+ESA, transporte de tripulación y IMM26 (NASASpaceFlight)
+https://www.nasaspaceflight.com/2026/12/esa-imm26/
+TSB y el A220 de Air Baltic (FlightGlobal)
+https://www.flightglobal.com/ops-safety/2026/12/tsb-warns-certification-gaps-missed-a220-dual-engine-shutdown-flaw/
+Primer 737-7 a Southwest (AeroTime)
+https://www.aerotime.aero/articles/boeing-delivers-first-737-7-max-southwest-airlines-delay
+Paracaídas de Gaganyaan (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/india-drop-tests-crew-module-parachute-design-ahead-of-first-gaganyan-mission/
+Horizon Cavorite X7 (FlightGlobal)
+https://www.flightglobal.com/evtol/2026/12/horizon-holds-to-2027-first-flight-target-for-cavorite-x7/
+Airbus amplía Kinston (AeroTime)
+https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate
+Sentinel sube a 185.000 millones (Breaking Defense)
+https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/
+F-16 rumano derriba un globo (AeroTime)
+https://www.aerotime.aero/articles/romanian-f-16-shoots-down-weather-balloon
+
+Simulación 3D, CAE y FEM
+Apantallamiento de cables en 3D (COMSOL)
+https://www.comsol.com/blogs/analyzing-cable-shielding-and-bonding-in-3d
+HyperWorks 2026 (Altair)
+https://altair.com/hyperworks-2026
+
+Fútbol (Real Madrid)
+Mourinho reparte descansos (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-reparte-descansos-dejara-seis-titulares-viajar-avila.html
+Mourinho y los agentes de Endrick (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/16/mourinho-lanza-agentes-endrick-le-dieran-tranquilidad-psicologica-igual-jugaba.html
+Huijsen lesionado (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html
+Asamblea de Dubái (Marca)
+https://www.marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html
+Nico Paz (Marca)
+https://www.marca.com/futbol/liga-italiana/2026/12/16/nico-paz-real-madrid-pendiente-habla-futuro-rinde-cesc-fabregas.html
+
+Cine y series
+Avengers Doomsday (Variety)
+https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/
+Clark Gable con IA (Variety)
+https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/
+Demanda de la familia Crichton (Variety)
+https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/
+Jimmy Kimmel renueva (Hollywood Reporter)
+https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/
+Frankenstein, versión extendida (Espinof)
+https://www.espinof.com/netflix/oficial-netflix-anuncia-fecha-estreno-version-extendida-sus-mejores-peliculas-gano-3-oscar
+
+Política en España
+De Cos presidirá el BCE (The Objective)
+https://theobjective.com/internacional/2026-12-16/lideres-ue-ratifican-de-cos-sustituira-lagarde-bce-febrero/
+Sentencia de Kitchen y fondos reservados (ABC)
+https://www.abc.es/espana/tribunal-kitchen-afirma-fondos-reservados-inmunes-control-20261217015345-nt.html
+Gamarra descarta el indulto (The Objective)
+https://theobjective.com/espana/politica/2026-12-16/gamarra-descarta-feijoo-indulte-fernandez-diaz-kitchen/
+Tellado y el traspaso de poderes (The Objective)
+https://theobjective.com/espana/politica/2026-12-16/tellado-conocer-cuentas-traspaso-poderes-eficaz/
+PP y Vox, remigración (ABC)
+https://www.abc.es/espana/pp-vox-chocan-definir-remigracion-pacto-gobierno-20261217015321-nt.html
+Presupuestos de Castilla y León (ABC)
+https://www.abc.es/espana/castilla-leon/castilla-leon-primera-comunidad-gobierno-ppvox-tener-20261216213958-nt.html

@@ -1,0 +1,409 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator (Latent Space)
+https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/
+How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed (Latent Space)
+https://latent.space/p/yc-ai/
+Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model (MarkTechPost)
+https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/
+
+IA para mí
+🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review
+My honest Opus 5.6 and Sonnet 5.6 review (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas
+
+Elon Musk
+SpaceX completes Starship booster catch on Flight 16 as Ship 43 reaches orbit (TESLARATI)
+https://www.teslarati.com/spacex-starship-flight-16-booster-catch/
+SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids (Not a Tesla App)
+https://www.notateslaapp.com/news/5228/spacex-and-elon-musk-donate-shares-to-92-million-us-kids
+Tesla Expected to Deliver First Cybercab in Next 48 Hours (Not a Tesla App)
+https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours
+Tesla could have its first Cybercab police vehicle in Texas (TESLARATI)
+https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/
+SpaceX shares arrive in kids’ Trump Accounts, Musk says more on the way (TESLARATI)
+https://www.teslarati.com/spacex-shares-arrive-in-kids-trump-accounts-musk-says-more-on-the-way/
+Starship Flight 16 aims to catch both booster and ship for the first time in history (TESLARATI)
+https://www.teslarati.com/spacex-starship-flight-16-launch-retry/
+Tesla Assisted Driving gets its newest approval in Europe (TESLARATI)
+https://www.teslarati.com/tesla-assisted-driving-newest-approval-europe-switzerland/
+Tesla Cybercab riders recount police chase during their “robo-date” (TESLARATI)
+https://www.teslarati.com/tesla-cybercab-riders-police-chase/
+Tesla App Update Adds Cybercab Support Ahead of Deliveries (Not a Tesla App)
+https://www.notateslaapp.com/news/5224/tesla-app-update-adds-cybercab-support-ahead-of-deliveries
+Tesla app gives Cybercab owners a Banish style drop off (TESLARATI)
+https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/
+Starship Flight 16 launches and completes first V3 Booster catch (NASASpaceFlight.com)
+https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/
+
+Apple
+(Sponsor) Obscura VPN: What if Private Relay worked for every app? (Six Colors)
+https://sixcolors.com/feed-only/2026/12/obscura-vpn-what-if-private-relay-worked-for-every-app-2/
+Sponsor: Magic Lasso Adblock: Effortlessly Block Ads on Your iPhone, iPad, Mac, and Apple TV (512 Pixels)
+https://512pixels.net/2026/12/sponsor-magic-lasso-adblock-effortlessly-block-ads-on-your-iphone-ipad-mac-and-apple-tv/
+
+Apps iOS y macOS
+Readwise Books (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/readwise
+Raycast Agents (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/raycast
+Descript Expand Frame & Erase (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/descript
+
+Side hustles
+🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review
+My honest Opus 5.6 and Sonnet 5.6 review (Lenny's Newsletter)
+https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas
+
+Inversiones
+BlackRock, VanEck funds rank highest in Solana token risk assessment (Cointelegraph.com News)
+https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+El BCE avisa sobre la ciberseguridad en la banca: “Debemos prepararnos para ataques a una velocidad y escala mucho más alta” (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/el-bce-avisa-sobre-la-ciberseguridad-en-la-banca-debemos-prepararnos-para-ataques-a-una-velocidad-y-escala-mucho-mas-alta.html
+El Tesoro eleva a 60.000 millones la emisión neta para 2027 en pleno repunte del coste de la deuda (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/el-tesoro-eleva-a-60000-millones-la-emision-neta-para-2027-en-pleno-repunte-del-coste-de-la-deuda.html
+El Ibex consolida los 19.000 con un alza del 0,7% de la mano de Wall Street (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-bolsa-y-el-ibex-35.html
+Enagás cae en Bolsa un 7% tras la propuesta de la CNMC de recortar la retribución gasística (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/enagas-cae-en-bolsa-mas-de-un-7-tras-la-propuesta-de-la-cnmc-de-recortar-la-retribucion-gasistica.html
+La producción de petróleo ruso baja al menor nivel en un cuarto de siglo por los ataques de Ucrania (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-produccion-de-petroleo-ruso-baja-al-menor-nivel-en-un-cuarto-de-siglo-por-los-ataques-de-ucrania.html
+La primera vez compró un coche, la segunda una casa: lecciones de una doble ganadora del Gordo de Navidad (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-21/la-primera-vez-compro-un-coche-la-segunda-una-casa-lecciones-de-una-doble-ganadora-del-gordo-de-navidad.html
+El BBVA avisa a sus clientes para que no faciliten sus claves a la IA (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html
+Anthropic llega al Nasdaq 100 con un alza de casi el 90% y Técnicas Reunidas vuelve al Ibex (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/anthropic-llega-al-nasdaq-100-con-un-alza-de-casi-el-90-y-tecnicas-reunidas-vuelve-al-ibex.html
+
+Inversiones para mí
+El IBEX 35 resucita el rally de Navidad (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-resucita-rally-navidad.html
+Enagás se hunde en el IBEX 35 tras el inesperado golpe de la CNMC a sus ingresos (finanzas.com)
+https://www.finanzas.com/ibex-35/enagas-hunde-ibex-35-inesperado-golpe-cnmc-sus-ingresos.html
+El plan de Altria para esquivar la opa en Logista hunde la acción (finanzas.com)
+https://www.finanzas.com/ibex-35/plan-altria-esquivar-opa-logista-hunde-accion.html
+El IBEX 35 sale al alza y busca los 19.200 puntos (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-arranca-semana-navidad-fuelle-pendiente-inflacion.html
+La cuenta de ahorro que ofrece un 3,40 % TAE durante el primer trimestre (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-ahorro-ofrece-340-tae-primer-trimestre.html
+Los tres valores del IBEX 35 llamados a tomar el relevo de la banca en 2027 (finanzas.com)
+https://www.finanzas.com/ibex-35/tres-valores-ibex-35-llamados-tomar-relevo-banca-2027.html
+La trampa de los beneficios récord que trae de cabeza a Wall Street (finanzas.com)
+https://www.finanzas.com/mercados/trampa-beneficios-record-trae-cabeza-wall-street.html
+Los 3.000 millones que condicionan el futuro del dividendo de Enagás (finanzas.com)
+https://www.finanzas.com/ibex-35/3-000-millones-condicionan-futuro-dividendo-enagas.html
+
+Ciencia y Tecnología
+OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija» (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/
+
+Mejora personal
+Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place (Lifehacker)
+https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS
+I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For (Lifehacker)
+https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS
+
+Aeronáutica y Espacio
+Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ (NASA)
+https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
+One down: SpaceX captures Starship booster and awaits return of upper stage (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/
+NASA Looks Ahead to Moon Base Mission Control (NASA)
+https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/
+SpaceX Super Heavy Booster Heads to Launch Pad (NASA)
+https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/
+MQ-25A Stingray Arrives at NAS Patuxent River (The Aviationist)
+https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/
+US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight (Defense News)
+https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/
+Air Canada takes delivery of first 787-10 (FlightGlobal)
+https://www.flightglobal.com/fleets/2026/12/air-canada-takes-delivery-of-first-787-10/
+First Vietjet A330neo lands in Ho Chi Minh City, first of 40 widebodies on order (AeroTime)
+https://www.aerotime.aero/articles/first-vietjet-a330neo-lands-in-ho-chi-minh-city-first-of-40-widebodies-on-order
+ESA looks to repurpose Gateway space station modules after NASA’s lunar base shift (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/esa-looks-to-repurpose-gateway-space-station-modules-after-nasas-lunar-base-shift/
+New Chinese fighter appears in skies over Guizhou (FlightGlobal)
+https://www.flightglobal.com/fixed-wing/2026/12/new-chinese-fighter-appears-in-skies-over-guizhou/
+VietJet takes delivery of first A330neo (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/vietjet-takes-delivery-of-first-a330neo/
+SpaceX catches first Version 3 Super Heavy booster amid Starship Flight 16 mission (Spaceflight Now)
+https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival (AeroTime)
+https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+El peaje de la juventud que Endrick no quiere pagar (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/peaje-juventud-endrick-quiere-pagar.html
+Dejó en silencio a todo San Mamés: la impactante secuencia de la lesión de Beñat Prados (Fútbol en AS.com)
+https://as.com/futbol/videos/dejo-en-silencio-a-todo-san-mames-la-impactante-secuencia-de-la-lesion-de-benat-prados-f202612-v/
+Prados, la más grave, Gere y Galarreta caen en combate (Fútbol en AS.com)
+https://as.com/futbol/prados-la-mas-grave-gere-y-galarreta-caen-en-combate-f202612-n/
+Un Athletic indestructible (Fútbol en AS.com)
+https://as.com/futbol/el-athletic-es-indestructible-f202612-n/
+Roberto López baila bajo la lluvia (Fútbol en AS.com)
+https://as.com/futbol/segunda/roberto-lopez-baila-bajo-la-lluvia-f202612-n/
+Cucurella sorprende a Trent con el nombre del famoso con el que le gustaría cenar esta Navidad: "Voy a hablar con él de negocios" (Real Madrid // marca)
+https://www.marca.com/tiramillas/sociedad/2026/12/21/cucurella-sorprende-trent-nombre-famoso-le-gustaria-cenar-navidad-hablar-negocios.html
+El año récord de Jesé (Fútbol en AS.com)
+https://as.com/futbol/el-ano-record-de-jese-f202612-n/
+Llorente: “Ganar la Champions en casa sería más especial que el Mundial” (Fútbol en AS.com)
+https://as.com/futbol/primera/llorente-ganar-la-champions-en-casa-seria-mas-especial-que-el-mundial-f202612-n/
+Lo nunca visto en el United (Fútbol en AS.com)
+https://as.com/futbol/internacional/united-ruina-total-f202612-n/
+Negocios con Kardashian y devoción por Doncic: el divertido reto navideño del Madrid (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/negocios-kardashian-devocion-doncic-divertido-reto-navideno-madrid.html
+Pithwise sigue esperando y Braulio hace marcha con lo que tiene (Fútbol en AS.com)
+https://as.com/futbol/primera/pithwise-sigue-esperando-y-braulio-hace-marcha-con-lo-que-tiene-f202612-n/
+El Barça y Bartomeu, imputados por delito fiscal (Fútbol en AS.com)
+https://as.com/futbol/el-barca-y-bartomeu-imputados-por-delito-fiscal-f202612-n/
+Un Madrid de muro y martillo (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/madrid-muro-martillo.html
+"Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/21/diomande-jugador-vini-asumirlo-revertirlo.html
+Oficial: Roberto Martínez por Pochettino (Fútbol en AS.com)
+https://as.com/futbol/internacional/oficial-roberto-martinez-por-pochettino-f202612-n/
+Un Mundial de 22.000 millones (Fútbol en AS.com)
+https://as.com/futbol/internacional/un-mundial-de-22000-millones-f202612-n/
+La explicación del metodo Mourinho: "Cuando funciona, no lo toca" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/21/explicacion-metodo-mourinho-funciona-toca.html
+Vini se marcha a Brasil huyendo de la polémica: "Una semana en paz" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/vini-marcha-brasil-huyendo-polemica-semana-paz.html
+El año redondo de Mbappé (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/ano-redondo-mbappe.html
+David Sánchez, a Mourinho: "No eres líder porque hay un equipo y un entrenador que lo están haciendo infinitamente mejor que tú" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/21/david-sanchez-mourinho-lider-hay-equipo-entrenador-estan-haciendo-infinitamente-mejor.html
+Es difícil ser Vinicius (Fútbol en AS.com)
+https://as.com/futbol/primera/es-dificil-ser-vinicius-f202612-n/
+Pablo Villa se rinde a Mbappé: "Hemos llegado a un punto en el que esperamos el gol antes de que se produzca" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/21/pablo-villa-rinde-mbappe-hemos-llegado-punto-esperamos-gol-produzca.html
+Las teorías de la conspiración mundial de un ex del Madrid: cinco ideas y el "mito de Cristiano" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/teorias-conspiracion-mundial-ex-madrid-cinco-ideas-mito-cristiano.html
+¿Crees que ha habido una mano negra contra el Madrid? (Fútbol en AS.com)
+https://as.com/futbol/primera/crees-que-ha-habido-una-mano-negra-contra-el-madrid-f202612-n/
+En busca del mejor Mbappé (Fútbol en AS.com)
+https://as.com/futbol/primera/en-busca-del-mejor-mbappe-f202612-n/
+Valdano revisa el nuevo "estatus" de Vinicus en el Madrid y la dificultad de Mourinho para legislarlo (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/21/valdano-revisa-nuevo-estatus-vinicus-madrid-dificultad-mourinho-legislarlo.html
+Más resultado que partido (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/21/resultado-partido.html
+El doblete de Mbappé en el día de su 28 cumpleaños en imágenes (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/el-doblete-de-mbappe-en-el-dia-de-su-cumpleanos-en-imagenes-f202612-f/
+El Madrid hizo lo que tenía que hacer (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/20/madrid-hizo-tenia.html
+El desplante de Vinicius a Chendo (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html
+Uno a uno del Real Madrid contra el Deportivo: valoración y comentarios (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html
+A qué hora es el Deportivo - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports (Real Madrid // marca)
+https://www.marca.com/futbol/primera-division/2026/12/20/que-hora-deportivo-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html
+Las imágenes del Celta - Atlético de Madrid (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/las-imagenes-del-celta-atletico-de-madrid-f202612-f/
+El Castilla aumenta las pesadillas antes de Navidad del Huesca (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/castilla-aumenta-pesadillas-navidad-huesca.html
+La felicitación más especial para Mbappé en su 28º cumpleaños (Real Madrid // marca)
+https://www.marca.com/tiramillas/sociedad/2026/12/20/felicitacion-especial-mbappe-28-cumpleanos.html
+Casademont Zaragoza - Real Madrid: horario y dónde ver hoy en TV el partido de la Liga Endesa (Real Madrid // marca)
+https://www.marca.com/baloncesto/acb/2026/12/20/casademont-zaragoza-real-madrid-horario-ver-hoy-tv-partido-liga-endesa.html
+Deportivo de A Coruña - Real Madrid: horario, dónde ver hoy en TV y canal del partido de LaLiga EA Sports (Real Madrid // marca)
+https://www.marca.com/futbol/primera-division/2026/12/20/deportivo-coruna-real-madrid-horario-donde-ver-hoy-tv-canal-partido-laliga-ea-sports.html
+Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html
+
+Cine y series
+Robert De Niro (83 años): "No tengas miedo de fracasar. Atrévete a arriesgar, porque si no lo intentas, nunca lo sabrás" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238283/
+2 meses después de verse en cines, se estrena en ‘streaming’ una de las películas que más me han impactado este año (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238262/
+Tras el éxito en taquilla de 'Vengadores: Doomsday', los cinco estrenos más grandes de la historia del cine son de Marvel (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238223/
+'Vengadores: Doomsday' podría haber tenido el mayor giro de guion de la historia de Marvel. Lo contaron desde el minuto uno. (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238178/
+Más de 10.000 millones en taquilla: la fuerza combinada de 'Vengadores: Doomsday' y 'Dune: Parte tres' supera un hito por primera vez en 7 años (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238154/
+La película más misteriosa de Makoto Shinkai, hasta ahora: Revelados el título, trama y su esperado estreno (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237990/
+Una película de acción y ciencia ficción única en su especie: no es una joya pero solo dura 1 hora y media (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237898/
+
+Política en España
+Una mayoría para poner fin al 'congelador de Armengol' (RSS de noticias de espana)
+https://www.abc.es/espana/mayoria-poner-fin-congelador-armengol-20261222012724-nt.html
+Vox gana fuerza para negociar ministerios tras hacerse el PP con las presidencias de las Cortes (RSS de noticias de espana)
+https://www.abc.es/espana/vox-gana-fuerza-negociar-ministerios-tras-hacerse-20261222012638-nt.html
+El Supremo avisa de que el indulto a García Ortiz abre la puerta a perdonar también la 'Kitchen' o a Ábalos (RSS de noticias de espana)
+https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html
+Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html
+Moncloa reivindica el indulto y cumple con 'su' fiscal general: «No nos hemos escondido» (RSS de noticias de espana)
+https://www.abc.es/espana/moncloa-defiende-indulto-cumple-fiscal-general-escondido-20261222012437-nt.html
+El agresor de Mazón aprovechó que el ex presidente paseaba sin escolta por el centro de Alicante (okdiario.com)
+https://okdiario.com/comunidad-valenciana/agresor-mazon-aprovecho-que-ex-presidente-paseaba-sin-escolta-centro-alicante-21448171
+El PSOE pacta ceder un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en la del Senado (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/psoe-pacta-ceder-un-puesto-erc-mesa-congreso-otro-frente-amplio-senado_7076451_0.html
+Page se desmarca de Sánchez y rechaza el indulto a García Ortiz: «No estoy de acuerdo» (The Objective)
+https://theobjective.com/espana/politica/2026-12-21/page-desmarca-sanchez-rechaza-indulto-garcia-ortiz/
+Page rechaza el indulto a García Ortiz y no se descarta para liderar el PSOE: "Hay mucha gente que sabe lo que está en mi cabeza" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/page-rechaza-indulto-garcia-ortiz-no-se-descarta-para-liderar-psoe-hay-mucha-gente-que-sabe-que-esta-mi-cabeza_7076443_0.html
+SpaceX lanza Starship con el objetivo de recuperar sus dos etapas por primera vez (The Objective)
+https://theobjective.com/tecnologia/2026-12-21/spacex-lanza-starship-objetivo-recuperar-etapas-primera-vez/
+El agresor de Carlos Mazón se entrega en una comisaría de Alicante (RSS de noticias de espana)
+https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html
+García-Page en ‘El Hormiguero’ sobre la derrota de Sánchez: «Va a haber menos guerras en las cenas de Navidad este año» (okdiario.com)
+https://okdiario.com/cool/television/garcia-page-hormiguero-sobre-derrota-sanchez-va-haber-menos-guerras-cenas-navidad-este-ano-21447941
+Bolaños llamó a Génova para informarles del indulto cuando la noticia llevaba horas publicada (okdiario.com)
+https://okdiario.com/espana/bolanos-llamo-genova-informarles-del-indulto-este-lunes-cuando-noticia-llevaba-horas-publicada-21446794
+El PSOE confirma a Patxi López como portavoz en el Congreso, como adelantó OKDIARIO (okdiario.com)
+https://okdiario.com/espana/psoe-confirma-patxi-lopez-como-portavoz-congreso-como-adelanto-okdiario-21447966
+Indignación en el Supremo por el indulto a García Ortiz: "Es una aberración" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html
+El PP denuncia que el Gobierno deja "vendido" a Feijóo en la negociación de los Presupuestos europeos (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html
+Primer acuerdo nacional PP-Vox sin disipar las dudas: "No sabemos aún si quieren entrar al Gobierno o no" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html
+El agresor de Mazón tras golpearle en plena calle: «¡Hijo de puta, por tu culpa la casa de mi abuela se inundó» (okdiario.com)
+https://okdiario.com/comunidad-valenciana/agresor-mazon-golpearle-plena-calle-hijo-puta-tu-culpa-casa-abuela-inundo-21447891
+Banco Santander reduce a 1.730 los afectados por el ERE y mejora las indemnizaciones (The Objective)
+https://theobjective.com/economia/2026-12-21/banco-santander-reduce-1-730-ere-mejora-indemnizaciones/
+ERC entrará en la Mesa del Congreso por primera vez gracias al PSOE, pero la derecha conserva la mayoría (España)
+https://www.elconfidencial.com/espana/2026-12-21/erc-congreso-psoe-senado-frente-amplio_4489780/
+El PSOE cede un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en el Senado (The Objective)
+https://theobjective.com/espana/politica/2026-12-21/psoe-erc-congreso-frente-amplio-senado/
+Bolaños informó al PP sobre el indulto a García Ortiz tras publicarlo la prensa (The Objective)
+https://theobjective.com/espana/politica/2026-12-21/bolanos-pp-indulto-garcia-ortiz-prensa/
+El violento agresor de Mazón, un alicantino de 22 años, se entrega en una comisaría de Alicante (okdiario.com)
+https://okdiario.com/comunidad-valenciana/agresor-mazon-alicantino-22-anos-entrega-comisaria-alicante-21446454
+El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html
+El PSOE coloca a María Jesús Montero como vicepresidenta del Senado (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/psoe-coloca-maria-jesus-montero-vicepresidenta-senado-20261221204247-nts.html
+El joven de 22 años que agredió a Carlos Mazón en Alicante se entrega a la Policía (The Objective)
+https://theobjective.com/espana/comunidad-valenciana/2026-12-21/joven-agredio-carlos-mazon-alicante-entrega-policia/
+Giro histórico en la Lotería de Navidad: los niños de San Ildefonso cantarán el 22 de diciembre con 101.807 bolas nuevas de madera de boj (okdiario.com)
+https://okdiario.com/loteria-navidad/giro-historico-loteria-navidad-ninos-san-ildefonso-cantaran-22-diciembre-101-807-bolas-nuevas-madera-boj-21355150
+Un joven agrede a golpes a Carlos Mazón en plena calle en Alicante (RSS de noticias de espana)
+https://www.abc.es/espana/comunidad-valenciana/joven-agrede-golpes-carlos-mazon-plena-calle-20261221151536-nt.html
+Burnham recuerda a Feijóo la «importancia de respetar el acuerdo» sobre Gibraltar (The Objective)
+https://theobjective.com/internacional/2026-12-21/burnham-feijoo-respeto-acuerdo-gibraltar/
+Qué es la pedrea de la Lotería de Navidad 2026 y cuánto dinero se gana (okdiario.com)
+https://okdiario.com/loteria-navidad/que-pedrea-loteria-navidad-2026-cuanto-dinero-gana-21424640
+"Me compraría mi casa para vivir con mis cuatro hijos": los sueños de quienes apuran las horas para comprar Lotería de Navidad (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/loterias/loteria-navidad/me-compraria-mi-casa-para-vivir-con-mis-cuatro-hijos-los-suenos-quienes-apuran-las-horas-para-comprar-loteria-navidad_7076428_0.html
+Fernando Alonso cambia el sufrimiento de la F1 por las dunas del Dakar: «No pude resistirme» (okdiario.com)
+https://okdiario.com/deportes/fernando-alonso-cambia-sufrimiento-f1-dunas-del-dakar-no-pude-resistirme-21447788
+El PSOE no sabe qué números de lotería juega cada sede ni cuántas participaciones vende, advierte el Tribunal de Cuentas (okdiario.com)
+https://okdiario.com/loteria-navidad/psoe-no-sabe-que-numeros-loteria-juega-cada-sede-ni-cuantas-participaciones-vende-advierte-tribunal-cuentas-21375414
+Ultimátum del Supremo a García Ortiz: tiene 10 días para pagar los 39.009 € al abogado de González Amador por las costas (okdiario.com)
+https://okdiario.com/espana/ultimatum-del-supremo-garcia-ortiz-tiene-10-dias-pagar-39-009-abogado-gonzalez-amador-costas-21446638
+Vibra Mahou Day en Valencia: horarios de los conciertos del 26 de diciembre (RSS de noticias de espana)
+https://www.abc.es/espana/comunidad-valenciana/vibra-mahou-day-valencia-horarios-conciertos-diciembre-20261221193738-nt.html
+El Real Madrid jugará ante el Europa en el día de Reyes: estos son los horarios de la Copa del Rey (okdiario.com)
+https://okdiario.com/diariomadridista/copa-del-rey/real-madrid-jugara-europa-dia-reyes-estos-son-horarios-copa-del-rey-21447584
+El PSOE apuesta por mantener portavoces y dar a Armengol la vicepresidencia del Congreso (The Objective)
+https://theobjective.com/espana/politica/2026-12-21/psoe-portavoces-armengol-vicepresidencia-congreso/
+Primer tráiler de la tercera temporada de ‘The Pitt’: el doctor Robby regresa y una amenaza puede cerrar para siempre el hospital (okdiario.com)
+https://okdiario.com/cool/television/primer-trailer-tercera-temporada-the-pitt-doctor-robby-regresa-amenaza-puede-cerrar-siempre-hospital-21447160
+Comprobar Eurodreams: resultados de hoy lunes 21 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-lunes-21-diciembre-2026_7076406_0.html
+Comprobar ONCE: resultados de hoy, lunes 21 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-lunes-21-diciembre-2026_7076405_0.html
+Comprobar Primitiva: resultados de hoy, lunes 21 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-lunes-21-diciembre-2026_7076403_0.html
+Comprobar Bonoloto: resultados de hoy, lunes 21 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-lunes-21-diciembre-2026_7076404_0.html
+¿Puede no salir el Gordo de la Lotería de Navidad 2026? Esto es lo que pasaría si nadie gana el premio (okdiario.com)
+https://okdiario.com/loteria-navidad/puede-no-salir-gordo-loteria-navidad-2026-esto-lo-que-pasaria-si-nadie-gana-premio-21441300
+Arthur Schopenhauer, filósofo: «Los primeros cuarenta años de vida nos dan el texto; los treinta siguientes, el comentario» (okdiario.com)
+https://okdiario.com/curiosidades/arthur-schopenhauer-filosofo-primeros-cuarenta-anos-vida-nos-dan-texto-treinta-siguientes-comentario-21440201
+Las noticias del 21 de diciembre de 2026 (The Objective)
+https://theobjective.com/podcasts/sumario-de-tarde-podcast/sumario-tarde-noticias-21-diciembre-2026/
+En Sumario de tarde: del indulto a García Ortiz al primer acuerdo entre PP y Vox (The Objective)
+https://theobjective.com/espana/2026-12-21/sumario-tarde-indulto-garcia-ortiz-acuerdo-pp-vox/
+Actualidad política, en directo: negociaciones PP-Vox, traspaso de poderes, ministros de Feijóo y última hora del indulto a García Ortiz (okdiario.com)
+https://okdiario.com/espana/actualidad-politica-directo-negociaciones-pp-vox-traspaso-poderes-ministros-feijoo-ultima-hora-del-indulto-garcia-ortiz-21440921
+Un joven veinteañero, con chándal oscuro y cuatro puñetazos en la cabeza: todo lo que se sabe de la agresión a Carlos Mazón (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/comunidad-valenciana/un-joven-unos-25-anos-con-chandal-oscuro-cuatro-punetazos-cabeza-todo-que-se-sabe-agresion-carlos-mazon_7076384_0.html
+Por qué se están multiplicando los ciberataques en España este final de año (okdiario.com)
+https://okdiario.com/tecnologia/que-estan-multiplicando-ciberataques-espana-este-final-ano-21446924
+Nerea, albañil española trabajando en Australia: «Si soy lenta no es porque sea mujer, sino porque soy principiante» (okdiario.com)
+https://okdiario.com/economia/nerea-albanil-espanola-trabajando-australia-si-soy-lenta-no-porque-sea-mujer-sino-porque-principiante-20741570
+Éste es el agresor que propinó a Carlos Mazón cuatro puñetazos en la cabeza cuando caminaba por el centro de Alicante (okdiario.com)
+https://okdiario.com/comunidad-valenciana/este-agresor-que-propino-carlos-mazon-cuatro-punetazos-cabeza-cuando-caminaba-centro-alicante-21445485
+El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html
+Moncloa pide "respeto" al PP tras el indulto a García Ortiz: "Ya dijimos que acatábamos la sentencia, pero que no la compartíamos" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/moncloa-pide-respeto-pp-tras-indulto-garcia-ortiz-ya-dijimos-que-acatabamos-sentencia-pero-que-no-compartiamos_7076215_0.html
+Cuatro detenidos por una oleada de robos en comercios y coches (España)
+https://www.elconfidencial.com/espana/2026-12-21/guardia-civil-detiene-cuatro-robos-1tna-1tps_4489458/
+Un desconocido agrede a Carlos Mazón con cuatro puñetazos en la cabeza cuando caminaba por el centro de Alicante (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/comunidad-valenciana/un-desconocido-agrede-carlos-mazon-cuando-caminaba-por-centro-alicante_7076255_0.html
+Las asociaciones de fiscales y jueces discrepan sobre el indulto a García Ortiz (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/las-asociaciones-de-fiscales-y-jueces-discrepan-sobre-el-indulto-a-garcia-ortiz.html
+El Gobierno da por superada la crisis en Ceuta pese a que aún quedan más de 7.000 inmigrantes (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gobierno-da-por-superada-crisis-ceuta-pese-que-aun-quedan-mas-7-000-inmigrantes_7076113_0.html
+El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando "puntos de encuentro en lo referido al Ejecutivo" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html
+Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia” (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html
+El Gobierno ve "reconducida" la crisis en Ceuta y cifra en 20.000 los retornos a Marruecos (España)
+https://www.elconfidencial.com/espana/2026-12-21/crisis-ceuta-migrantes-retornos-marruecos-1tps_4489308/
+Feijóo cierra un acuerdo con Vox para el Congreso y el Senado: el PP presidirá las dos Cámaras (España)
+https://www.elconfidencial.com/espana/2026-12-21/el-pp-cierra-un-primpresidira-el-congreso-y-el-senado-tras-cerrar-un-primer-acuerdo-con-vox_4489305/
+Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo? (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html
+Las víctimas del accidente del Alvia reciben con indiferencia el indulto al maquinista: "La responsabilidad está mucho más arriba" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/las-victimas-accidente-alvia-reciben-con-indiferencia-indulto-maquinista-responsabilidad-esta-mucho-mas-arriba_7076210_0.html
+El PP presidirá el Congreso y el Senado tras alcanzar un pacto con Vox (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pp-presidira-congreso-senado-tras-alcanzar-un-pacto-con-vox_7076226_0.html
+Moncloa defiende su indulto 'in extremis' al ex fiscal general: "La Justicia hizo su trabajo y el Gobierno hace uso de su prerrogativa" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b291e2fe85ece646c8b4587.html
+Vox pide asiento en la Mesa del Congreso y confirma que es uno de los puntos en negociación con el PP: "No está cerrado" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b290915e4d4d827728b4584.html
+García Ortiz agradece a Sánchez el indulto: "Una reparación simbólica a un fallo profundamente injusto" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/garcia-ortiz-agradece-sanchez-indulto-una-reparacion-simbolica-un-fallo-profundamente-injusto_7076184_0.html
+La ciberseguridad como arma de paz: España conoce bien lo que ocurre cuando fallan las defensas (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b290822e9cf4aa92c8b457f.html
+Vox considera que el indulto a García Ortiz es "una traición a España" y cree que el próximo Gobierno tendrá que restablecer la confianza (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/vox-considera-que-indulto-garcia-ortiz-es-una-traicion-espana-cree-que-proximo-gobierno-tendra-que-restablecer-confianza_7076104_0.html
+Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html
+González Amador recurrirá el indulto del Gobierno al ex fiscal general ante el Supremo (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-ante-supremo_7076107_0.html
+Una decisión sin apenas consecuencias prácticas para el ex fiscal general y que aún no es definitiva: va a ser recurrida por la víctima, González Amador (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b28f362fc6c83be538b458a.html
+Feijóo acusa a Sánchez de cerrar "ocho años de impunidad" con el perdón al fiscal general y promete no indultar a corruptos (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/feijoo-acusa-sanchez-cerrar-ocho-anos-impunidad-con-perdon-fiscal-general-promete-no-indultar-corruptos_7076091_0.html
+El Gobierno justifica el indulto a García Ortiz en que "su finalidad fue preservar el prestigio de la Fiscalía" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gobierno-justifica-indulto-garcia-ortiz-que-su-finalidad-fue-preservar-prestigio-fiscalia_7076038_0.html
+Alberto González Amador recurrirá el indulto al ex fiscal general del Estado (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html
+La lista de los 10 fugitivos más buscados en España: violadores, narcos, 'El Ruso' y una sola mujer (España)
+https://www.elconfidencial.com/espana/2026-12-21/diez-fugitivos-mas-buscados-espana-1tps_4488932/
+Indulto, amnistía, amparo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/indulto-amnistia-amparo.html
+El Supremo condenó dividido a García Ortiz por una filtración cuyo autor material se desconoce (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/el-supremo-condeno-dividido-a-garcia-ortiz-por-una-filtracion-cuyo-autor-material-se-desconoce.html
+El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html
+Los argumentos del indulto: "García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html
+Indulto a García Ortiz, en directo | El PP asegura que en el gobierno de Feijóo no habrá indultos para "corruptos" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/ultimas-noticias-indulto-fiscal-general-alvaro-garcia-ortiz-reacciones-consejo-ministros-medidas-escudo-social-directo_7075975_6.html
+Sánchez ultima la herencia a Feijóo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html
+Del banquero Alfredo Sáenz a los militares del Yak-42: 494 indultos de otros presidentes en funciones pero ninguno a un fiscal general del Estado (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html
+El Gobierno acusa al PP de "generar polémicas vacías" con el traspaso de poderes para desviar el foco de su negociación con Vox (España // elmundo)
+https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html
+El Gobierno indulta a su fiscal general del Estado como último acto de la 'era Sánchez' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html
+El PP afirma que el PSOE se marcha del Gobierno "indultando delincuentes" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/20/6b28544e21efa08d6f8b4578.html
+Colofón a la era del abrazo al 'lawfare' desde Moncloa: García Ortiz, símbolo del choque de Sánchez contra la Justicia y Ayuso (España // elmundo)
+https://www.elmundo.es/espana/2026/12/20/6b2804dfe9cf4aa5258b4571.html
+La nave del Estado cambia de tripulación (España en EL PAÍS)
+https://elpais.com/opinion/2026-12-20/la-nave-del-estado-cambia-de-tripulacion.html

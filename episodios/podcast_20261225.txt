@@ -1,0 +1,104 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Fuentes: Latent Space, Simon Willison, MIT Technology Review, Xataka, vídeos de YouTube de los canales de seguimiento y Hacker News.
+
+IA práctica
+Fuentes: Simon Willison (Datasette Advent), Latent Space.
+
+Elon Musk
+Fuentes: NASASpaceflight, Teslarati, Electrek, Not a Tesla App.
+
+Apple
+Loop Infinito, episodio El apoderado (podcast). Las transcripciones pueden contener errores en nombres propios.
+Fuentes: 9to5Mac, MacRumors, Daring Fireball, Asymco.
+
+Apps iOS y macOS
+Fuentes: Jeff Geerling, Hacker News, Product Hunt.
+
+Side hustles
+Fuentes: publicaciones de creadores y vídeos de YouTube de los canales de seguimiento.
+
+Inversiones
+Fuentes: Investing.com, Kutxabank, vídeos de YouTube de los canales de seguimiento.
+
+Inversiones en seguimiento
+Fuentes: precios de mercado del día, datos del Euribor publicados hasta el veintitrés de diciembre, Funcas y Raisin, tablas de hipotecas de los bancos.
+
+Ciencia y Tecnología
+Muy Interesante, ScienceDaily, Xataka, Ars Technica, Hipertextual.
+
+Mejora personal
+Fast Company: 7 ways AI actually changed work for the better in 2026
+https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026
+Getting Things Done, episodio 394 con Dan Pink
+https://gettingthingsdone.com/2026/12/dan-pink-in-conversation/
+
+Aeronáutica y Espacio
+Spaceflight Now: NASA orders emergency spacewalks to replace space station cooling system pump
+https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/
+Spaceflight Now: Stuck coolant line connector throws wrench into spacewalk timeline
+https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/
+NASA: Hubble Telescope Spots Host Star Stripping Planet's Atmosphere
+https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/
+FlightGlobal: Long March 10 and Mengzhou-1 flight tests among Chinese missions for 2027
+https://www.flightglobal.com/aerospace/2026/12/long-march-10-and-mengzhou-1-flight-tests-among-chinese-missions-for-2027/
+FlightGlobal: Hybrid Air Vehicles collapses after failing to secure additional financing
+https://www.flightglobal.com/aerospace/2026/12/hybrid-air-vehicles-collapses-after-failing-to-secure-additional-financing/
+FlightGlobal: Rocket Lab expects to replenish newly-acquired Iridium's satellites with Neutron launches
+https://www.flightglobal.com/space/2026/12/rocket-lab-expects-to-replenish-newly-acquired-iridiums-satellites-with-neutron-launches/
+Defense News: Ukraine takes out first Russian target with homegrown ballistic missile
+https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/
+The Aviationist: U.S. Lawmakers Call for Sale of at Least 100 F-16s to Ukraine
+https://theaviationist.com/2026/12/23/us-lawmakers-call-for-sale-100-f-16s-to-ukraine/
+Defensa.com: La Fuerza Aérea italiana retira sus Tornado ECR
+http://www.defensa.com/otan-y-europa/aeronautica-militar-italiana-retira-tornado-ecr-mision-supresion
+The War Zone: NASA Goes Picking For SR-71 Parts At Museums
+https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request
+
+Simulación 3D, CAE y FEM
+Fuentes: Siemens Simcenter 3D, CAE Assistant, COMSOL.
+
+Fútbol
+AS: Caso Negreira, fase clave
+https://as.com/futbol/caso-negreira-fase-clave-f202612-n/
+AS: UEFA, FIFA y los cincuenta mil folios del Real Madrid sobre el caso Negreira
+https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/
+AS: DAZN podría cambiar de dueño
+https://as.com/futbol/mas_futbol/dazn-podria-cambiar-de-dueno-f202612-n/
+AS: Endrick no tira la toalla
+https://as.com/futbol/endrick-no-tira-la-toalla-f202612-n/
+Marca: En Alemania ponen fecha al fichaje de Olise por el Real Madrid
+https://www.marca.com/futbol/real-madrid/2026/12/24/alemania-ponen-fecha-fichaje-olise-real-madrid.html
+
+Cine y series
+The Hollywood Reporter: Amazon Dropped Artificial After CEO Andy Jassy Watched It
+https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/
+The Hollywood Reporter: Jumanji Open World to Lead New Christmas Box Office Options
+https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/
+Deadline: Artificial Gets Real In Buzzy Limited Opening
+https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/
+Deadline: Anything But Ghosts trailer record
+https://deadline.com/2026/12/curry-barker-anything-but-ghosts-trailer-record-1237258265/
+Variety: Harry Potter Takes Over the HBO Max App
+https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298/
+
+Política en España
+20minutos: lee íntegro el discurso de Navidad de Felipe VI
+https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html
+The Objective: El Rey exige a los políticos poner fin a la división y enfrentamiento
+https://theobjective.com/espana/politica/2026-12-24/rey-politicos-division-enfrentamiento/
+The Objective: Feijóo celebra el discurso del Rey
+https://theobjective.com/espana/politica/2026-12-24/feijoo-celebra-reconfortante-discurso-rey-criticas-izquierda/
+20minutos: Álvarez de Toledo viajará a Ucrania
+https://www.20minutos.es/nacional/alvarez-toledo-viajara-ucrania-para-trasladar-apoyo-espana-tras-hablar-con-presidente-su-parlamento_7077571_0.html
+The Objective: Un juez abre diligencias a Albiol
+https://theobjective.com/espana/tribunales/2026-12-24/juez-albiol-delito-discriminacion-inmigrantes/
+The Objective: Cuatro detenidos en Valencia por presunta financiación de Hamás
+https://theobjective.com/sociedad/suceso/2026-12-24/detenidos-valencia-presunta-financiacion-hamas/
+The Objective: La Justicia rebaja de 234 a 233 el número de muertos por la dana
+https://theobjective.com/espana/tribunales/2026-12-24/justicia-numero-muertos-dana-valencia/
+The Objective: Rusia prohíbe la entrada a 150 representantes europeos
+https://theobjective.com/internacional/2026-12-24/rusia-prohibe-entrada-europeos-sanciones/
+The Objective: Trump enfría una posible intervención en Cuba
+https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/

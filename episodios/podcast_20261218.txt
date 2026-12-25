@@ -1,0 +1,385 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Introducing EmbeddingGemma for Biomedicine (AI)
+https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model (MarkTechPost)
+https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/
+TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support (MarkTechPost)
+https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/
+[AINews] Gemini Titanium: frontier blue/red team cybersecurity (Latent Space)
+https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/
+Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection (MarkTechPost)
+https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/
+Best AI Decision Models in 2026: 10 Models Ranked and Compared (MarkTechPost)
+https://www.marktechpost.com/2026/12/16/best-ai-decision-models/
+Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA (MarkTechPost)
+https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/
+
+IA para mí
+View, edit, and collaborate on Markdown (.md) files natively on Google Docs and Drive mobile apps (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html
+Filter data to a single value in one click in Google Sheets (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/filter-data-to-single-value-in-one-click-in-Google-Sheets.html
+Stream Google Workspace audit log events directly to Google Cloud Logging (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/stream-google-workspace-audit-log-events-directly-to-Google-Cloud-Logging.html
+Turn Google Docs and PDFs into higher-quality, customizable videos with Google Vids (Google Workspace Updates)
+http://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html
+[AINews] Gemini Titanium: frontier blue/red team cybersecurity (Latent Space)
+https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/
+
+Elon Musk
+Terran R hits major testing and Florida pad milestones ahead of 2027 debut (NASASpaceFlight.com)
+https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/
+Tesla Robotaxi ‘Hub’ heads to Orlando, smack dab in the middle of tourism (TESLARATI)
+https://www.teslarati.com/tesla-robotaxi-hub-heads-orlando-smack-dab-middle-tourism/
+SpaceX moves its first Florida Starship booster onto pad 39A for a historic test (TESLARATI)
+https://www.teslarati.com/spacex-starship-booster-24-florida-39a/
+Musk Teases Optimus Will Clean and Charge Tesla Robotaxis by End of 2027 (Not a Tesla App)
+https://www.notateslaapp.com/news/5214/musk-teases-optimus-will-clean-and-charge-tesla-robotaxis-by-end-of-2027
+Tesla Pulls Robotaxis From 45+ MPH Roads After Cybercab Crash, Dividing Service Areas (Not a Tesla App)
+https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas
+SpaceX confirms Starship Flight 16 launch date and double catch attempt (TESLARATI)
+https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/
+Tesla opens a private Robotaxi/Cybercab charging station in Austin, Texas, get the fleet growth numbers (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/17/tesla-opens-a-private-robotaxi-cybercab-charging-station-in-austin-texas-get-the-fleet-growth-numbers/
+Millions of kids could own SpaceX stock by Christmas, Musk hints (TESLARATI)
+https://www.teslarati.com/spacex-shares-trump-accounts-kids/
+Musk: Tesla to Make FSD Trials Start on the Latest Version (Not a Tesla App)
+https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version
+
+Apple
+Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle (Daring Fireball)
+https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/
+
+Apps iOS y macOS
+Workbench automations and browser use (Birchtree)
+https://birchtree.me/workbench-automations-and-browser-use/
+Gemini Live 1 & Gemini Live Duplex 1 (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/google
+Search Everything by Context.dev (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/context-dev
+Hermes Mobile (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/hermes-4
+Google Maps Driving Simulator (Product Hunt — The best new products, ev)
+https://www.producthunt.com/products/google-maps-driving-simulator
+
+Side hustles
+
+Inversiones
+El Banco de Inglaterra desafía al mercado al mantener los tipos en el 4% (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-de-inglaterra-desafia-al-mercado-al-mantener-los-tipos-en-el-4.html
+La tecnología devuelve el optimismo a las Bolsas y el Ibex recupera los 18.800 puntos (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-17/la-bolsa-y-el-ibex-35.html
+Bankinter valora al Ibex en los 22.300 puntos y ve una “oportunidad muy buena” para construir la cartera de 2027 (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-17/bankinter-valora-al-ibex-en-los-22300-puntos-y-ve-una-oportunidad-muy-buena-para-construir-la-cartera-de-2027.html
+El banco tendrá que probar que la culpa fue del cliente: las claves de la nueva norma europea contra el fraude (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-tendra-que-probar-que-la-culpa-fue-del-cliente-las-claves-de-la-nueva-norma-europea-contra-el-fraude.html
+
+Inversiones para mí
+El BCE sube los tipos al 2,75 % ante la persistencia de las presiones inflacionistas (finanzas.com)
+https://www.finanzas.com/mercados/bce-sube-tipos-275.html
+El euríbor hoy: la cuota vuelve a subir a la espera de la decisión del BCE (finanzas.com)
+https://www.finanzas.com/inmobiliario/euribor-hoy-cuota-vuelve-subir-espera-decision-bce.html
+El IBEX 35 se va a máximos del día tras el BCE (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-rebota-calor-inteligencia-artificial-espera-bce.html
+La cuenta de ahorro que mejora su remuneración hasta el 1,75 % TAE (finanzas.com)
+https://www.finanzas.com/finanzas-personales/cuenta-ahorro-mejora-remuneracion-175-tae.html
+Las 4 bazas de Acerinox para disparar su cotización en 2027 (finanzas.com)
+https://www.finanzas.com/ibex-35/4-bazas-acerinox-disparar-cotizacion-2027.html
+Heathrow regresa como catalizador para la acción de Ferrovial (finanzas.com)
+https://www.finanzas.com/ibex-35/heathrow-regresa-catalizador-accion-ferrovial.html
+El depósito europeo que ya roza el 4 % TAE en distintos plazos (finanzas.com)
+https://www.finanzas.com/finanzas-personales/deposito-europeo-roza-4-tae-distintos-plazos.html
+Cuenta atrás para cobrar este dividendo de 1 euro por acción (finanzas.com)
+https://www.finanzas.com/ibex-35/cuenta-atras-cobrar-dividendo-1-euro-accion.html
+Santander encuentra en EEUU y Reino Unido las palancas para relanzar la acción (finanzas.com)
+https://www.finanzas.com/ibex-35/santander-encuentra-eeuu-reino-unido-palancas-relanzar-accion.html
+
+Ciencia y Tecnología
+Sony no tiene prisa por lanzar la PS6: «A la PS5 le está yendo muy bien» (Hipertextual)
+https://hipertextual.com/videojuegos/sony-no-tiene-prisa-lanzar-ps6/
+No eres solo tú: un fallo en móviles Samsung Galaxy provoca cuelgues al instalar apps de la Play Store (Hipertextual)
+https://hipertextual.com/mobile/fallo-samsung-galaxy-instalar-apps-play-store/
+Estos LEGO de la PlayStation 1 y la Game Boy son los mejores regalos para los nostálgicos estas Navidades (Hipertextual)
+https://hipertextual.com/ofertas-descuentos/lego-game-boy/
+
+Mejora personal
+
+Aeronáutica y Espacio
+NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control (NASA)
+https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
+Maiaspace chief replaced as ArianeGroup looks to ramp-up launch vehicle production (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/maiaspace-chief-replaced-as-arianegroup-looks-to-ramp-up-launch-vehicle-production/
+NTSB: Learjet 60 descended at more than 50,000 fpm before fatal Florida crash (AeroTime)
+https://www.aerotime.aero/articles/ntsb-florida-learjet-crash-50000-fpm-descent
+EU selects MBDA-led consortium to develop AQUILA hypersonic interceptor (AeroTime)
+https://www.aerotime.aero/articles/eu-selects-mbda-aquila-hypersonic-interceptor
+Vertical and ITA to explore electric and hybrid-electric eVTOL options in Italy (AeroTime)
+https://www.aerotime.aero/articles/vertical-ita-airways-electric-hybrid-evtol-italy
+Boeing completes MQ-28 factory in Queensland, with production of autonomous fighter to start in 2027 (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/boeing-completes-mq-28-factory-in-queensland-with-production-of-autonomous-fighter-to-start-in-2027/
+Hill Helicopters sharpens focus with switch to five-blade main rotor on HX50 (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/hill-helicopters-sharpens-focus-with-switch-to-five-blade-main-rotor-on-hx50/
+France explains why US spy plane was turned away from its airspace (AeroTime)
+https://www.aerotime.aero/articles/france-us-rc135-spy-plane-overflight-clearance
+
+Simulación 3D, CAE y FEM
+Predicting Alzheimer’s Disease Progression with COMSOL Multiphysics (COMSOL Blog)
+https://www.comsol.com/blogs/predicting-alzheimers-disease-progression-with-comsol-multiphysics
+
+Fútbol
+La frase de Espí en pleno huracán de Endrick que no puede ser más antitética: va a henchir el pecho del madridista (Fútbol en AS.com)
+https://as.com/futbol/videos/la-frase-de-espi-en-pleno-huracan-de-endrick-que-no-puede-ser-mas-antitetica-va-a-henchir-el-pecho-del-madridista-f202612-v/
+Carlos Espí marcó otro gol importante (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/18/carlos-espi-marco-gol-importante.html
+El Madrid considera un pecado de juventud el acto de rebeldía de Endrick (Fútbol en AS.com)
+https://as.com/futbol/el-madrid-considera-un-pecado-de-juventud-el-acto-de-rebeldia-de-endrick-f202612-n/
+Endrick: “Quiero salir” (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/endrick-quiero-salir-f202612-n/
+Sorteo de Copa del Rey 2026-27, octavos de final: equipos, normas, formato, condicionantes y cómo funciona (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-octavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/
+Los tres goles del Real Madrid ante el Real Ávila (Fútbol en AS.com)
+https://as.com/futbol/fotorrelato/los-tres-goles-del-real-madrid-ante-el-real-avila-f202612-f/
+El ‘handicap’ del Real Madrid en la Copa del Rey: “Podrían llegar a semifinales sin jugar en casa” (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/handicap-real-madrid-copa-rey-podrian-llegar-semifinales-jugar-casa.html
+Ojo a lo que pasó justo antes de que Endrick soltara la bomba de que se quiere ir (Fútbol en AS.com)
+https://as.com/futbol/videos/endrick-quiero-salir-f202612-v/
+Endrick suelta la bomba: "Quiero salir" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/endrick-suelta-bomba-quiero-salir.html
+Mourinho: "El partido de Endrick es serio y de mucho trabajo, para mí tiene un significado importante" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-partido-endrick-serio-trabajo-mi-significado-importante.html
+¿Cuándo es el sorteo del playoff de la Conference League para el Getafe, qué equipos participan y cuándo se disputan los partidos? (Fútbol en AS.com)
+https://as.com/futbol/internacional/cuando-es-el-sorteo-del-playoff-de-la-conference-league-para-el-getafe-que-equipos-participan-y-cuando-se-disputan-los-partidos-f202612-n/
+Mourinho: “Respeto la Copa y a los pequeños: quieren jugar contra Vinicius, Bernardo...” (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/mourinho-respeto-la-copa-y-a-los-pequenos-quieren-jugar-contra-vinicius-bernardo-f202612-n/
+Polémica, análisis y reacciones del Real Ávila 1-3 Real Madrid de LaLiga EA Sports (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/polemica-analisis-y-reacciones-del-real-avila-real-madrid-de-laliga-ea-sports-f202612-d/
+A octavos a lo bestia (Fútbol en AS.com)
+https://as.com/futbol/el-athletic-no-esta-para-sorpresas-f202612-n/
+El Madrid no bromea en Ávila (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/el-madrid-no-bromea-en-avila-f202612-n/
+Espí ya ha marcado en todas las competiciones (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/espi-marcado-todas-competiciones.html
+Aperribay: “No tenemos ninguna duda con la renovación de Oyarzabal” (Fútbol en AS.com)
+https://as.com/futbol/primera/aperribay-no-tenemos-ninguna-duda-con-la-renovacion-de-oyarzabal-f202612-n/
+De Vuyst catapulta al Tenerife hacia los octavos de final (Fútbol en AS.com)
+https://as.com/futbol/copa_del_rey/de-vuyst-catapulta-al-tenerife-hacia-los-octavos-de-final-f202612-n/
+Dumfries se estrena (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/dumfries-estrena.html
+Gelabert y Casas resucitan al Sporting y le mandan a octavos (Fútbol en AS.com)
+https://as.com/futbol/gelabert-y-casas-resucitan-al-sporting-y-le-mandan-a-octavos-f202612-n/
+Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a los que hay que dar salida en este mercado” (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/thiago-pitarch-endrick-sentenciados-son-dos-jugadores-hay-dar-salida-mercado.html
+El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/real-madrid-frente-avila-comentarios-valoraciones.html
+“Marañón debería ser presidente honorífico del Espanyol” (Fútbol en AS.com)
+https://as.com/futbol/primera/maranon-deberia-ser-presidente-honorifico-del-espanyol-f202612-n/
+La complicada 'ecuación Haaland' para Madrid y Barça (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/complicada-ecuacion-haaland-madrid-barca.html
+Puigdemont, homenaje a Maragall y Marc Márquez en el Barça-Real Sociedad (Fútbol en AS.com)
+https://as.com/futbol/primera/puigdemont-homenaje-a-maragall-y-marc-marquez-en-el-barca-real-sociedad-f202612-n/
+"Mou se tomó en serio en su primera etapa la Copa y no contempla que el Real Ávila le elimine" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/mou-tomo-serio-primera-etapa-copa-contempla-real-avila-le-elimine.html
+Asencio, operado de una nueva fisura en la tibia (Fútbol en AS.com)
+https://as.com/futbol/primera/asencio-operado-de-una-nueva-fisura-en-la-tibia-f202612-n/
+Asencio se vuelve a fracturar la tibia (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/asencio-vuelve-fracturar-tibia.html
+¿Endrick está sentenciado? "Mourinho no le va a dar ni bola" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/endrick-sentenciado-mourinho-le-dar-bola.html
+Mou da la alegría de su vida a Naasei, el niño que descargaba camiones (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/mou-da-alegria-vida-naasei-nino-descargaba-camiones.html
+Matteo Moretto desvela las novedades sobre el futuro de Rodrygo y Endrick en el Real Madrid (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/matteo-moretto-desvela-novedades-sobre-futuro-rodrygo-endrick-real-madrid.html
+Ávila - Real Madrid: horario y dónde ver hoy en TV y online el partido de Copa del Rey (Real Madrid // marca)
+https://www.marca.com/futbol/copa-rey/2026/12/17/avila-real-madrid-horario-ver-hoy-tv-online-partido-copa-rey.html
+El Madrid, las fiestas de la Santa, goles fantasma, un monumento... (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/madrid-fiestas-santa-goles-fantasma-monumento.html
+¡80M€ por Endrick! (Fútbol en AS.com)
+https://as.com/futbol/primera/el-milan-ofrece-80m-por-endrick-f202612-n/
+El presidente del Real Ávila desvela cuánto dinero supone recibir al Real Madrid en Copa del Rey (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/17/presidente-real-avila-desvela-cuanto-dinero-supone-recibir-real-madrid-copa-rey.html
+"Siempre que hemos pedido ayuda al Real Madrid, nos ha correspondido como el club señor que es" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/17/siempre-hemos-pedido-ayuda-real-madrid-correspondido-club-senor.html
+
+Cine y series
+Empezó su carrera en una serie de Netflix truncada por la pandemia, pero ahora ha vuelto a traerla por sorpresa (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237848/
+Luis Merlo, sobre cuando comenzó en 'Aquí no hay quien viva': "Muchos periodistas me decían 'se nota que es usted homosexual porque hace muy bien de homosexual'" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237813/
+Acaba de llegar a Netflix la mejor serie turca de todos los tiempos, según los usuarios de SensaCine (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237702/
+"Para mí, es una película sobre el dolor y la carga de una familia rota": Denis Villeneuve cierra su epopeya con 'Dune: parte tres' (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237749/
+Es hija de dos grandes estrellas de Hollywood: hoy en día, es actriz y una apasionada de las relaciones internacionales (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237714/
+La Séptima gana su primera batalla judicial: seguirá emitiendo en la TDT, pero la última palabra la tendrá el Tribunal Supremo (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237782/
+'La Revuelta' aclara su calendario hasta después de Navidad, pero sigue la incertidumbre sobre su futuro: "Todavía no sabemos nada" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000237676/
+Lista de todos los personajes que aparecen en 'Vengadores: Doomsday' (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237651/
+Hoy en 'streaming': Una de las mayores superproducciones de ciencia ficción de los 90 y puro espectáculo por 140 millones de dólares (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000237569/
+
+Política en España
+"Haré campaña con las manos esposadas": la investigación que no frenó el fenómeno Le Pen y que ahora alcanza a Vox (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b243cc0e4d4d851728b45ac.html
+Si ayer Rajoy, ahora Vox: la 'queimada' de Feijóo (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b2404de21efa0b3418b459e.html
+El día que Vox entró en la Moncloa (RSS de noticias de espana)
+https://www.abc.es/espana/dia-vox-entro-moncloa-20261218012031-nt.html
+Marlaska deja el Ministerio del Interior con toda su cúpula investigada por Ceuta y las cloacas del PSOE (RSS de noticias de espana)
+https://www.abc.es/espana/marlaska-deja-ministerio-interior-cupula-investigada-ceuta-20261218012039-nt.html
+La Policía frena el desvío forzoso de agentes para escoltar a Óscar Puente (RSS de noticias de espana)
+https://www.abc.es/espana/policia-frena-uso-indebido-agentes-escoltar-oscar-20261218012043-nt.html
+La UDEF investiga las comunicaciones internas de Vox con sus asesores (RSS de noticias de espana)
+https://www.abc.es/espana/udef-investiga-comunicaciones-internas-vox-asesores-20261218012008-nt.html
+Un Rey entre 'aurreskus': Felipe VI intensifica su agenda en el País Vasco (RSS de noticias de espana)
+https://www.abc.es/espana/casa-real/rey-aurreskus-felipe-20261218011540-nt.html
+El 'museo financiero' de la Quinta de Torre Arias completará el eje artístico del este de Madrid (RSS de noticias de espana)
+https://www.abc.es/espana/madrid/museo-financiero-quinta-torre-arias-completara-eje-20261218010738-nt.html
+Ya está confirmado por el Gobierno y es oficial: da comienzo en España el Servicio Militar para los jóvenes nacidos en el año 2008 (okdiario.com)
+https://okdiario.com/sociedad/oficial-comienza-espana-servicio-militar-todos-jovenes-nacidos-partir-fecha-2008-16754764
+Está confirmado y es oficial: los mayores de 65 años ya pueden comer por 2,80 euros gracias a la tarjeta Oro de la Junta de Andalucía (okdiario.com)
+https://okdiario.com/andalucia/mayores-65-comer-280-euros-gracias-tarjeta-oro-junta-andalucia-20716528
+La confesión de Luis Fonsi: «Mi hija está en ese momento en el que no me habla mucho» (okdiario.com)
+https://okdiario.com/cool/television/confesion-luis-fonsi-hija-esta-ese-momento-que-no-habla-mucho-21425725
+El 'caso Buxadé', sin precedentes en España y con el espejo del enredo de Puigdemont (España // elmundo)
+https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html
+Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html
+Ayuso cree que se «ha montado circo» en la investigación contra Vox para perjudicar al PP (The Objective)
+https://theobjective.com/espana/politica/2026-12-17/ayuso-circo-investigacion-vox/
+El Real Madrid resiste a Brooks y sale del bache en la Euroliga con otra exhibición de Feliz (okdiario.com)
+https://okdiario.com/diariomadridista/baloncesto/real-madrid-resiste-brooks-sale-del-bache-euroliga-otra-exhibicion-feliz-21424188
+Vinicius deja la imagen del partido: su gol sentencia al Ávila y lo celebra con un baño de masas en la grada (okdiario.com)
+https://okdiario.com/diariomadridista/vinicius-deja-imagen-del-partido-gol-sentencia-avila-lo-celebra-bano-masas-grada-21425579
+Resultado Real Ávila – Real Madrid: resumen, cronología, goles y cómo ha quedado el partido de la Copa del Rey (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/directo-real-avila-real-madrid-ultima-hora-alineaciones-del-partido-copa-del-rey-vivo-online-hoy-21419720
+El Real Madrid supera el frío y derriba la muralla defensiva del Ávila (The Objective)
+https://theobjective.com/deportes/futbol/copa-del-rey/2026-12-17/real-madrid-frio-derriba-muralla-defensiva-avila/
+Estos son los equipos clasificados para los octavos de Copa del Rey y cuándo es el sorteo (okdiario.com)
+https://okdiario.com/deportes/estos-son-equipos-clasificados-octavos-copa-del-rey-cuando-sorteo-2-21425223
+El PP no plantará al Gobierno aunque indulte a García Ortiz: "No renunciaremos a la información aunque el sanchismo dé sus últimos coletazos" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html
+Así fueron los 80 minutos de Vox en Moncloa: "Ni una palabra" en medio de bromas sobre Martín Lutero (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html
+La negociación de PP y Vox avanza con "remigración" y "prioridad nacional" antes de la encrucijada de los ministerios (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b244556fdddff0d728b45aa.html
+Buxadé, tras el registro de Vox: “Si me hubiesen avisado, hubiese entregado la documentación y ya está” (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html
+Buxadé revela en ‘Horizonte’ que «Vox ha devuelto 1,2 millones al Parlamento Europeo de partidas no utilizadas» (okdiario.com)
+https://okdiario.com/espana/buxade-asegura-que-sus-asistentes-han-trabajado-vox-europa-yo-no-he-llevado-nada-bolsillo-21425295
+Dónde ver gratis el resultado del Real Ávila – Real Madrid y dónde en vivo el partido de Copa del Rey hoy por televisión en directo y online (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/cuando-real-avila-real-madrid-que-hora-empieza-canal-tv-ver-directo-streaming-gratis-partido-dieciseisavos-copa-del-rey-21413058
+Jorge Buxadé niega que haya habido un registro en la sede de Vox: "La Policía no ha abierto ningún cajón ni se ha llevado cajas" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/jorge-buxade-niega-que-haya-habido-un-registro-sede-vox-policia-no-ha-abierto-ningun-cajon-no-se-ha-llevado-cajas_7075052_0.html
+Buxadé responde a la investigación: "Todos los trabajadores contratados como asistentes locales trabajan para Vox en Europa" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b24432de85ece18258b45bb.html
+La Udef se persona en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html
+Hospitalizada en Valencia Diana Morant, ministra y secretaria general del PSPV, por un problema digestivo (okdiario.com)
+https://okdiario.com/comunidad-valenciana/hospitalizada-valencia-diana-morant-ministra-secretaria-general-del-pspv-problema-digestivo-21423859
+La dura confesión de Isabel Díaz Ayuso (48 años) sobre su etapa en Dublín: «Me encontré de golpe con la soledad aunque soy muy independiente» (okdiario.com)
+https://okdiario.com/cool/famosos/dura-confesion-isabel-diaz-ayuso-48-anos-sobre-etapa-berlin-encontre-golpe-soledad-aunque-soy-muy-independiente-21410925
+Buxadé, tras el registro: «Hay poderes europeos a los que no les gusta lo que decimos» (The Objective)
+https://theobjective.com/espana/politica/2026-12-17/jorge-buxade-horizonte-policia-registro/
+Buxadé en ‘Horizonte’: «Hay poderes europeos a los que no les gusta lo que decimos, lo que hacemos y lo que proponemos» (okdiario.com)
+https://okdiario.com/espana/buxade-horizonte-hay-poderes-europeos-que-no-les-gusta-lo-que-decimos-lo-que-hacemos-lo-que-proponemos-21425025
+El Real Madrid tira la muralla del Ávila: Dumfries, Espí y Vinicius sentencian el pase en Copa (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid-congela-adolfo-suarez-dumfries-tira-muralla-del-avila-brillante-asistencia-brahim-21424910
+ADIF y Transportes detallan las medidas técnicas tras reabrir la línea Madrid-Sevilla (The Objective)
+https://theobjective.com/economia/transporte/2026-12-17/adif-transportes-medidas-tecnicas-madrid-sevilla/
+Muere un militar de 21 años tras volcar un vehículo en un campo de maniobras de Valladolid (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-leon/fallece-joven-militar-accidente-campo-maniobras-renedocabezon-20261217085241-nt.html
+El gemelo de Page regresa al PSOE tras abandonar el partido por la ley de amnistía (RSS de noticias de espana)
+https://www.abc.es/espana/castilla-la-mancha/toledo/gemelo-page-regresa-psoe-tras-abandonar-partido-20261217210507-nt.html
+Óscar López ataca al PP por formar gobierno con Vox pese a la investigación por Buxadé (The Objective)
+https://theobjective.com/espana/politica/2026-12-17/oscar-lopez-ataca-pp-gobierno-vox-buxade/
+Confusión y larga espera en la calle Bambú, la sede de los carteles del “sentido común” (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/confusion-y-larga-espera-en-la-calle-bambu-la-sede-de-los-carteles-del-sentido-comun.html
+Simpatizantes 'abertzales' protestan contra Felipe VI y Letizia en su visita al puerto de Pasajes que protegió Felipe III (España // elmundo)
+https://www.elmundo.es/pais-vasco/2026/12/17/6b23c501e4d4d8fa3a8b459a.html
+La UDEF abandona la sede de Vox tras 10 horas contrastando correos por el caso de Buxadé (The Objective)
+https://theobjective.com/espana/tribunales/2026-12-17/la-udef-concluye-las-pesquisas-en-la-sede-de-vox-por-la-investigacion-por-presunto-fraude/
+La UDEF abandona la sede de Vox tras diez horas de diligencias por la investigación sobre Jorge Buxadé (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/udef-abandona-sede-vox-tras-diez-horas-diligencias-por-investigacion-sobre-jorge-buxade_7075040_0.html
+PP y Vox rechazan una PNL del Grupo Socialista contra el trasvase del Ebro en las Cortes (RSS de noticias de espana)
+https://www.abc.es/espana/aragon/pp-vox-rechazan-pnl-grupo-socialista-trasvase-20261217203307-nt.html
+El Congreso de EEUU anula el veto de Trump a nuevas desclasificaciones del caso Epstein (The Objective)
+https://theobjective.com/internacional/2026-12-17/congreso-eeuu-anula-veto-trump-nuevas-desclasificaciones-caso-epstein/
+En Sumario de tarde: del registro de la UDEF en la sede de Vox a su primera vez en Moncloa (The Objective)
+https://theobjective.com/espana/2026-12-17/sumario-tarde-registro-udef-vox-moncloa/
+Comprobar Primitiva: resultados de hoy, jueves 17 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-jueves-17-diciembre-2026_7075025_0.html
+Comprobar ONCE: resultados de hoy, jueves 17 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-jueves-17-diciembre-2026_7075027_0.html
+Comprobar Bonoloto: resultados de hoy, jueves 17 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-jueves-17-diciembre-2026_7075026_0.html
+Comprobar Lotería Nacional: resultados de hoy, jueves 17 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-loteria-nacional-resultados-hoy-jueves-17-diciembre-2026_7075028_0.html
+Comprobar Eurodreams: resultados de hoy jueves 17 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-eurodreams-resultados-hoy-jueves-17-diciembre-2026_7075029_0.html
+La Audiencia Nacional deja en libertad a la etarra 'Dolores' tras 25 años en prisión (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/audiencia-nacional-deja-libertad-etarra-dolores-tras-25-anos-prision_7075014_0.html
+Salvamento Marítimo frustra la huida de 14 inmigrantes de Ceuta a la Península (The Objective)
+https://theobjective.com/espana/2026-12-17/salvamento-maritimo-inmigrantes-ceuta-peninsula/
+A prisión un funcionario de la DGT en La Palma por presunto fraude en 200 exámenes (The Objective)
+https://theobjective.com/espana/tribunales/2026-12-17/prision-funcionario-dgt-fraude/
+PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html
+La primera reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/las-primeras-imagenes-reunion-para-traspaso-poderes-que-se-celebra-moncloa_7074937_0.html
+La Fiscalía pide investigar los movimientos de espías y agentes de Marruecos presentes en Ceuta durante la entrada masiva (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/fiscalia-pide-investigar-los-movimientos-espias-agentes-marruecos-presentes-ceuta-durante-entrada-masiva_7074905_0.html
+El miedo se sube al AVE Madrid-Sevilla en el día de su reapertura: "Estoy un poco asustada, no olvido lo que ha ocurrido" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/miedo-se-sube-ave-madrid-sevilla-dia-su-reapertura-estoy-un-poco-asustada-no-olvido-que-ha-ocurrido_7074803_0.html
+El Real Instituto Elcano no prevé "grandes rupturas" en la política exterior de Feijóo y le recomienda viajar primero a Ucrania (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/real-instituto-elcano-no-preve-grandes-rupturas-politica-exterior-feijoo-le-recomienda-viajar-primero-ucrania_7074866_0.html
+La Policía Nacional detiene a tres personas por quedarse con móviles de una empresa de paquetería (España)
+https://www.elconfidencial.com/espana/2026-12-17/robo-telefonos-paquetes-detenciones-asturias-1tna-1tps_4486820/
+La Fiscalía pide investigar los movimientos de 38 personas vinculadas con "organismos de seguridad marroquíes" ante la entrada masiva en Ceuta (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b23f14321efa04b4f8b4578.html
+Tráfico prevé 24 millones de desplazamientos durante las Navidades (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/trafico-preve-24-millones-de-desplazamientos-durante-las-navidades.html
+La DGT prevé cerca de 24 millones de desplazamientos por carretera esta Navidad, cuyo operativo empieza este viernes (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/dgt-preve-cerca-24-millones-desplazamientos-por-carretera-esta-navidad-cuyo-operativo-empieza-este-viernes_7074792_0.html
+La Guardia Civil esclarece el robo de 24 toneladas de almendras en una empresa de Ciudad Real (España)
+https://www.elconfidencial.com/espana/2026-12-17/guardia-civil-robo-almendras-ciudad-real-1tna-1tps_4486603/
+Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno? (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html
+Bruselas suspende 1.555 millones del último pago de fondos a España por incumplir la ley de 'lobbies' y la compra de pulseras antimaltrato (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/lainformacion/economia-y-finanzas/bruselas-suspende-1-555-millones-ultimo-pago-fondos-espana-por-incumplir-ley-lobbies-compra-pulseras-antimaltrato_7074692_0.html
+El PSOE carga contra Feijóo por llevar a Vox a la Moncloa "el día que la UDEF registra su sede": "Ante la corrupción, calladito" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/psoe-carga-contra-feijoo-por-llevar-vox-moncloa-dia-que-udef-registra-su-sede-ante-corrupcion-calladito_7074707_0.html
+El Papa León XIV recibirá a Juan Carlos I este sábado en audiencia privada en el Vaticano (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/papa-leon-xiv-recibira-juan-carlos-i-este-sabado-audiencia-privada-vaticano_7074691_0.html
+El PP y Vox aprueban sus terceros presupuestos en Castilla y León sin una partida propia de “prioridad nacional” (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/el-pp-y-vox-aprueban-sus-terceros-presupuestos-en-castilla-y-leon-sin-una-partida-propia-de-prioridad-nacional.html
+Nueva operación de la Guardia Civil contra el narcotráfico en Peñarroya-Pueblonuevo (Córdoba) (España)
+https://www.elconfidencial.com/espana/2026-12-17/guardia-civil-operacion-narcotrafico-penarroya-1tna-1tps_4486430/
+Muere un militar y otros cuatro resultan heridos tras el vuelco de un vehículo en campo de maniobras de Valladolid (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b239847e85ece68038b4573.html
+El papa León XIV recibirá a Juan Carlos I el próximo sábado en audiencia privada (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/el-papa-leon-xiv-recibira-a-juan-carlos-i-el-proximo-sabado-en-audiencia-privada.html
+Viktor Orbán carga contra la Fiscalía Europea por la investigación a Vox y acusa a la izquierda: "¡Más respeto por España!" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/registro-udef-sede-vox-ultima-hora-sobre-jorge-buxade-directo_7074637_6.html
+Vox limita el registro a la búsqueda de "dos contratos y documentación de la Seguridad Social" y dice ser "víctima" de Sánchez (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/vox-dice-ser-victima-un-intento-persecucion-sanchez-pero-muestra-tranquilidad-ante-registro-udef_7074634_0.html
+El Papa León XIV recibirá en audiencia al Rey Juan Carlos el sábado en Ciudad del Vaticano (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b239ce0e4d4d82e048b4596.html
+La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html
+La Fiscalía Europea manda a la UDEF a la sede de Vox y pide retirar la inmunidad de Buxadé para investigarle por malversación y fraude (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html
+Muere un militar de 21 años tras volcar su vehículo en unas maniobras en Valladolid (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/muere-un-militar-de-21-anos-en-unas-maniobras-en-valladolid.html
+La Guardia Civil admite a la jueza que la llegada de migrantes a Ceuta había crecido de “manera exponencial” ya cinco días antes del salto masivo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/la-guardia-civil-admite-a-la-jueza-que-la-llegada-de-migrantes-a-ceuta-habia-crecido-de-manera-exponencial-ya-cinco-dias-antes-del-salto-masivo.html
+La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html
+Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta (España en EL PAÍS)
+https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html
+El PP pedirá al Gobierno acelerar la información económica y de la UE en la nueva reunión del traspaso de poderes (España // elmundo)
+https://www.elmundo.es/espana/2026/12/17/6b22dd63e85ececd098b457d.html

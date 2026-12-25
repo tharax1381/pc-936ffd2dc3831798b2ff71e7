@@ -1,0 +1,289 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy (Latent Space)
+https://latent.space/p/ainews-claude-opus-sonnet-5-6/
+
+IA para mí
+How we got Gemini back to the frontier (Gemini)
+https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
+
+Elon Musk
+Tesla FSD held back in South Korea so Hyundai can catch up, Gov. official suggests (TESLARATI)
+https://www.teslarati.com/south-korea-tesla-fsd-china-hyundai/
+Tesla Launches Robotaxi Referrals: Here’s What You Get (Not a Tesla App)
+https://www.notateslaapp.com/news/5242/tesla-launches-robotaxi-referrals-heres-what-you-get
+SpaceX completes first-ever double catch of Starship and Booster (TESLARATI)
+https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/
+Tesla Assisted Driving gets first EU approval following bloc-wide green light (TESLARATI)
+https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/
+
+Apple
+Vision Pro: the most important product since the iPhone (Asymco)
+https://asymco.com/2026/12/22/vision-pro-the-most-important-product-since-the-iphone/
+(Podcast) The Rebound 630: Get Your Kvetch In (Six Colors)
+https://sixcolors.com/podcast/2026/12/the-rebound-630-get-your-kvetch-in/
+
+Apps iOS y macOS
+
+Side hustles
+
+Inversiones
+El Nasdaq 100 corrige ante el castigo en Bolsa a los semiconductores (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-22/la-bolsa-y-el-ibex-35.html
+EE UU se alía con TRM Labs para reforzar la lucha contra el fraude con criptomonedas (Mercados Financieros undefined)
+https://cincodias.elpais.com/criptoactivos/2026-12-22/ee-uu-se-alia-con-trm-labs-para-reforzar-la-lucha-contra-el-fraude-con-criptomonedas.html
+Nagel, Knot o Coeuré... Europa busca amarrar el sustituto de Hernández de Cos en el BIS (Mercados Financieros undefined)
+https://cincodias.elpais.com/mercados-financieros/2026-12-22/nagel-knot-o-coeure-europa-busca-amarrar-el-sustituto-de-hernandez-de-cos-en-el-bis.html
+La AMLA detecta deficiencias en los controles antiblanqueo de las plataformas cripto (Mercados Financieros undefined)
+https://cincodias.elpais.com/criptoactivos/2026-12-22/la-amla-detecta-deficiencias-en-los-controles-antiblanqueo-de-las-plataformas-cripto.html
+
+Inversiones para mí
+El IBEX 35 escala hasta los 19.300 puntos y mantiene vivo el rally de Navidad (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-escala-19-300-puntos-mantiene-vivo-rally-navidad.html
+El valor global de las fusiones y adquisiciones aumenta un 12% en 2026 y Lazard prevé que el crecimiento continúe en 2027 (finanzas.com)
+https://www.finanzas.com/hemeroteca/valor-global-fusiones-adquisiciones-aumenta-12-2026-lazard-preve-crecimiento-continue-2027.html
+El IBEX 35 acelera la remontada por encima de los 19.300 puntos (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-acelera-remontada-encima-19-300-puntos.html
+El depósito a corto plazo que roza el 3 % TAE con 3 millones de euros de inversión (finanzas.com)
+https://www.finanzas.com/finanzas-personales/deposito-corto-plazo-roza-3-tae-3-millones-euros-inversion.html
+
+Ciencia y Tecnología
+Google reconoce que su IA está cambiando internet para mal (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/
+Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA (Hipertextual)
+https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/
+Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro (Hipertextual)
+https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/
+MIT Technology Review’s most popular stories of 2026 (MIT Technology Review)
+https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/
+
+Mejora personal
+
+Aeronáutica y Espacio
+SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/
+NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage (NASA)
+https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/
+SpaceX makes history with first double catch of Starship and Super Heavy (AeroTime)
+https://www.aerotime.aero/articles/spacex-starship-super-heavy-first-double-catch
+SpaceX fully recovers two-stage Starship heavy launch vehicle (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/
+Ryanair eyes 10% fare increase to cover fuel costs (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/ryanair-eyes-10-fare-increase-to-cover-fuel-costs/
+Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units (Defense News)
+https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/
+Northrop Grumman completes developmental flight test of Stand-in Attack Weapon (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/northrop-grumman-completes-developmental-flight-test-of-stand-in-attack-weapon/
+Safran to buy US-based Triumph Geared Solutions in $570 million deal (AeroTime)
+https://www.aerotime.aero/articles/safran-buy-triumph-geared-solutions
+Safran moves for Triumph Geared Solutions in $570m deal (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/safran-moves-for-triumph-geared-solutions-in-570m-deal/
+Is SpaceX's Starship finally "operational"? Yes, with a few caveats. (Space - Ars Technica)
+https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/
+
+Simulación 3D, CAE y FEM
+
+Fútbol
+Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A... (Fútbol en AS.com)
+https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-22/
+La justicia dicta que solo AFE negocie el convenio masculino con LaLiga (Fútbol en AS.com)
+https://as.com/futbol/la-justicia-dicta-que-solo-afe-negocie-el-convenio-masculino-con-laliga-f202612-n/
+Vinicius: “No van a conseguir hundirme, voy a seguir jugando y bailando” (Fútbol en AS.com)
+https://as.com/futbol/primera/vinicius-no-van-a-conseguir-hundirme-voy-a-seguir-jugando-y-bailando-f202612-n/
+Vinicius: "Paso por un momento difícil" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/vinicius-paso-momento-dificil.html
+Fichaje de Marruecos para el Mundial 2030 (Fútbol en AS.com)
+https://as.com/futbol/internacional/marruecos-de-la-mano-de-fifa-hacia-el-mundial-2030-f202612-n/
+El Madrid también cierra la puerta a Militao (Fútbol en AS.com)
+https://as.com/futbol/primera/el-madrid-tambien-cierra-la-puerta-a-militao-f202612-n/
+Preguntas y respuestas sobre la condena del Supremo a Luis Rubiales (Fútbol en AS.com)
+https://as.com/futbol/preguntas-y-respuestas-sobre-la-condena-del-supremo-a-luis-rubiales-f202612-n/
+Peque, intervenido en Madrid de la rotura de ligamento cruzado (Fútbol en AS.com)
+https://as.com/futbol/primera/peque-intervenido-en-madrid-de-la-rotura-de-ligamento-cruzado-f202612-n/
+Junts per Barcelona pide una pantalla gigante en Gràcia para ver el Europa-Real Madrid: "Es histórico y excepcional" (Real Madrid // marca)
+https://www.marca.com/futbol/copa-rey/2026/12/22/junts-per-barcelona-pide-pantalla-gigante-gracia-ver-europa-real-madrid-historico-excepcional.html
+El Real Madrid ingresa más que nadie... pero gana lo justo (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/real-madrid-ingresa-nadie-gana-justo.html
+Bernardo Silva: “Tenía la opción de irme a otros países, pero al Madrid no le puedes decir que no” (Fútbol en AS.com)
+https://as.com/futbol/primera/bernardo-silva-tenia-la-opcion-de-irme-a-otros-paises-pero-al-madrid-no-le-puedes-decir-que-no-f202612-n/
+El Real Madrid toca la fibra con su vídeo más emotivo: "No quería llegar a este punto..." (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/real-madrid-toca-fibra-video-emotivo-queria-llegar-punto.html
+Tote: "El Barcelona juega a otro deporte ahora mismo, está por encima del resto" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/22/tote-barcelona-juega-deporte-encima-resto.html
+Arthur: “Estaba en la playa jugando con Messi y Suárez, pensé que era el mejor día de mi vida” (Fútbol en AS.com)
+https://as.com/futbol/internacional/arthur-nunca-me-molesto-la-comparacion-con-xavi-e-iniesta-f202612-n/
+Bellingham rompe a llorar en su regreso a casa: "Es la persona más fuerte que he conocido en mi vida" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/bellingham-rompe-llorar-regreso-casa-persona-fuerte-he-conocido-mi-vida.html
+Boca blinda a su estrella por miedo a Europa (Fútbol en AS.com)
+https://as.com/futbol/internacional/boca-ata-a-su-estrella-por-miedo-a-europa-f202612-n/
+Beñat Prados se rompe el cruzado, adiós a la temporada (Fútbol en AS.com)
+https://as.com/futbol/primera/benat-prados-se-rompe-el-cruzado-adios-a-la-temporada-f202612-n/
+Ángel Torres: “Cuando me queden tres meses de obra empezaré a negociar” (Fútbol en AS.com)
+https://as.com/futbol/primera/angel-torres-cuando-me-queden-tres-meses-de-obra-empezare-a-negociar-f202612-n/
+Javier Tintó: "Si el Madrid llega a seis puntos del Barça al Clásico, gana la Liga" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/22/javier-tinto-madrid-llega-seis-puntos-barca-clasico-gana-liga.html
+Bernardo sale en defensa de Vinicius: "Cuando escucho eso de la gente... yo no lo compro" (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/2026/12/22/bernardo-sale-defensa-vinicius-escucho-gente-compro.html
+Un muro llamado Courtois (Fútbol en AS.com)
+https://as.com/futbol/primera/un-muro-llamado-courtois-f202612-n/
+El Supremo confirma la condena a Rubiales por su beso a Jenni Hermoso (Fútbol en AS.com)
+https://as.com/futbol/el-supremo-confirma-la-condena-a-rubiales-por-su-beso-a-jenni-hermoso-f202612-n/
+Bernd Schuster: "La ilusión de volver a entrenar sigue ahí" (Real Madrid // marca)
+https://www.marca.com/radio/2026/12/22/bernd-schuster-ilusion-volver-entrenar-sigue-ahi.html
+El Cádiz, en situación crítica (Fútbol en AS.com)
+https://as.com/futbol/segunda/el-cadiz-en-situacion-critica-f202612-n/
+Consejos para Vinicius (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/consejos-vinicius.html
+Endrick, Mourinho y la ventana de enero (Real Madrid // marca)
+https://www.marca.com/futbol/real-madrid/opinion/2026/12/22/endrick-mourinho-ventana-enero.html
+
+Cine y series
+Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238442/
+Disney recula y lleva a todas las salas la escena post-créditos de ‘Vengadores: Doomsday’ que era exclusiva de proyecciones premium (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238407/
+Isabel Coixet sobre Anne Hathaway: "Yo a esta no le daría de comer. Hice varias campañas para Japón con ella [...] No me gusta esto de las dos caras" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238406/
+Es uno de los grandes estrenos de fantasía del año y tiene todas las 'vibes' de 'El señor de los anillos': ya está aquí su tráiler (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238457/
+El actor de 'La que se avecina' que ganó el Gordo de Navidad y le cambió la vida: "Para mí fue fundamental esa lotería" (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/cine/noticia-1000238439/
+Las mejores series de Netflix este 2026: grandes regresos, mucho thriller y aciertos en ciencia ficción (SensaCine.com: Cine, Cartelera, Estrenos)
+https://www.sensacine.com/noticias/series/noticia-1000238205/
+
+Política en España
+Cayetana, el mayor verso suelto se pone al frente del Congreso (RSS de noticias de espana)
+https://www.abc.es/espana/perfil-cayetana-20261223013144-nt.html
+Feijóo resuelve la «carpeta Cayetana» con la presidencia del Congreso (RSS de noticias de espana)
+https://www.abc.es/espana/feijoo-resuelve-carpeta-cayetana-presidencia-congreso-paloma-20261223014728-nt.html
+Abascal mantiene la incógnita del Gobierno a pesar de garantizar la investidura de Feijóo (RSS de noticias de espana)
+https://www.abc.es/espana/abascal-dilata-tiempos-acuerdo-llama-calma-feijoo-20261223013218-nt.html
+Los barones que apuestan por una "reconstrucción" del PSOE se revuelven contra las presiones Rufián y Otegi: "No nos condiciona nadie" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/23/6b2a6dfffc6c83a11b8b456e.html
+"Política perdonavidas de laboratorio": la guerra abierta de Vox contra Cayetana Álvarez de Toledo antes de los 52 'síes' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/23/6b2ae02ee4d4d8c2738b459d.html
+Cayetana por escrito (España // elmundo)
+https://www.elmundo.es/espana/2026/12/23/6b2ace31fc6c83eb5b8b4589.html
+Madrid reforzará un 200% el servicio de Metro y 20 líneas de autobús durante la Navidad (RSS de noticias de espana)
+https://www.abc.es/espana/madrid/madrid-reforzara-200-servicio-metro-lineas-autobus-20261223011537-nt.html
+La gestora del PSOE deja sin margen a quienes quieren acelerar el relevo de Sánchez (RSS de noticias de espana)
+https://www.abc.es/espana/gestora-psoe-deja-margen-quieren-acelerar-relevo-20261223013149-nt.html
+Los Archivos del Gobierno vasco prueban que el PNV jamás compró el palacete de París (RSS de noticias de espana)
+https://www.abc.es/espana/pais-vasco/archivos-gobierno-vasco-prueban-pnv-compro-palacete-20261223012557-nt.html
+La Audiencia de Sevilla tramita ya la reescritura de la sentencia final de los ERE tras el varapalo de la Justicia Europea (RSS de noticias de espana)
+https://www.abc.es/espana/andalucia/audiencia-sevilla-tramita-reescritura-sentencia-final-ere-20261222120552-nts.html
+Un coloso pasa por encima del Real Madrid (okdiario.com)
+https://okdiario.com/diariomadridista/baloncesto/coloso-pasa-encima-del-real-madrid-21456291
+Feijóo aúpa a Cayetana para "elevar la categoría" del Congreso y perfila a Gamarra como ministra (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html
+La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos' (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html
+El dilema de Vox: sus dirigentes ven más incentivos para no entrar en el Gobierno (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2ac963e85ece63208b456f.html
+Cupón Diario de la ONCE: resultado del sorteo de hoy, martes 22 de diciembre de 2026 (okdiario.com)
+https://okdiario.com/loteria/cupon-diario-once-resultado-del-sorteo-hoy-martes-22-diciembre-2026-21456315
+Gibraltar y el Sáhara marcan una nueva cita para el traspaso mientras PP y Vox siguen pidiendo a Moncloa "claridad" en las cuentas (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/gibraltar-sahara-marcan-una-nueva-cita-para-traspaso-mientras-pp-vox-siguen-pidiendo-moncloa-claridad-las-cuentas_7076918_0.html
+Moncloa promete enviar más datos sobre los Presupuestos tras la preocupación de PP y Vox (The Objective)
+https://theobjective.com/espana/politica/2026-12-22/moncloa-datos-presupuestos-pp-vox/
+Trump asegura que Netanyahu busca desestabilizar al nuevo Gobierno israelí (The Objective)
+https://theobjective.com/internacional/2026-12-22/trump-netanyahu-desestabilizar-nuevo-gobierno/
+Libertad y orden de alejamiento de 100 metros para el joven que agredió a Mazón (RSS de noticias de espana)
+https://www.abc.es/espana/comunidad-valenciana/juez-joven-agredio-carlos-mazon-20261222123759-nt.html
+Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados (RSS de noticias de espana)
+https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html
+Rufián pide al PSOE no oír a «Pages de la vida» y éste le responde: «Mi partido no necesita Rufianes de la vida ni relatores» (okdiario.com)
+https://okdiario.com/espana/rufian-pide-psoe-no-oir-pages-vida-este-responde-partido-no-necesita-rufianes-vida-ni-relatores-21456208
+Vinicius ya valora salir del Real Madrid (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/vinicius-ya-valora-salir-del-real-madrid-21452366
+Tavares, más gigante: supera a Carroll y se convierte en el extranjero con más partidos en el Real Madrid (okdiario.com)
+https://okdiario.com/diariomadridista/baloncesto/tavares-mas-gigante-supera-carroll-convierte-extranjero-mas-partidos-real-madrid-21456061
+Armengol pide realizar una oposición ejemplar frente al perfil “radical” del PP con Álvarez de Toledo (España en EL PAÍS)
+https://elpais.com/espana/2026-12-22/armengol-pide-realizar-una-oposicion-ejemplar-frente-al-perfil-radical-del-pp-con-alvarez-de-toledo.html
+Armengol anticipa un pacto «dañino» de PP y Vox y pide defender el legado de Sánchez «con uñas y dientes» (RSS de noticias de espana)
+https://www.abc.es/espana/armengol-anticipa-pacto-danino-pp-vox-pide-20261222192549-nt.html
+Los diputados que no repiten escaño podrán quedarse con el iPad del Congreso por 550 euros y el iPhone por 190 euros (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/los-diputados-que-no-repiten-escano-podran-quedarse-con-ipad-congreso-por-550-euros-iphone-por-190-euros_7076902_0.html
+Vinicius se sincera: «Paso por un momento difícil» (okdiario.com)
+https://okdiario.com/diariomadridista/real-madrid/vinicius-sincera-paso-momento-dificil-21456149
+Feijóo alaba «el compromiso con la libertad» de Álvarez de Toledo para ser una «gran» presidenta del Congreso (RSS de noticias de espana)
+https://www.abc.es/espana/feijoo-alaba-compromiso-libertad-alvarez-toledo-gran-20261222175708-nt.html
+Armengol critica la elección de Cayetana: «Imagino que Vox se siente muy representado» (The Objective)
+https://theobjective.com/espana/politica/2026-12-22/armengol-celeccion-cayetana-vox-representacion/
+Las noticias del 22 de diciembre de 2026 (The Objective)
+https://theobjective.com/podcasts/sumario-de-tarde-podcast/sumario-tarde-noticias-22-diciembre-2026/
+Comprobar Bonoloto: resultados de hoy, martes 22 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-bonoloto-resultados-hoy-martes-22-diciembre-2026_7076899_0.html
+Comprobar ONCE: resultados de hoy, martes 22 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-martes-22-diciembre-2026_7076900_0.html
+Comprobar Euromillones: resultados de hoy, martes 22 de diciembre de 2026 (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/comprobar-euromillones-resultados-hoy-martes-22-diciembre-2026_7076898_0.html
+En Sumario de tarde: del nuevo rol de Cayetana Álvarez de Toledo a la locura en Aranda de Duero con el Gordo (The Objective)
+https://theobjective.com/espana/2026-12-22/sumario-tarde-presidenta-congreso-cayetana-gordo-navidad/
+Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html
+Jenni Hermoso, tras la condena a Luis Rubiales por el beso: «Por fin puedo decirlo: se acabó» (The Objective)
+https://theobjective.com/deportes/futbol/2026-12-22/jenni-hermoso-condena-luis-rubiales-beso/
+Armengol carga contra Álvarez de Toledo, su sucesora en la Presidencia del Congreso: «Han optado por la parte más radical» (okdiario.com)
+https://okdiario.com/espana/armengol-carga-contra-alvarez-toledo-sucesora-presidencia-del-congreso-han-optado-parte-mas-radical-21454995
+Armengol llama a tejer alianzas con "toda la izquierda" esta legislatura y arenga al PSOE: "La oposición también hace mejor un país" (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/armengol-llama-tejer-alianzas-con-toda-izquierda-esta-legislatura-arenga-psoe-oposicion-tambien-hace-mejor-un-pais_7076893_0.html
+¿Cayetana moderando el Congreso? (okdiario.com)
+https://okdiario.com/opinion/cayetana-moderando-congreso-21455938
+Armengol instruye al PSOE para construir un "muro de contención" frente al PP y Vox ganando las elecciones del 23-M (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a857bfdddff100b8b458f.html
+Carme Chaparro muestra las secuelas de su enfermedad tras dos años en cama: «Empiezo a recuperar la musculatura» (okdiario.com)
+https://okdiario.com/cool/famosos/carme-chaparro-muestra-secuelas-enfermedad-dos-anos-cama-empiezo-recuperar-musculatura-21454433
+La Liga de Tebas es la que más rompe a sus jugadores: más de mil lesiones durante la temporada pasada (okdiario.com)
+https://okdiario.com/deportes/liga-tebas-que-mas-rompe-sus-jugadores-mas-mil-lesiones-durante-temporada-pasada-21454446
+Jenni Hermoso reacciona a la condena a Luis Rubiales: «Hoy es un día para sentir orgullo» (okdiario.com)
+https://okdiario.com/deportes/jenni-hermoso-reacciona-condena-luis-rubiales-hoy-dia-sentir-orgullo-21455460
+Madrid estrena este miércoles el túnel de la A-5 que conecta la M-30 con Campamento tras 2 años de obras (okdiario.com)
+https://okdiario.com/madrid/madrid-estrena-este-miercoles-tunel-5-que-conecta-m-30-campamento-2-anos-obras-21455414
+A Mazón la izquierda lo puso en la diana (okdiario.com)
+https://okdiario.com/opinion/mazon-izquierda-lo-puso-diana-21454815
+De la gloria al papel: así nació el cómic de la España campeona del mundo (okdiario.com)
+https://okdiario.com/deportes/gloria-papel-asi-nacio-comic-espana-campeona-del-mundo-21454243
+La suerte deja en Andalucía más de 56 millones de euros pero pasa de largo por Sevilla capital (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/loterias/loteria-navidad/suerte-deja-andalucia-mas-56-millones-euros-pero-pasa-largo-por-sevilla-capital_7076836_0.html
+Una jueza de Madrid pregunta a la Fiscalía si debe investigar a Bono por irregularidades en contratos de renovables (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/una-jueza-madrid-pregunta-fiscalia-si-debe-investigar-bono-por-irregularidades-contratos-renovables_7076828_0.html
+Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados (España en EL PAÍS)
+https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html
+El PSOE y Frente Amplio cargan Álvarez de Toledo tildándola de "derecha radical", "clasista", "sectaria" y "ultra" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a7445e4d4d8352d8b4596.html
+El Congreso acuerda prorrogar en 2027 los descuentos para el transporte público pero con cláusula de revisión a mitad de año (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/congreso-acuerda-prorrogar-2027-los-descuentos-para-transporte-publico-pero-con-clausula-revision-mitad-ano_7076739_0.html
+Pedro Barrios, el héroe de Aranda de Duero: eligió el décimo del Gordo... por la fecha de su cumpleaños (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/pedro-barrios-heroe-aranda-duero-eligio-decimo-gordo-por-fecha-su-cumpleanos_7076771_0.html
+La jueza del caso Ceuta cita a la directora de la Guardia Civil y al jefe de Gabinete de Sánchez (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/jueza-caso-ceuta-cita-directora-guardia-civil-jefe-gabinete-sanchez_7076752_0.html
+Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático (España en EL PAÍS)
+https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html
+Abascal confirma que la investidura de Feijóo está garantizada pero no asegura llegar a las consultas del Rey con un pacto con el PP (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/abascal-confirma-que-investidura-feijoo-esta-garantizada-pero-no-asegura-llegar-las-consultas-con-rey-con-un-acuerdo-con-pp_7076735_0.html
+El Pleno del CGPJ no logra un acuerdo para cubrir la presidencia de la Sala Tercera y cinco vacantes en la Sala que juzga a los aforados (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a69c4e9cf4af65a8b457c.html
+"La investidura está hecha": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la "posición de Vox después" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html
+Libertad con cargos para el joven que agredió a Mazón, que no podrá acercarse a 100 metros (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/comunidad-valenciana/libertad-con-cargos-para-joven-que-agredio-mazon-que-no-podra-acercarse-100-metros_7076714_0.html
+Londres pide a Feijóo que el PP y Vox levanten el bloqueo a la ratificación del acuerdo de Gibraltar (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a682c21efa0c1088b457b.html
+Cayetana Álvarez de Toledo será la presidenta del Congreso y Pedro Rollán repetirá en el Senado (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/feijoo-propone-cayetana-alvarez-toledo-para-presidir-congreso-pedro-rollan-para-senado_7076348_0.html
+El primer ministro británico reclama a Feijóo “respetar” el acuerdo sobre Gibraltar (España en EL PAÍS)
+https://elpais.com/espana/2026-12-22/el-primer-ministro-britanico-reclama-a-feijoo-respetar-el-acuerdo-sobre-gibraltar.html
+Mazón ratifica en el juzgado la denuncia y su agresor queda en libertad con cargos: no podrá acercarse ni comunicarse con él (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/comunidad-valenciana/mazon-ratifica-juzgado-denuncia-por-su-agresion-agradece-apoyo-recibido-que-no-le-vuelva-pasar-nadie_7076613_0.html
+Vivas rompe el histórico veto a Vox en Ceuta para salvar los presupuestos de 2027: "Sin su apoyo son inviables" (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a491ee85eceaa558b4571.html
+Pacto del PSOE con todas las izquierdas: ERC tendrá por primera vez desde la Transición un puesto en la Mesa del Congreso y el Frente Amplio se asegura plaza en la del Senado (España // elmundo)
+https://www.elmundo.es/espana/2026/12/22/6b2a282021efa060578b458f.html
+El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España (España en EL PAÍS)
+https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html
+Constitución de las Cortes el 23 de diciembre: qué es la Mesa del Congreso, quién la forma y cómo se elige en la XVI Legislatura (España)
+https://www.elconfidencial.com/espana/2026-12-22/constitucion-congreso-eleccion-mesa-1hms_4489853/
+El Supremo examinará el indulto a García Ortiz con una Abogacía del Estado y un fiscal general nombrados por el nuevo Gobierno (20MINUTOS.ES - Nacional)
+https://www.20minutos.es/nacional/supremo-examinara-indulto-garcia-ortiz-con-una-abogacia-estado-un-fiscal-general-nombrados-por-nuevo-gobierno_7076321_0.html

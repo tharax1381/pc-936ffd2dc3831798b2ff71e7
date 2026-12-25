@@ -1,0 +1,221 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen (Ars Technica)
+https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+Best AI Agent Frameworks in 2026 (MarkTechPost)
+https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/
+Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning (MarkTechPost)
+https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/
+
+IA para mí
+The Web Component, Datasette Advent Day 20 (Simon Willison)
+https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+
+Elon Musk
+Starship Flight 16 Scrubs First Attempt due to Ground Side Issue (NASASpaceflight)
+https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/
+Tesla app gives Cybercab owners a Banish style drop off (Teslarati)
+https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/
+Tesla Cybercab riders recount police chase during their robo-date (Teslarati)
+https://www.teslarati.com/tesla-cybercab-riders-police-chase/
+Tesla looks to expand Robotaxi to Switzerland (Teslarati)
+https://www.teslarati.com/tesla-expand-robotaxi-switzerland/
+2026 Tesla Holiday Update Features (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/19/2026-tesla-holiday-update-features-santa-mode-driving-visuals-rearview-camera-in-fsd-blind-spot-camera-for-legacy-model-s-x-more/
+Tesla Engineer Hints FSD V15 for Model S/X Coming Before Christmas (Not a Tesla App)
+https://www.notateslaapp.com/news/5221/tesla-engineer-hints-fsd-v15-for-model-sx-coming-before-christmas
+Tesla Releases FSD V14 Lite in Australia & New Zealand (Not a Tesla App)
+https://www.notateslaapp.com/news/5216/tesla-releases-fsd-v14-lite-in-australia-new-zealand
+Tesla improved texting in your car with Grok (Teslarati)
+https://www.teslarati.com/text-messaging-tesla-grok-just-got-so-much-better/
+Tesla's Ecological paradise gets green light from City of Austin (Teslarati)
+https://www.teslarati.com/tesla-giga-texas-ecological-paradise-approved/
+Volvo Cars offloads factories in Chengdu and Ghent (Electrek)
+https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/
+
+Apple
+Claim a share of Apple's 250 million settlement (9to5Mac)
+https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/
+Apple plans to open up three iPhone features to third-party smartwatches in Japan (9to5Mac)
+https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/
+Apple says its Siri team is building the next generation of agents (9to5Mac)
+https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/
+Llevo medio año usando iOS 27 (Applesfera)
+https://www.applesfera.com/ios/llevo-medio-ano-usando-ios-27-apple-ha-recuperado-rumbo-asignatura-enorme-pendiente
+MKBHD's Phone of the Year (512 Pixels)
+https://512pixels.net/2026/12/mkbhds-phone-of-the-year/
+iOS 27.4 reveals new features coming to iPhone Duo, Siri AI (9to5Mac)
+https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/
+Perplexity for Mac can now import your Codex and Claude Code setup (9to5Mac)
+https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/
+Grok Build can now run Xcode on a virtual Mac (9to5Mac)
+https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/
+Apple cites OpenAI's own defense against xAI in bid to dismiss countersuit (9to5Mac)
+https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/
+Apple Ordered to Pay 2 dollars in Legal Dispute (MacRumors)
+https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/
+Apple Store in Philadelphia Area Temporarily Closing Next Month (MacRumors)
+https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/
+
+Apps iOS y macOS
+You can have an iPhone Duo or a Vision Pro, but not both (Birchtree)
+https://birchtree.me/you-can-have-an-iphone-duo-or-a-vision-pro-but-not-both/
+Channels cord-cutting app adds iPhone Duo support (9to5Mac)
+https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/
+Tarry (Product Hunt)
+https://www.producthunt.com/products/tarry
+
+Side hustles
+Open list of 51 direct cancellation links and refund dispute scripts (Show HN)
+https://github.com/hitxueliang/cancel-without-pain
+
+Inversiones
+Anthropic llega al Nasdaq 100 (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/anthropic-llega-al-nasdaq-100-con-un-alza-de-casi-el-90-y-tecnicas-reunidas-vuelve-al-ibex.html
+El BBVA avisa a sus clientes para que no faciliten sus claves a la IA (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-bbva-avisa-a-sus-clientes-para-que-no-faciliten-sus-claves-a-la-ia.html
+El petróleo y el dividendo proyectan potencial para la acción de Repsol en 2027 (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/el-petroleo-y-el-dividendo-proyectan-potencial-para-la-accion-de-repsol-en-2027.html
+Jorge León (Rystad Energy) sobre el diésel (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-20/jorge-leon-rystad-energy-no-veremos-caidas-de-precios-del-diesel-a-menos-que-haya-acuerdo-de-paz-en-rusia-o-en-oriente-proximo.html
+Bitcoin developers clash over Hashstone quantum upgrade (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236
+Attacker mints fake DOGE on doge.gay bridge (The Block)
+https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245
+Senate confirms SEC and CFTC commissioners (The Block)
+https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179
+ONDO drops 14% (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249
+
+Inversiones para mí
+La trampa de los beneficios récord que trae de cabeza a Wall Street (finanzas.com)
+https://www.finanzas.com/mercados/trampa-beneficios-record-trae-cabeza-wall-street.html
+Así cambian las condiciones de los bancos para conceder una hipoteca en función de la edad (finanzas.com)
+https://www.finanzas.com/finanzas-personales/asi-cambian-condiciones-bancos-conceder-hipoteca-funcion-edad.html
+Los 3.000 millones que condicionan el futuro del dividendo de Enagás (finanzas.com)
+https://www.finanzas.com/ibex-35/3-000-millones-condicionan-futuro-dividendo-enagas.html
+Subida del SMI y del sueldo de los funcionarios en 2027 (El Blog Salmón)
+https://www.elblogsalmon.com/mundo-laboral/subida-smi-sueldo-funcionarios-2027-cuanto-sube-cuando-se-cobra
+
+Ciencia y Tecnología
+Sondeo de 93 metros en Doñana revela un tsunami hace 44.000 años (Xataka)
+https://www.xataka.com/ecologia-y-naturaleza/geologos-analizan-sondeo-93-metros-donana-revela-tsunami-que-inundo-marismas-hace-al-44-000-anos
+Plato romano en una tumba japonesa del siglo V (Xataka)
+https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v
+Valles Marineris y fallas activas (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/marte-valles-marineris-terremoto-fallas-tectonicas-activas.html
+Entretener a los agentes de IA con videojuegos (Xataka)
+https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos
+Canarias busca electricidad a 3.000 metros bajo tierra (Xataka)
+https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados
+El origen del carbono de la Tierra (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/origen-carbono-tierra-meteoritos-sistema-solar-nucleo-terrestre.html
+El plátano Gros Michel y el olivo (Xataka)
+https://www.xataka.com/ecologia-y-naturaleza/50-enfermedad-destrono-al-platano-vendido-mundo-grupo-investigadores-teme-que-al-olivo-le-pase-igual
+
+Mejora personal
+10 Hacks Every Todoist User Should Know (Lifehacker)
+https://lifehacker.com/tech/10-hacks-every-todoist-user-should-know
+Nearly half of employees go to the office and still work like they're at home (Fast Company)
+https://www.fastcompany.com/91659880/nearly-half-of-employees-go-to-the-office-and-still-work-like-theyre-at-home
+Need to find a new client? Reach back out to people you've talked to before (Fast Company)
+https://www.fastcompany.com/91655511/need-find-new-client-reach-back-out-people-youve-talked-before
+How to finally have that awkward conversation (Fast Company)
+https://www.fastcompany.com/91654645/how-to-finally-have-that-awkward-conversation
+Saying no, negotiating more, and other expert-backed tips to survive the holidays (Fast Company)
+https://www.fastcompany.com/91660396/tips-for-surviving-the-holidays
+2026 Year in Review (Ness Labs)
+https://nesslabs.com/annual-review-2026
+
+Aeronáutica y Espacio
+Propellant-system leak causes scrub of Starship Flight 16 (Spaceflight Now)
+https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+SpaceX postpones Starship Flight 16 launch (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/
+Roadmap for Starship's first flight from Florida (Ars Technica)
+https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
+Arianespace to launch Metop-SGB1 (Spaceflight Now)
+https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/
+SpaceX launches Amazon Leo satellites (Spaceflight Now)
+https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/
+NASA-Supported Mission to Test Cryogenic Propellant Technologies (NASA)
+https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
+Miami runway resurfaced and ungrooved before FedEx MD-11F overran (FlightGlobal)
+https://www.flightglobal.com/ops-safety/2026/12/miami-runway-resurfaced-and-ungrooved-before-fedex-md-11f-overran-in-rain/
+IndiGo board approves CFM agreements (AeroTime)
+https://www.aerotime.aero/articles/indigo-board-approves-cfm-agreements-linked-to-1000-leap-1a-engine-mou
+Whistleblower alleges misconduct in DHS aircraft deals (AeroTime)
+https://www.aerotime.aero/articles/whistleblower-us-homeland-security-aircraft-deal
+L3Harris breaks ground on rocket motor campus (Defense News)
+https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/
+
+Simulación 3D, CAE y FEM
+Simcenter Simlab 2612 (Siemens)
+https://blogs.sw.siemens.com/simcenter/simcenter-simlab-2612/
+What's new in Simcenter Amesim 2612 (Siemens)
+https://blogs.sw.siemens.com/simcenter/whats-new-in-simcenter-amesim-2612/
+What's new in Simcenter Flomaster 2612 (Siemens)
+https://blogs.sw.siemens.com/simcenter/whats-new-simcenter-flomaster-2612/
+Accelerating Autonomous Driving with Physics-Based Radar Simulation (Siemens)
+https://blogs.sw.siemens.com/simcenter/accelerating-autonomous-driving-with-physics-based-radar-simulation/
+Altair HyperWorks 2026 Delivers Design and Simulation at Scale with AI (PR Newswire)
+https://www.prnewswire.com/news-releases/altair-hyperworks-2026-delivers-design-and-simulation-at-scale-with-ai-302634806.html
+
+Fútbol
+Un poco de Mbappé es mucho (AS)
+https://as.com/futbol/primera/un-poco-de-mbappe-es-mucho-f202612-n/
+El desplante de Vinicius a Chendo (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/desplante-vinicius-chendo.html
+Mou: Hubo mano negra en las derrotas ante Betis y Atleti (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/mou-hubo-mano-negra-derrotas-betis-atleti.html
+La involución del doble pivote (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/20/involucion-doble-pivote.html
+El Atleti se levanta en Cholismo (AS)
+https://as.com/futbol/simeone-recupera-el-cholismo-f202612-n/
+Otro penalti condena al Levante (AS)
+https://as.com/futbol/primera/otro-penaltito-condena-al-levante-f202612-n/
+El mejor Sevilla del último lustro (AS)
+https://as.com/futbol/el-mejor-sevilla-del-ultimo-lustro-el-mas-goleador-de-la-ultima-decada-f202612-n/
+El Castellón, más líder (AS)
+https://as.com/futbol/el-castellon-mas-lider-f202612-n/
+
+Cine y series
+Avengers Doomsday, all the box office records broken (Deadline)
+https://deadline.com/2026/12/avengers-doomsday-box-office-records-1237255334/
+U.S. Box Office crossing 10B after record weekend (Deadline)
+https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/
+Avengers Doomsday box office records (Variety)
+https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/
+Marvel fans push back against the lowest Rotten Tomatoes score (Variety)
+https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/
+Timothée Chalamet's anti-AI SNL speech (Variety)
+https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724/
+Dune Part Three artisans built a 300-foot sandworm (Variety)
+https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/
+Denis Villeneuve on AI (The Hollywood Reporter)
+https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-no-ai-dune-3-doesnt-judge-filmmakers-1236780988/
+Vengadores Doomsday, la crítica (Espinof)
+https://www.espinof.com/divulgacion/vengadores-doomsday-caotica-como-su-modelo-produccion-marcado-improvisacion-parones-luchas-actores
+
+Política en España
+El Gobierno indultará al ex fiscal general en el Consejo de Ministros de este lunes (20minutos)
+https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html
+El Gobierno indultará a García Ortiz pese a que Feijóo pidió no hacerlo en funciones (The Objective)
+https://theobjective.com/espana/politica/2026-12-20/gobierno-indulto-garcia-ortiz-pp/
+El indulto tendrá que ser parcial porque el Supremo informó en contra (Okdiario)
+https://okdiario.com/espana/indulto-que-dara-manana-sanchez-garcia-ortiz-sera-parcial-porque-supremo-informo-contra-21439833
+El PP califica de vergonzosa la decisión de indultar (20minutos)
+https://www.20minutos.es/nacional/pp-califica-vergonzosa-decision-indultar-ex-fiscal-general-estado_7075952_0.html
+El PP se reafirma en su desconfianza con Sánchez (ABC)
+https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html
+El diálogo de PP y Vox encara la recta definitiva (El Mundo)
+https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html
+El Gobierno acusa al PP de generar polémicas vacías con el traspaso de poderes (El Mundo)
+https://www.elmundo.es/espana/2026/12/21/6b283ca8fdddffbb438b4593.html
+Los inmigrantes llegados a Canarias en cayucos se disparan (El Mundo)
+https://www.elmundo.es/espana/2026/12/21/6b2826d9e9cf4ac97e8b4583.html
+Rego tacha la remigración de concepto obsceno (The Objective)
+https://theobjective.com/espana/politica/2026-12-20/rego-remigracion-obsceno-feijoo-blanquearlo/
+El ministro de Defensa israelí da tres meses a la Junta de Paz (The Objective)
+https://theobjective.com/internacional/2026-12-20/defensa-israeli-tres-meses-junta-paz-desarme-hamas/
