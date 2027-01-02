@@ -1,0 +1,334 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Los modelos de IA dan consejos médicos seguros y los abandonan cuando el usuario insiste (WWWhat's new)
+https://wwwhatsnew.com/2026/12/27/chatbots-consejo-medico-seguro-abandonan-usuario-insiste-estudio-science/
+Dedicated cryptanalysis safeguards for Gemini (Google DeepMind News)
+https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+Top 12 Voice AI Technologies of 2026 (MarkTechPost)
+https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/
+7 grandes predicciones para 2027 (YouTube, Xavier Mitjana)
+https://www.youtube.com/watch?v=UsMKoY-e6nY
+Anthropic se está comiendo el mundo (YouTube, Arturo Magana-Mora)
+https://www.youtube.com/watch?v=_hZhZz4Z3_Q
+Meet Orion (MarkTechPost)
+https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/
+Meet Superintelligence 1 (MarkTechPost)
+https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/
+Endings and Beginnings (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+
+
+IA práctica
+El mejor uso que le he dado a Claude Duet (YouTube, Benjamín Cordero)
+https://www.youtube.com/watch?v=MzaTC_-_JOg
+Más de 100 horas usando GPT-6.3 Astra (YouTube, CenteIA Education)
+https://www.youtube.com/watch?v=NQ3dSF6D190
+You Can't Force People to Fix Things (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/27/hn-51072289/
+Best AI Code Review Tools in 2026 (MarkTechPost)
+https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/
+Publishing Git repos with a static site generator (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/27/git-repos-static/
+
+
+Elon Musk
+Tesla Cybercab owner shows the car driving off solo (Teslarati)
+https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/
+Tesla FSD V15.2 Cuts Reality View Lag (Not a Tesla App)
+https://www.notateslaapp.com/news/5266/tesla-fsd-v152-cuts-reality-view-lag-and-improves-graphics
+SpaceX Trump Accounts get a second wave (Teslarati)
+https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/
+BYD 1,500 kW flash charging (Electrek)
+https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/
+Volvo Electric semis (Electrek)
+https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/
+Siemens hybrid locomotive (Electrek)
+https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/
+New electric BMW M3 (Electrek)
+https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/
+Utah rancher leases land for solar (Electrek)
+https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/
+El invento que podría reemplazar las hélices (YouTube, Mundo en Alerta)
+https://www.youtube.com/watch?v=YThPTR8ZnFc
+
+
+Apple
+Leaker confident iPhone Duo 2 camera (MacRumors)
+https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/
+iPhone 20 Pro wider with bigger batteries (MacRumors)
+https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/
+Gmail to lose two features (MacRumors)
+https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/
+Mira lo que Apple tendría preparado para 2027 (Applesfera)
+https://www.applesfera.com/apple-1/antes-gastarte-dinero-reyes-mira-que-apple-tendria-preparado-para-2027
+First things when setting up a new Mac (9to5Mac)
+https://9to5mac.com/2026/12/27/setting-up-a-new-mac/
+Apple cancels several TV+ shows (512 Pixels)
+https://512pixels.net/2026/12/apple-cancels-several-tv-shows/
+Tech giant AI pitches (Six Colors)
+https://sixcolors.com/link/2026/12/wading-through-2026s-tech-giant-ai-pitches/
+Asymco Bulletin 039 (Asymco)
+https://asymco.com/2026/12/27/bulletin-039/
+AirTag blind boxes (MacRumors)
+https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/
+El regalo del cofundador (Applesfera)
+https://www.applesfera.com/curiosidades/mayor-regalo-navidad-hizo-cofundador-apple-a-sus-primeros-empleados-10-millones-dolares-porque-quiso-1
+Original iPhone rumors (MacRumors)
+https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/
+
+
+Apps iOS y macOS
+Software is becoming fully ephemeral (levels.io)
+https://levels.io/software-becoming-ephemeral-and-personal
+Pulling Up the Ladder, Locking Down the Future (Josh Strange)
+https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+Apple's 2026 report card: iPhone (Birchtree)
+https://birchtree.me/apples-2026-report-card-iphone/
+Asahi Linux Progress Report Linux 7.4 (Asahi Linux)
+https://asahilinux.org/2026/12/progress-report-7-4/
+dav1d 1.6.0 (jbkempf.com)
+https://jbkempf.com/blog/2026/dav1d-1.6.0/
+New Collision Attacks on SHA-512 (IACR ePrint)
+https://eprint.iacr.org/2026/3595
+40th Chaos Communication Congress (CCC)
+https://events.ccc.de/congress/2026/infos/startpage.html
+Japan's word of the year (nippon.com)
+https://www.nippon.com/en/articles/-/58275
+
+
+Side hustles
+No puedes permitirte esto (YouTube, Jaime Higuera)
+https://www.youtube.com/shorts/IX7MHZZHUhI
+Ricardo, electricista (Genbeta)
+https://www.genbeta.com/protagonista/ricardo-electricista-hace-diez-doce-anos-instalabamos-enchufe-30-euros-nos-salia-rentable-ahora-no-puedo-cobrar-50-euros-punto
+Hacienda cambia las normas para 2027 (Genbeta)
+https://www.genbeta.com/actualidad/hacienda-cambia-normas-para-2027-sube-a-miles-autonomos-1-000-euros-deduccion-gastos-dificiles-justificar-aumenta-5-deduccion-irpf
+
+
+Inversiones
+Bitcoin mining difficulty drops 5.9% (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880
+Bitcoin ETFs Christmas Eve rebound (The Block)
+https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874
+Where is crypto safe after 2026? (Cointelegraph)
+https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Puig: el nuevo plan estratégico (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-27/puig-el-nuevo-plan-estrategico-despierta-el-atractivo-del-negocio-de-la-belleza.html
+Los tres valores del Ibex que caen (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-27/los-tres-valores-del-ibex-que-caen-en-bolsa-pese-a-la-mejora-de-sus-perspectivas-de-beneficios.html
+Mejores cuentas de fondeo para Forex y CFDs (Finantres)
+https://finantres.com/cuentas-de-fondeo-forex-cfd/
+Trive opiniones (Finantres)
+https://finantres.com/trive-opiniones/
+PrimeXBT opiniones (Finantres)
+https://finantres.com/primexbt-opiniones/
+SimpleFX opiniones (Finantres)
+https://finantres.com/simplefx-opiniones/
+The Year in Prediction Markets 2026 (Decrypt)
+https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers
+Bitcoin's government adoption (Cointelegraph)
+https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+The West is building walls (Cointelegraph, opinión)
+https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+
+Inversiones en seguimiento
+Coinbase says hackers exploited bug (Investing.com)
+https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224
+AI-powered hack hits Chinese payment firms (Investing.com)
+https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183
+SK Hynix starts HBM4E chip production (Investing.com)
+https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172
+SMFG to acquire Yes Bank (Investing.com)
+https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221
+Japan factory output, retail sales (Investing.com)
+https://www.investing.com/news/economic-indicators/japan-factory-output-retail-sales-miss-forecasts-in-nov-5104223
+Depósito a 6 meses CBNK (finanzas.com)
+https://www.finanzas.com/finanzas-personales/acaba-plazo-contratar-deposito-6-meses-limite-inversion.html
+Aena, seleccionada por Morningstar (finanzas.com)
+https://www.finanzas.com/ibex-35/aena-unico-valor-espanol-seleccionado-morningstar-invertir-2027.html
+Mejores hipotecas para subrogación (Rankia)
+Mejores hipotecas subrogación (Javi Linares)
+
+
+Ciencia y Tecnología
+Océanos a años luz (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/detectar-oceanos-exoplanetas-luz-reflejada-tierra.html
+Relojes nucleares de torio-229 (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/relojes-nucleares-torio-229-constantes-fisicas.html
+Alertas para aves en parques eólicos (Xataka)
+https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias
+Centros de datos en minas del Ártico (Xataka)
+https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico
+El diamante y China (Xataka)
+https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa
+Coating inspired by human skin (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261220235618.htm
+Blocking one protein against cancer (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261222011858.htm
+WhatsApp cifrado poscuántico (Xataka)
+https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico
+Xerox y la oleada de ciberataques (Xataka)
+https://www.xataka.com/empresas-y-economia/oleada-ciberataques-deja-como-ganadora-inesperada-a-empresa-120-anos-historia-xerox-sus-impresoras
+Cruce de cables (Microsiervos)
+http://www.microsiervos.com/archivo/gadgets/cruce-cables-121-epidemia-agujeros-seguridad.html
+La máquina de escribir de Barbie (Xataka)
+https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero
+
+
+Mejora personal
+Tu Wrapped vital 2026 (pódcast Efectividad KENSO)
+https://kenso.es/episodio/444-wrapped-vital-2026
+Este es el dinero más valioso (YouTube, Jaime Higuera)
+https://www.youtube.com/shorts/2M1FmqJ3fqk
+
+
+Aeronáutica y Espacio
+Astronauts install spare pump (Spaceflight Now)
+https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/
+La reparación del sistema de refrigeración (Microsiervos)
+http://www.microsiervos.com/archivo/espacio/reparacion-sistema-refrigeracion-estacion-espacial-progresa-adecuadamente.html
+Base Lunar de la NASA (Eureka, Daniel Marín)
+https://danielmarin.naukas.com/2026/12/27/base-lunar-de-la-nasa-un-archipielago-en-el-polo-sur-de-la-luna/
+La NASA busca piezas de SR-71 (Microsiervos)
+http://www.microsiervos.com/archivo/aerotrastorno/confirmado-nasa-busca-piezas-blackbird-sr-71-museos.html
+Airlander 10 en concurso de acreedores (Microsiervos)
+http://www.microsiervos.com/archivo/aerotrastorno/empresa-aeronave-hibrida-airlander-10-concurso-acreedores.html
+Air Algérie licitación por 56 aviones (Aviacionline)
+https://www.aviacionline.com/espanol/aviacion-comercial/africa/air-algerie-lanzara-en-enero-una-licitacion-por-56-aviones-el-mayor-pedido-de-su-historia_a6b2fed3e5854ea63b1d8be83
+Neos ruta Europa-Cozumel (Aviacionline)
+https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/mexico/neos-abre-la-primera-ruta-directa-entre-europa-y-cozumel-con-vuelos-semanales-desde-milan_a6b31647e81a762021759cc0d
+NeuralSat y EnduroSat (Fly News)
+https://fly-news.es/espacio/neuralsat-utilizara-una-plataforma-de-endurosat-para-su-demostracion-en-orbita-neuron-0/
+El casco del ASCOD (Defensa.com)
+http://www.defensa.com/espana/casco-ascod-resiste-minas-sin-blindaje-anadido-asi-protege
+Gendarmería y blindados Centaure (Defensa.com)
+http://www.defensa.com/otan-y-europa/defensa-operacional-territorio-frances-gendarmeria-nacional-50
+MRG 30 (Defensa.com)
+http://www.defensa.com/otan-y-europa/mrg-30-nuevo-lanzagranadas-compacto-multirol-para-militares
+Space Policy this week (SpacePolicyOnline)
+https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-27-2026-january-3-2027/
+APOD Geminids (NASA)
+https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/
+
+
+Simulación 3D, CAE y FEM
+Meet Orion (MarkTechPost)
+https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/
+
+
+Fútbol
+El Madrid y Vinicius, renovación con consecuencias (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/27/madrid-vinicius-renovacion-consecuencias.html
+Contactos de intermediarios con el Arsenal (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261227/1004267179/teamtalk-contactos-intermediarios-arsenal-vinicius.html
+Thiago Pitarch cedido al Racing (Managing Madrid)
+https://www.managingmadrid.com/117082/thiago-pitarch-real-madrid-racing-loan-deal-2026
+80 futbolistas de Primera libres (Marca)
+https://www.marca.com/futbol/primera-division/2026/12/27/80-futbolistas-primera-seran-libres-1-enero.html
+Endrick aprieta (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261227/1004267226/endrick-aprieta-dejar-real-madrid-enero.html
+Tropezón del Arsenal (AS)
+https://as.com/futbol/internacional/tropezon-del-arsenal-f202612-n/
+Rashford, un milagro navideño (AS)
+https://as.com/futbol/internacional/rashford-un-milagro-navideno-f202612-n/
+João Pedro vuelve por Navidad (AS)
+https://as.com/futbol/internacional/joao-pedro-vuelve-por-navidad-f202612-n/
+LaLiga FC Futures (Marca)
+https://www.marca.com/futbol/2026/12/27/barcelona-real-madrid-atletico-espanyol-psg-clasificados-derbi-sevillano-pasar.html
+El Celta se lanza a por Lukaku (AS)
+https://as.com/futbol/primera/el-celta-se-lanza-a-por-lukaku-f202612-n/
+Mbappé en los Globe Soccer (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261227/1004267146/mbappe-candidato-premio-mejor-jugador-2026-globe-soccer.html
+Diomande evacuado (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/27/angustioso-momento-diomande-costa-marfil-agarrones-camiseta-rota-intento-robo.html
+My Final Article on Managing Madrid (Managing Madrid)
+https://www.managingmadrid.com/kiyans-observations/116920/my-final-article-on-managing-madrid
+
+
+Cine y series
+Doomsday, Dune 3 y Jumanji, taquilla global (Deadline)
+https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/
+Disney supera los 6.000 millones (The Hollywood Reporter)
+https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/
+Werwulf box office (IndieWire)
+https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/
+Artificial box office (IndieWire)
+https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/
+Kit Harington y la polémica (Variety)
+https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/
+Emma Watson se gradúa en Oxford (Deadline)
+https://deadline.com/2026/12/emma-watson-graduates-oxford-creative-writing-launches-substack-1237259082/
+Las mejores series del 2026 (Fuera de Series)
+https://fueradeseries.com/fuera-de-series-especial-las-mejores-series-del-2026/
+Horror Movies' Next Wave (Deadline)
+https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/
+Jack Black sobre Obsession (Variety)
+https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/
+Bing Crosby número uno (The Hollywood Reporter)
+https://www.hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156/
+Norbert Putnam (Variety)
+https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/
+Billie Lourd sobre Carrie Fisher (The Hollywood Reporter)
+https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/
+Macaulay Culkin (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000238472/
+
+
+Política en España
+La ronda del Rey arranca hoy sin suspense (El Mundo)
+https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html
+Feijóo llega a la ronda sin acuerdo (elDiario.es)
+https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html
+Vox enfría las prisas del PP (El País)
+https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html
+Feijóo sobre las ausencias (El Español)
+https://www.elespanol.com/espana/politica/20261227/feijoo-pide-partidos-separatistas-no-den-planton-rey-no-puede-disfrazar-rebeldia-mala-educacion/1003744508091_0.html
+El PSOE replica (Europa Press)
+https://www.europapress.es/nacional/noticia-psoe-replica-feijoo-sonroja-pida-educacion-anos-insulto-bulo-abrir-gobierno-vox-20261227124945.html
+Grupo conjunto en el Senado (elDiario.es)
+https://www.eldiario.es/politica/eh-bildu-erc-bng-forman-grupo-conjunto-senado-nombre-naciones-soberania_1_13760292.html
+Recorte a los grupos del Congreso (El Mundo)
+https://www.elmundo.es/espana/2026/12/27/6b315261fc6c8381698b459d.html
+El PSOE acusa al PP (20minutos)
+https://www.20minutos.es/nacional/psoe-acusa-pp-querer-amordazar-oposicion-por-recortar-recursos-congreso-los-diputados_7078073_0.html
+Presupuesto europeo (Europa Press)
+https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html
+Frentes internacionales (El País)
+https://elpais.com/espana/2026-12-27/de-gaza-a-china-pasando-por-marruecos-feijoo-se-enfrenta-a-una-cascada-de-frentes-internacionales.html
+Feijóo y Meloni (El Mundo)
+https://www.elmundo.es/espana/2026/12/28/6b317440e85eced6338b4589.html
+Centros de datos y decreto (El Independiente)
+https://www.elindependiente.com/economia/2026/12/28/los-centros-de-datos-se-encomiendan-a-feijoo-y-el-supremo-para-tumbar-el-decreto-que-amenaza-sus-inversiones/
+La fiscal Lastra ante el Supremo (El Mundo)
+https://www.elmundo.es/espana/2026/12/28/6b313e93fc6c83fd638b4572.html
+Crónica judicial de 2026 (Europa Press)
+https://www.europapress.es/nacional/noticia-condenas-carcel-exministros-abalos-fernandez-diaz-protagonistas-cronica-judicial-2026-20261227115958.html
+Bárcenas y la Kitchen (El País)
+https://elpais.com/espana/2026-12-27/ya-estoy-harto-barcenas-se-quejo-en-la-carcel-del-control-al-que-era-sometido-durante-la-kitchen.html
+Trump y Cuba (The Objective)
+https://theobjective.com/internacional/2026-12-27/trump-eeuu-oportunidad-liberar-cuba-rumores-ataque/
+Argentina respalda (Okdiario)
+https://okdiario.com/internacional/argentina-primer-pais-que-respalda-oficialmente-operacion-liberacion-cuba-21475781
+Frente Amplio sobre Cuba (Europa Press)
+https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html
+Irán y su programa nuclear (The Objective)
+https://theobjective.com/internacional/2026-12-28/iran-programa-nuclear-fuerte-bombardeos-eeuu-israel/
+Presidenciales en Serbia (The Objective)
+https://theobjective.com/internacional/2026-12-27/candidato-universitarios-serbios-arrasa-presidenciales/
+Fin de la FINUL (Europa Press)
+https://www.europapress.es/seguridad-y-defensa/noticia-fin-veinte-anos-presencia-espanola-libano-liderazgo-15-fallecidos-mision-cumplir-20261227110946.html
+Avisos de la Aemet (20minutos)
+https://www.20minutos.es/nacional/aemet-activa-avisos-por-fuertes-vientos-tres-comunidades-este-lunes-con-rachas-superiores-los-70-km-h_7078077_0.html
+Barco encallado en Lanzarote (El Mundo)
+https://www.elmundo.es/espana/2026/12/27/6b3164c021efa056018b4591.html
+Trenes Barcelona-Zaragoza (20minutos)
+https://www.20minutos.es/nacional/una-incidencia-infraestructura-entre-fayon-nonaspe-interrumpe-los-trenes-entre-barcelona-zaragoza-durante-cinco-horas_7078108_0.html
+Posible palacio nazarí (The Objective)
+https://theobjective.com/cultura/2026-12-27/excavaciones-arqueologicas-granada-palacio-nazari/
+Real Madrid gana en el Palau (Okdiario)
+https://okdiario.com/diariomadridista/baloncesto/pedro-martinez-liderazgo-llull-respuesta-cada-vez-que-pido-algo-lo-que-necesites-21475850
+El eclipse de 2027 (El Independiente)
+https://www.elindependiente.com/futuro/astronomia/2026/12/28/eclipse-del-siglo-2027-espana/
+

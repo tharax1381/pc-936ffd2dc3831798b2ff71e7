@@ -1,0 +1,371 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Grok 5 and River-1-Base (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+The New York Times: ingenieros de SpaceX usaron Claude para mejorar Grok (WWWhat's new)
+https://wwwhatsnew.com/2026/12/31/spacex-claude-entrenar-grok-destilacion-new-york-times-musk/
+AINews: Qwen Image 3.5 and Qwen Audio 4 (Latent Space)
+https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/
+OpenAI dice haber demostrado la conjetura de Beal (Genbeta)
+https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares
+España presenta su candidatura a una gigafactoría europea de IA (WWWhat's new)
+https://wwwhatsnew.com/2026/12/31/espana-candidatura-gigafactoria-ia-mora-la-nova-eurohpc-lote-2/
+Alibaba Qwen Releases Qwen-Audio-4 (MarkTechPost)
+https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/
+CMU Latent Space Programming (MarkTechPost)
+https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/
+The State of LLMs 2026 (Ahead of AI)
+https://magazine.sebastianraschka.com/p/the-state-of-llms-2026
+
+
+IA práctica
+unkernel (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/31/unkernel/
+Grok 5 and River-1-Base (Simon Willison's Weblog)
+https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+AINews (Latent Space)
+https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/
+Creating Luck, 2026 recap (Latent Space)
+https://latent.space/p/2026-recap/
+
+
+Elon Musk
+Tesla flexes Optimus Gen 3 autonomy (Teslarati)
+https://www.teslarati.com/tesla-optimus-gen-3-autonomous/
+Tesla Unveils Optimus 3 Playing Soccer (Not a Tesla App)
+https://www.notateslaapp.com/news/5282/tesla-unveils-optimus-3-playing-soccer-on-its-own-video
+Tesla Acaba De Presentar Optimus Gen 3 (YouTube Radar Robot)
+https://www.youtube.com/watch?v=R9qBYqmqkwM
+Tesla Q4 2026 Deliveries (Not a Tesla App)
+https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2
+Tesla FSD Will Soon Honk (Not a Tesla App)
+https://www.notateslaapp.com/news/5284/tesla-fsd-will-soon-honk-at-other-drivers-and-pedestrians
+Tesla Tap to Go (Teslarati)
+https://www.teslarati.com/tesla-tap-to-go-solved-my-biggest-full-self-driving-complaint-video/
+TAD/FSD en España (YouTube Piltrafilla)
+https://www.youtube.com/watch?v=bU1Hx4w1Ep8
+Trump Signs Law Banning Chinese Cars (InsideEVs)
+https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/
+BYD fabricando en Europa (Motorpasión)
+https://www.motorpasion.com/industria/al-querer-fabricar-sus-coches-europa-byd-se-enfrenta-a-problema-que-quiza-no-habia-anticipado
+Electric truck fleet (Electrek)
+https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/
+Batería del Model S (Motorpasión)
+https://www.motorpasion.com/videos-de-coches/telsa-le-pedian-12-000-euros-cambiar-bateria-su-model-s-taller-independiente-se-ha-arreglado-500
+Track Package Model 3 (Not a Tesla App)
+https://www.notateslaapp.com/news/5283/tesla-launches-new-track-package-for-model-3-performance-price-specs
+Consumer Reports (Teslarati)
+https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/
+Toyota Motomachi (Motorpasión)
+https://www.motorpasion.com/toyota/mayor-fabricante-coches-mundo-va-a-cerrar-sus-fabricas-historicas-durante-casi-cinco-anos
+Carreras de camiones (Motorpasión)
+https://www.motorpasion.com/furgonetas-y-caravanas/eeuu-embargo-petroleo-limito-camiones-a-88-km-h-camioneros-respondieron-metieron-sus-camiones-circuito-1979
+
+
+Apple
+Why You Should Update Your iPhone Software (MacRumors)
+https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/
+Apple stock closes 2026 up 24% (9to5Mac)
+https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/
+La RAM seguirá disparada en 2027 (Applesfera)
+https://www.applesfera.com/apple-1/ram-seguira-disparada-2027-mala-senal-para-proximo-iphone
+El último de la fila (Loop Infinito, Xataka)
+https://www.ivoox.com/ultimo-fila-audios-mp3_rf_186095290_1.html
+El Control de Cámara (Applesfera)
+https://www.applesfera.com/rumores/control-camara-ha-sido-chof-apple-parece-haberse-dado-cuenta
+iPhone 20 Pro optical trick (MacRumors)
+https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/
+Apple Wish List for 2027 (MacRumors)
+https://www.macrumors.com/guide/2027-apple-wishlist/
+Office Mac updates (MacRumors)
+https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/
+MacBook Pro obsolete (9to5Mac)
+https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/
+Dutch court and Rave (MacRumors)
+https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/
+Apple and OpenAI documents (9to5Mac)
+https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/
+Car Keys (9to5Mac)
+https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/
+Siri settlement (MacRumors)
+https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/
+ChatGPT iPhone apps (MacRumors)
+https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/
+BeOS theme (MacRumors)
+https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/
+
+
+Apps iOS y macOS
+ChatGPT Desktop uploads local code (Mooth)
+https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
+Claude Sift Beacon Evidence (GitHub, Hacker News)
+https://github.com/DavidBellamy/claude-sift-beacon-evidence
+Most frontier labs are tracking you (Awful AI Tools)
+https://awfulaitools.com/blog
+WhatsApp's metadata collection (Symbolic Software)
+https://symbolic.software/blog/2026-12-30-whatsapp/
+Good Enough Local Inference on Mac (Nightwatch)
+https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
+Elite Hoops (RevenueCat Blog)
+https://www.revenuecat.com/blog/growth/jordan-morgan-elite-hoops-launched-christmas-special-2026
+Performance Prompts (Brendan Gregg)
+https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+picgrep (GitHub)
+https://github.com/sunmodza/picgrep
+Unsloth Creative Studio (Product Hunt)
+https://www.producthunt.com/products/unsloth
+Ley de mercados de predicción (Yahoo Finance)
+https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
+Spambots (fedia.io)
+https://fedia.io/m/fediverse@lemmy.world/t/4716636
+
+
+Side hustles
+French founders are rich on paper (Pieter Levels)
+https://levels.io/french-founders-prefer-not-spending
+
+
+Inversiones
+El Ibex cierra con una subida del 12,8% (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html
+El precio del petróleo repunta (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html
+Cómo invertir en 2027 (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-31/como-invertir-en-2027-diversificacion-y-sectores-defensivos-para-un-ano-exigente-en-bolsa.html
+Bitcoin battles for $50K (Cointelegraph)
+The trader nº187 (Pablo Gil)
+https://podcasters.spotify.com/pod/show/pablo-gil-trader/episodes/The-trader-n187-e3vg81g
+OpenAI lost more money (24/7 Wall St.)
+https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/
+Ethereum researcher warning (Cointelegraph)
+Fake Android VPN app (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087
+Bittensor security fix (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084
+Crypto VC funding (The Block)
+https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118
+Blumenthal and Polymarket (The Block)
+https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102
+Latvia and Polish firms (Cointelegraph)
+Crypto treasuries into AI (Decrypt)
+https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers
+
+
+Inversiones en seguimiento
+Precios de cierre (entrada/precios.json) y Euríbor (euribor-rates.eu, vía entrada)
+El euríbor despide el año en el 3,335% (Expansión, Google News)
+Bitcoin ETFs (Cointelegraph)
+CryptoQuant outlook (The Block)
+https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106
+ITP en Madrid (El Blog Salmón)
+https://www.elblogsalmon.com/protagonistas/sergio-gutierrez-analista-inmobiliario-a-partir-2027-itp-para-compra-vivienda-usada-baja-6-al-4-para-menores-40-anos-esta-comunidad-autonoma
+Rebaja de carburantes (El Blog Salmón)
+https://www.elblogsalmon.com/protagonistas/juan-carlos-higueras-economista-no-sostenible-prorrogar-ayudas-gobierno-famoso-escudo-social-todo-esto-esta-financiado-deuda-tenemos-bastante
+Subrogación (Rankia)
+Subrogación (HelpMyCash)
+Subrogación (Javi Linares)
+Otras referencias consultadas sin enlace en la entrada: Funcas, Bankinter, CaixaBank Research, Rastreator, Hablando de Hipotecas.
+
+
+Ciencia y Tecnología
+La electricidad en Europa (Xataka)
+https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica
+Una tarde sin sol ni viento (Xataka)
+https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento
+Baterías de Sungrow en Castellón (Xataka)
+https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon
+Paneles de perovskita (Muy Interesante)
+https://muyinteresante.okdiario.com/tecnologia/campo-electrico-capa-uniforme-paneles-perovskita.html
+Amazon's indigenous breads (Ars Technica)
+https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/
+Coffee Break 586 (La Ciencia de la Mula Francis)
+https://francis.naukas.com/2026/12/31/cb-syr-586/
+WASP-107 b (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/planeta-gigante-rejuvenecido-cambio-orbita-estrella.html
+Señal de radio de GJ 725A (Xataka)
+https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto
+Centros de datos en España (Xataka)
+https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos
+Predicciones de Suleyman (Xataka)
+https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena
+Código de Windows 3.1 (Xataka)
+https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm
+Desmán ibérico (Xataka)
+https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion
+Cánceres en un chip (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261230080903.htm
+Carbonero común (Muy Interesante)
+https://muyinteresante.okdiario.com/naturaleza/regulacion-peso-aves-silvestres-frio-depredadores.html
+
+
+Mejora personal
+Repartir la información de casa (Eres Mamá)
+https://eresmama.com/eres-la-unica-persona-que-sabe-donde-esta-todo-en-casa-cambios-para-repartir-esa-responsabilidad/
+La palabra después (Eres Mamá)
+https://eresmama.com/cuando-le-digas-a-tu-hijo-despues-alternativas-para-ayudarlo-a-saber-cuando/
+Cápsula del tiempo (Eres Mamá)
+https://eresmama.com/como-crear-una-capsula-del-tiempo-con-tus-hijos/
+Preguntas que incomodan (El País)
+https://elpais.com/mamas-papas/familia/2026-12-31/tienes-novia-preguntas-que-incomodan-a-los-adolescentes-en-navidad-y-durante-todo-el-ano.html
+Zhuangzi y el trabajo (Xataka)
+https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas
+Ofertas (Lifehacker)
+Lola Herrera (Genbeta)
+https://www.genbeta.com/celebrities/lola-herrera-91-anos-jubilacion-uno-cuando-se-jubila-necesita-tener-algo-que-no-sea-ir-a-benidorm-a-bailar
+
+
+Aeronáutica y Espacio
+Expedition 75 en diciembre (NASASpaceFlight)
+https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/
+Artemis III SLS Short Stack (NASA)
+https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/
+NASA Authorization Act (SpacePolicyOnline)
+https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/
+ADS-B In (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/
+Vuelo supersónico (FlightGlobal)
+https://www.flightglobal.com/aerospace/2026/12/us-moves-step-closer-to-overturning-supersonic-flight-ban/
+Turkish Airlines A350 (FlightGlobal)
+https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/
+Arancel a Embraer (AeroTime)
+https://www.aerotime.aero/articles/us-airlines-trump-drop-10-percent-tariff-embraer-jets
+Accidente en Cuenca (AeroTime)
+https://www.aerotime.aero/articles/king-air-crash-ecuador-cuenca-airport-two-killed
+Starlink en Ucrania (Defense News)
+https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/
+Cabezas nucleares chinas (TWZ)
+https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why
+Launch-on-warning (Defense News)
+https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/
+Bangladesh J-10CE (Defensa.com)
+http://www.defensa.com/africa-asia-pacifico/bangladesh-compra-20-cazas-j-10ce-china-acompana-entrenamiento
+T129 ATAK (Defensa.com)
+http://www.defensa.com/africa-asia-pacifico/banglades-dotara-seis-helicopteros-ataque-t129-atak-turkish
+DARPA y asteroides (Defense News)
+https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/
+Avión danés (Defensa.com)
+http://www.defensa.com/espana/avion-danes-patrulla-mediterraneo-espanol-plenas-navidades
+Rocket Lab (Microsiervos)
+http://www.microsiervos.com/archivo/espacio/rocket-lab-otro-ano-record-con-26-lanzamientos.html
+Skywatching January 2027 (NASA)
+https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/
+APOD A Year of Launches (NASA)
+https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/
+
+
+Simulación CAE y FEM
+Grok 5 (SpaceXSI)
+https://spacexsi.com/news/grok-5
+CMU Latent Space Programming (MarkTechPost)
+https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/
+Luz en el útero (Muy Interesante)
+https://muyinteresante.okdiario.com/ciencia/cuanta-luz-llega-interior-utero-humano.html
+
+
+Fútbol
+Courtois out three weeks (Managing Madrid)
+https://www.managingmadrid.com/117169/courtois-real-madrid-out-three-weeks-with-ankle-sprain
+Casi un mes sin Courtois (AS)
+https://as.com/futbol/primera/alarma-con-courtois-f202612-n/
+Mazazo para Endrick (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/31/mazazo-endrick.html
+Endrick out four months (Managing Madrid)
+https://www.managingmadrid.com/117179/official-endrick-out-four-months-with-foot-fracture
+Oficial JJ Gabriel (AS)
+https://as.com/futbol/primera-rfef/oficial-jj-gabriel-al-real-madrid-f202612-n/
+Rodrygo (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/31/rodrygo-me-veo-motivado-volver-jugador-conocio-madridismo.html
+Regreso a los entrenamientos (Managing Madrid)
+https://www.managingmadrid.com/real-madrid-cf-news/117163/real-madrid-return-to-training-after-the-christmas-break
+Europa y la reventa (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268720/europa-anuncia-tolerancia-cero-reventa-duelo-madrid.html
+Socios expulsados (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html
+Joan García (AS)
+https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n/
+Mercado de invierno (Marca)
+https://www.marca.com/futbol/primera-division/2026/12/31/mercado-fichajes-invierno-2027-liga-ea-sports.html
+38 fichajes para enero (AS)
+https://as.com/futbol/primera/38-fichajes-para-enero-f202612-n/
+Rubí Blanc (AS)
+https://as.com/futbol/primera/rubi-blanc-es-mas-dificil-el-futbol-que-perseguir-el-narcotrafico-f202612-n/
+
+
+Cine y series
+El cine español en 2026 (Espinof)
+https://www.espinof.com/cine-espanol/ano-bola-negra-10-peliculas-espanolas-taquilleras-2026
+Las mejores películas de 2026 (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000235617/
+Doomsday 700M (Deadline)
+https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/
+Steve Rogers en Doomsday (Espinof)
+https://www.espinof.com/directores-y-guionistas/marvel-tenia-otros-planes-para-steve-rogers-vengadores-doomsday-kevin-feige-explica-cambio
+Iger deja Disney (Deadline)
+https://deadline.com/2026/12/disney-bob-iger-era-ends-1237260913/
+Netflix en bolsa (The Hollywood Reporter)
+https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004/
+Media Stocks 2026 (Deadline)
+https://deadline.com/2026/12/media-stocks-2026-winners-losers-1237254329/
+Caroline Thompson (IndieWire)
+https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/
+Louis Pérez (Variety)
+https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295/
+Kiefer Sutherland (The Hollywood Reporter)
+https://www.hollywoodreporter.com/news/general-news/kiefer-sutherland-charged-l-a-ride-share-driver-altercation-1236788327/
+A24 Los Feliz (IndieWire)
+https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/
+Estudio USC (IndieWire)
+https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/
+Chappell Roan (Variety)
+https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/
+Lana Del Rey (The Hollywood Reporter)
+https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041/
+Tom Hanks (Espinof)
+https://www.espinof.com/actores-y-actrices/todas-demas-peliculas-palidecen-a-su-lado-tom-hanks-afirma-que-mayor-obra-maestra-historia-cine
+Tommy Lee Jones (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000239515/
+
+
+Política en España
+Ronda de contactos de Feijóo (Europa Press)
+https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html
+Cumbre de Guernica y plantones (El Español)
+https://www.elespanol.com/espana/politica/20261231/feijoo-choca-muro-izquierda-radical-arropa-bildu-compromis-bng-erc-plantaran-colau-piensa/1003744512896_0.html
+El PSOE y el acuerdo con Vox (Europa Press)
+https://www.europapress.es/nacional/noticia-psoe-acudira-ronda-feijoo-pregunta-hablaran-si-desconoce-acuerdo-vox-20261231124552.html
+Posible pacto sin entrar al Gobierno (El Independiente)
+https://www.elindependiente.com/espana/2027/01/01/posible-pacto-pp-vox-sin-entrar-gobierno-abascal-espejo-rivera-cs-2016/
+Mensaje de Ayuso (ABC)
+https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html
+Mensaje de Moreno (El Español)
+https://www.elespanol.com/espana/andalucia/20261231/moreno-pide-dejar-broncas-politicas-reclama-nuevo-gobierno-recuperar-confianza-ave/1003744513259_0.html
+Mensaje de Guardiola (ABC)
+https://www.abc.es/espana/extremadura/guardiola-pide-segunda-transicion-espana-superar-crispacion-20261231235759-nt.html
+Rueda (Libertad Digital)
+https://www.youtube.com/watch?v=NuYyAtevSug
+Mañueco (Libertad Digital)
+https://www.youtube.com/watch?v=rtfLLG_2tr4
+Barones ante mayo (El Mundo)
+https://www.elmundo.es/espana/2026/12/31/6b369c59e4d4d86c618b4574.html
+Optimismo ante el cambio (El Español)
+https://www.elespanol.com/espana/politica/20261231/cambio-desata-optimismo-vuelco-historico-creen-politica-mejorara-sacan-puntos-no/1003744512127_0.html
+Tribunales en 2027 (El Independiente)
+https://www.elindependiente.com/espana/2027/01/01/los-tribunales-afrontan-2027-con-la-amenaza-de-la-imputacion-de-sanchez-en-las-cloacas-y-del-psoe-por-financiacion-irregular/
+Supremo y Bolaños (elDiario.es)
+https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html
+Ceuta, pérdidas (El Español)
+https://www.elespanol.com/espana/politica/20261231/invasion-ceuta-acumula-millones-perdida-euros-dia-caida-pib/1003744510502_0.html
+Vox y la Iglesia (El País)
+https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html
+Hucha de las pensiones (El Independiente)
+https://www.elindependiente.com/economia/2027/01/01/seguridad-social-recauda-5600-millones-cotizacion-hucha-pensiones-25-2025/
+Elma Saiz (Libertad Digital)
+https://www.youtube.com/watch?v=2vxUJfsCZPg
+Homenaje FINUL (Europa Press)
+https://www.europapress.es/seguridad-y-defensa/noticia-feijoo-rinde-homenaje-militares-libano-concluir-mandato-finul-espana-orgullosa-vosotros-20261231122455.html
+Encuesta sobre Cuba (El Mundo)
+https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html
+Campanadas (OKDiario)
+https://okdiario.com/cool/television/pedroche-chicote-les-cuesta-regalar-100-000-euros-durante-campanadas-como-voy-cobrarlos-21499958
+

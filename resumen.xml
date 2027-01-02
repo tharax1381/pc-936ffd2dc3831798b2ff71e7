@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>Mi resumen en diez minutos</title>
+<link>https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/</link>
+<language>es</language>
+<description>Versión corta diaria.</description>
+<itunes:author>Privado</itunes:author>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<itunes:image href="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/portada2.jpg"/>
+<item>
+<title>2027-01-02 · Versión corta</title>
+<pubDate>Sat, 02 Jan 2027 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20270102</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20270102.mp3" length="3945645" type="audio/mpeg"/>
+<itunes:duration>493</itunes:duration>
+</item>
+<item>
+<title>2027-01-01 · Versión corta</title>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20270101</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20270101.mp3" length="3842733" type="audio/mpeg"/>
+<itunes:duration>480</itunes:duration>
+</item>
+<item>
+<title>2026-12-31 · Versión corta</title>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20261231</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20261231.mp3" length="4359021" type="audio/mpeg"/>
+<itunes:duration>544</itunes:duration>
+</item>
+<item>
+<title>2026-12-30 · Versión corta</title>
+<pubDate>Wed, 30 Dec 2026 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20261230</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20261230.mp3" length="3517485" type="audio/mpeg"/>
+<itunes:duration>439</itunes:duration>
+</item>
+<item>
+<title>2026-12-29 · Versión corta</title>
+<pubDate>Tue, 29 Dec 2026 06:00:00 +0000</pubDate>
+<guid isPermaLink="false">resumen-20261229</guid>
+<enclosure url="https://tharax1381.github.io/pc-936ffd2dc3831798b2ff71e7/resumen/resumen_20261229.mp3" length="4323501" type="audio/mpeg"/>
+<itunes:duration>540</itunes:duration>
+</item>
+</channel>
+</rss>

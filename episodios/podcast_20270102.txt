@@ -1,0 +1,218 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Cinco tecnológicas invertirían en 2027 más que el resto del S&P 500 junto (WWWhat's new) https://wwwhatsnew.com/2027/01/01/prevision-cinco-tecnologicas-gasto-capital-2027-1-2-billones-sp-500/
+AINews: Grok 5 (Latent Space) https://latent.space/p/ainews-grok-5/
+Un robot humanoide aprende solo a encestar (WWWhat's new) https://wwwhatsnew.com/2027/01/01/vesoma-robot-humanoide-aprende-solo-encestar-bola-vaso-24-horas/
+Physical AI's big year (Ars Technica) https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/
+Escritor australiano niega uso de IA (WWWhat's new) https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/
+Sabi Nimbus-1 (MarkTechPost) https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/
+What Is a Distillation Attack (MarkTechPost) https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/
+Lo que va a pasar con la IA en 2027 (YouTube Inteligencia Artificial) https://www.youtube.com/watch?v=Eqn5sJknnjo
+Así sería tu vida si fueras ChatGPT (Desarmando la Máquina) https://www.youtube.com/watch?v=YfIGpvbSqM8
+
+
+IA práctica
+Rio (How to AI) https://ruben.substack.com/p/new
+AINews: Grok 5 (Latent Space) https://latent.space/p/ainews-grok-5/
+Quoting Ben Collins (Simon Willison) https://simonwillison.net/2027/Jan/1/ben-collins/
+
+
+Musk
+Texas Cybercab Crash Report (Not a Tesla App) https://www.notateslaapp.com/news/5287/texas-cybercab-crash-report-police-cite-unsafe-lane-change
+Cybertruck orders (Tesla Oracle) https://www.teslaoracle.com/2027/01/01/tesla-tsla-is-reportedly-canceling-cybertruck-orders-pauses-the-production-line-hikes-cyberbeast-price-by-5k/
+FSD V15.2.1 (Not a Tesla App) https://www.notateslaapp.com/news/5286/whats-new-in-fsd-v1521-faster-parking-speed-improvements-more
+Tesla seat patent (Teslarati) https://www.teslarati.com/tesla-seat-patent-wiring-assembly/
+Wireless charging patent (Not a Tesla App) https://www.notateslaapp.com/news/5285/tesla-patents-hybrid-wireless-charging-system
+Ohio direct sales (InsideEVs) https://insideevs.com/news/820588/ohio-direct-sales-ease-2027/
+Optimus (Mundo en Alerta) https://www.youtube.com/watch?v=uqbf6rVSpt0
+Cadillac Lyriq-V review (Electrek) https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/
+BMW iX3 range test (InsideEVs) https://insideevs.com/news/820533/glc-epa-ix3-range-test/
+Porsche neumáticos (Motorpasión) https://www.motorpasion.com/porsche/experimento-porsche-demostro-cuanto-han-evolucionado-neumaticos-20-anos-coche-17-segundos-rapido
+Pueblo de Arkansas (Motorpasión) https://www.motorpasion.com/seguridad/pueblo-eeuu-recaudo-284-752-dolares-multas-trafico-ano-ahora-policia-vuelve-a-multar-delito-comete
+
+
+Apple
+Plaud data breach (9to5Mac) https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/
+Security Bite December (9to5Mac) https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/
+First new products of 2027 (MacRumors) https://www.macrumors.com/2027/01/01/apple-first-2027-products/
+Apple broke a tradition (MacRumors) https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/
+CarPlay Ultra (MacRumors) https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/
+Siri: a sustaining technology (Asymco) https://asymco.com/2027/01/01/siri-a-sustaining-technology-not-a-business/
+Leave the AI out of email (Six Colors) https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email/
+New Year sale Japan (9to5Mac) https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/
+Three Apple Stores closing (MacRumors) https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/
+Apple Wallet IDs (MacRumors) https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/
+New Year deals (MacRumors) https://www.macrumors.com/2027/01/01/apples-new-year-blowout/
+Apple TV January (9to5Mac) https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/
+Aqara lights (9to5Mac) https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/
+20 Years Ago (MacRumors) https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/
+
+
+Apps
+Travis CI shutting down (Hacker News) https://news.ycombinator.com/item?id=51150413
+Codex Desktop sends raw Git diffs (GitHub) https://github.com/openai/codex/issues/71902
+Newer Claude and user tracking (LessWrong) https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+Toy phone (aaddrick) https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home
+Keeping SSH keys off my laptop (Gavin Carothers) https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/
+Bottleneck is demand (Codemanship) https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
+TRELLIS.3 (Microsoft) https://microsoft.github.io/TRELLIS.3/
+Cadence (GitHub) https://github.com/ianchitdas/Cadence
+DevRevenue (Product Hunt) https://www.producthunt.com/products/devrevenue
+localhost subdomains (charemza.name) https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+OoOpsie (Hacker News) https://ooopsie.dev/
+Anthropic email (Hacker News) https://news.ycombinator.com/item?id=51145835
+
+
+Side hustles
+DevRevenue (Product Hunt) https://www.producthunt.com/products/devrevenue
+Exit taxes (Pieter Levels) https://levels.io/europe-exit-taxes-stop-migration
+Todas estas personas tienen algo en común (Jaime Higuera) https://www.youtube.com/shorts/Y2oVK3PT2OQ
+Hazlo de esta forma (Jaime Higuera) https://www.youtube.com/shorts/tz-XFcESdL8
+Cadence (GitHub) https://github.com/ianchitdas/Cadence
+No hagas caso (Jaime Higuera) https://www.youtube.com/shorts/omV13SZ1j2c
+
+
+Inversiones
+US Bitcoin ETFs annual net outflows (Cointelegraph) https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Mining difficulty (Cointelegraph) https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Quantum computers (Decrypt) https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check
+Satoshi-era wallets (Decrypt) https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026
+Crypto VC 2026 (The Block) https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126
+New Congress (The Block) https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986
+South Korea crypto bill (The Block) https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105
+Prediction markets (The Block) https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911
+Relay exploit (Cointelegraph) https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Debt vs investing (A Wealth of Common Sense) https://awealthofcommonsense.com/2027/01/the-math-of-paying-off-your-debt-vs-investing-in-stocks/
+Muere Julio Segura (Cinco Días) https://cincodias.elpais.com/mercados-financieros/2027-01-01/muere-julio-segura-expresidente-de-la-cnmv-a-los-83-anos.html
+Bitcoin starts 2027 (Cointelegraph) https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Crypto predictions 2026 (Cointelegraph) https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+
+Inversiones en seguimiento
+Testamento (El Blog Salmón) https://www.elblogsalmon.com/protagonistas/david-jimenez-abogado-economista-para-mi-tener-testamento-algo-asi-como-ir-coche-circulando-cinturon-seguridad
+US chip curbs on China (Investing.com) https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685
+
+
+Ciencia y Tecnología
+Chips cuánticos con luz (Muy Interesante) https://muyinteresante.okdiario.com/tecnologia/experimento-conecta-chips-cuanticos-sin-cavidades-opticas.html
+Molecule BRP3 (ScienceDaily) https://www.sciencedaily.com/releases/2026/12/261218221253.htm
+Alemania y el gas (Xataka) https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas
+Bacterias y relojes celulares (Ars Technica) https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/
+Aves palintropiformes (Muy Interesante) https://muyinteresante.okdiario.com/ciencia/descubrimiento-aves-prehistoricas-palintropiformes-cretacico-dinosaurios.html
+Calamar prehistórico (Ars Technica) https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/
+Vórtices en burbujas (Ars Technica) https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/
+Queens of Code (Ars Technica) https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/
+Robotaxis Ioniq 5 (Muy Interesante) https://muyinteresante.okdiario.com/actualidad/hyundai-ioniq-5-robotaxis-sin-conductor-con-uber-en-las-vegas.html
+Ley de IA en China (Xataka) https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica
+Prefijo 400 (Xataka) https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400
+Electrodoméstico con RTX (Xataka) https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar
+Falla de San Jacinto (Muy Interesante) https://muyinteresante.okdiario.com/ciencia/falla-san-jacinto-terremotos-profundos-sin-replicas.html
+Azul en fuegos artificiales (Muy Interesante) https://muyinteresante.okdiario.com/ciencia/quimica-pirotecnia-verde-dificultad-color-azul.html
+The Broomway (Xataka) https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro
+
+
+Mejora personal
+Decir no a los niños (Xataka) https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta
+Juegos de construcción (Eres Mamá) https://eresmama.com/5-habilidades-que-tu-hijo-desarrolla-con-los-juegos-de-construccion/
+IPP Podcast 35 (Sergio Fernández) https://www.ivoox.com/tu-infancia-sigue-dirigiendo-tu-vida-aunque-no-audios-mp3_rf_186165193_1.html
+Great first impression (Fast Company) https://www.fastcompany.com/91661959/how-to-make-a-great-first-impression-according-to-science?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss
+Cuentas en pareja (El Blog Salmón) https://www.elblogsalmon.com/economia-domestica/expertos-financieros-coinciden-parejas-deben-mantener-sus-cuentas-bancarias-separadas-abrir-para-gastos-comunes
+Cuenta de ahorro de un niño (Genbeta) https://www.genbeta.com/espana/hacienda-confirma-que-ingresar-dinero-cuenta-ahorro-nino-donacion-que-hay-que-declarar-cada-aportacion
+Quoting Ben Collins (Simon Willison) https://simonwillison.net/2027/Jan/1/ben-collins/
+
+
+Aeronáutica y Espacio
+US, Israel launch new airstrikes (Defense News) https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/
+Reanudan los ataques contra Irán (Aviacionline) https://www.aviacionline.com/espanol/defensa/estados-unidos-e-israel-reanudan-los-ataques-contra-iran-y-amenazan-con-ampliar-la-guerra_a6b3844628d41f216bcef819d
+New wave of strikes (Breaking Defense) https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/
+Aerolíneas que dejaron de volar (Aviacionline) https://www.aviacionline.com/espanol/aviacion-comercial/de-spirit-a-flybondi-las-aerolineas-que-dejaron-de-volar-en-2026_a6b379db98d41f216bce8af03
+Abrams M1E3 (Defensa.com) http://www.defensa.com/otan-y-europa/ejercito-estadounidense-ya-tiene-primer-carro-combate-abrams
+Iron Dome (Defensa.com) http://www.defensa.com/africa-asia-pacifico/israel-prueba-sistema-iron-dome-mejorado-lecciones-guerra-frente
+Decisiones del próximo ministro (Defensa.com) http://www.defensa.com/espana/programa-avion-combate-6a-generacion-f-35-otras-decisiones-nuevo
+Feliz 2027 (Eureka) https://danielmarin.naukas.com/2027/01/01/eureka-les-desea-un-feliz-2027/
+LATAM Piura y Tumbes (Aviacionline) https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/peru/latam-airlines-une-piura-y-tumbes-con-vuelos-gratuitos-para-afectados-por-las-lluvias-en-peru_a6b3796cc8d41f216bce859d0
+Bangladesh J-10CE (Defensa.com) http://www.defensa.com/africa-asia-pacifico/bangladesh-compra-20-cazas-j-10ce-china-acompana-entrenamiento
+Escribano K2 (Defensa.com) http://www.defensa.com/industria/torres-rws-espanola-escribano-carros-combate-k2-coreanos
+Aerolíneas Argentinas Cartagena (Aviacionline) https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/argentina/aerolineas-argentinas-inauguro-sus-vuelos-a-cartagena_a6b37d0d48d41f216bceb3493
+Paraguay (Aviacionline) https://www.aviacionline.com/espanol/aviacion-comercial/latinoamerica-y-el-caribe/paraguay/el-trafico-aereo-de-paraguay-crecio-un-8-en-2026-y-marco-un-nuevo-maximo-historico_a6b37f23c8d41f216bcec5209
+Croatia Airlines (FlightGlobal) https://www.flightglobal.com/airlines/2027/01/croatia-airlines-set-to-be-absorbed-into-consolidated-transport-group/
+Portal de datos (Aviacionline) https://www.aviacionline.com/espanol/aviacion-comercial/aviacionline-lanzo-su-portal-de-datos-de-la-industria-aerea-con-acceso-libre-y-sin-registro_a6b378dec6815c66609a6e458
+2027 and Still Counting (NASA) https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/
+
+
+Simulación CAE FEM
+SketchUp, V-Ray e IA (Jacobsen3D) https://www.youtube.com/watch?v=BZxPHV-PcfU
+Mejorar un render con IA (Jacobsen3D) https://www.youtube.com/watch?v=sCZ_dhNU3Fs
+Primer render con IA (Jacobsen3D) https://www.youtube.com/watch?v=kjA5jc-KrZM
+TRELLIS.3 (Microsoft) https://microsoft.github.io/TRELLIS.3/
+OoOpsie (Hacker News) https://ooopsie.dev/
+
+
+Fútbol
+Flick, Eric y Lamine (AS) https://as.com/futbol/primera/flick-eric-esta-disponible-y-lamine-podra-jugar-no-se-si-de-inicio-f202701-n/
+Espanyol y el derbi (AS) https://as.com/futbol/primera/el-espanyol-activa-el-derbi-con-los-valores-del-barca-la-mano-de-messi-y-negreira-f202701-n/
+Trent y las bajas (Marca) https://www.marca.com/futbol/real-madrid/2027/01/01/trent-sigue-entrenarse-mou-le-disparan-bajas.html
+Rodrygo (Marca) https://www.marca.com/futbol/real-madrid/2027/01/01/rodrygo-vuelve-madrid-suyo.html
+Fichar tras Endrick (Mundo Deportivo) https://www.mundodeportivo.com/futbol/real-madrid/20270101/1004268869/real-madrid-utilizar-lesion-endrick-fichar.html
+JJ Gabriel (Managing Madrid) https://www.managingmadrid.com/real-madrid-cf-data-analysis/117197/scouting-report-jj-gabriel-real-madrids-latest-acquisition-from-manchester-united
+Getafe (Managing Madrid) https://www.managingmadrid.com/scouting-real-madrid-competition/117184/scouting-getafe-five-things-you-must-know-before-they-face-real-madrid
+Julián (AS) https://as.com/futbol/en-2027-julian-vuelve-a-la-convocatoria-del-atletico-f202701-n/
+Baena (AS) https://as.com/futbol/2027-empieza-bien-baena-ya-trabaja-sobre-el-cesped-f202701-n/
+Reglamento FIFA (AS) https://as.com/futbol/internacional/al-futbolista-le-cambia-la-vida-desde-hoy-f202701-n/
+Mundial 2030 (AS) https://as.com/futbol/internacional/espana-vs-marruecos-momento-clave-f202701-n/
+Cristiano (AS) https://as.com/futbol/internacional/cristiano-doble-ko-f202701-n/
+Arthur (AS) https://as.com/futbol/internacional/otra-tragedia-en-brasil-muere-arthur-a-los-24-anos-f202701-n/
+Europa y el Madrid (AS) https://as.com/futbol/copa_del_rey/locura-en-la-vila-de-gracia-f202701-n/
+
+
+Cine y series
+Box office 2026 (Deadline) https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/
+MCU 2026 (Deadline) https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/
+How 2026 showed the way forward (IndieWire) https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537/
+Películas más esperadas (SensaCine) https://www.sensacine.com/noticias/cine/noticia-1000237097/
+Most anticipated movies (The Hollywood Reporter) https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/
+Most anticipated films (Variety) https://variety.com/lists/biggest-movies-2027-most-anticipated/
+Horror 2027 (The Hollywood Reporter) https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/
+Series que regresan (SensaCine) https://www.sensacine.com/noticias/series/noticia-1000237281/
+Vikingos (SensaCine) https://www.sensacine.com/noticias/series/noticia-1000237140/
+Animal temporada 2 (SensaCine) https://www.sensacine.com/noticias/series/noticia-1000235473/
+Streaming en enero (Variety) https://variety.com/lists/best-movies-streaming-january-2027/
+Frankenstein Reborn Cut (Espinof) https://www.espinof.com/netflix/ano-despues-se-estrena-netflix-version-definitiva-sus-mejores-peliculas-terror-ciencia-ficcion
+La bola negra (Espinof) https://www.espinof.com/cine-espanol/se-ha-convertido-fenomeno-cine-espanol-ano-ahora-fin-bola-negra-se-estrena-streaming
+Brendan Dassey (Deadline) https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/
+Small Town Trouble (Variety) https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/
+Musk Odyssey (The Hollywood Reporter) https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742/
+Louie Pérez (Deadline) https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/
+Terri White (Deadline) https://deadline.com/2027/01/terri-white-dead-1237261212/
+Rose Bowl (Deadline) https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/
+Rain en Yangon (Variety) https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/
+Anime de invierno (Espinof) https://www.espinof.com/listas/sekiro-one-piece-yuri-verde-ultimo-adios-al-harry-potter-cachas-mucho-series-anime-invierno-2027-que-no-querremos-perdernos
+Abyss (Espinof) https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor
+
+
+Política en España
+Irán responde (The Objective) https://theobjective.com/internacional/2027-01-02/iran-responde-bombardeo-proyectiles-israel/
+PP y Vox, un mes (El Independiente) https://www.elindependiente.com/espana/2027/01/02/pp-vox-mes-negociacion-programa-mitad-fuera-fechas-sin-arquitectura-gobierno/
+Inmigración y vivienda (El Mundo) https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html
+Vox en el Gobierno (El Mundo) https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html
+Investidura y grupos (Europa Press) https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html
+Poder territorial del PSOE (El Mundo) https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html
+Valencia y Canarias (El Independiente) https://www.elindependiente.com/espana/2027/01/02/psoe-salvo-escaso-poder-territorial-batalla-valencia-canarias/
+Poder Judicial (elDiario.es) https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html
+Constitucional y Supremo (elDiario.es) https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html
+Supremo absuelve a un capitán (El País) https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html
+Ciberataque DGT (El País) https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html
+Centro Dramático Nacional (The Objective) https://theobjective.com/cultura/2027-01-01/suspende-venta-de-entradas-teatro-ciberseguridad/
+Motín en Ceuta (El Debate) https://www.eldebate.com/espana/20270101/batalla-campal-centro-acogida-300-internas-dos-vigilantes-acaban-heridos-sofocar-motin_497269.html
+Abascal y Ceuta (Europa Press) https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html
+Sueldos autonómicos (Europa Press) https://www.europapress.es/nacional/noticia-cinco-presidentes-autonomicos-pp-tres-psoe-subiran-sueldo-ano-20270101111447.html
+Terremoto Granada (El Español) https://www.elespanol.com/espana/andalucia/20270101/nuevo-terremoto-granada-seismo-magnitud-sacude-capital-veintena-municipios/1003744513683_0.html
+Incendio Vélez (El Español) https://www.elespanol.com/espana/andalucia/20270101/declarado-incendio-forestal-paraje-velez-benaudalla-granada-primero-ano-andalucia/1003744513681_0.html
+Temporal (20minutos) https://www.20minutos.es/nacional/nevadas-copiosas-fuertes-vientos-lluvias-intensas-este-fin-semana-por-un-frente-frio-que-pondra-alerta-casi-toda-espana_7079664_0.html
+Pollard en la ONU (The Objective) https://theobjective.com/internacional/2027-01-01/la-guyanesa-catherine-pollard-asume-como-secretaria-general-interina-de-la-onu/
+Calendario laboral (20minutos) https://www.20minutos.es/nacional/calendario-laboral-2027-tendra-9-festivos-comunes-toda-espana-con-varios-fines-semana-largos_7079677_0.html
+Plan del Agua (El Mundo) https://www.elmundo.es/comunidad-valenciana/2027/01/01/6b37d219e4d4d8cf398b45aa.html
+Museo de Colón (ABC) https://www.abc.es/espana/cataluna/izquierda-independentismo-revuelven-museo-colon-albiol-20270102015741-nt.html
+Nochevieja en Francia (The Objective) https://theobjective.com/internacional/2027-01-01/incendiados-coches-francia-detenidos/
+

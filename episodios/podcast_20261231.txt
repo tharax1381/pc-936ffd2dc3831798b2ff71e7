@@ -1,0 +1,391 @@
+Fuentes del resumen de hoy, por tema.
+
+IA
+Google confirma que un atacante copió código de dos modelos de Gemini 4 (WWWhat's new)
+https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/
+Quoting Helen Toner (Simon Willison)
+https://simonwillison.net/2026/Dec/30/helen-toner/
+El Congreso de EE. UU. cita a los jefes de la IA (WWWhat's new)
+https://wwwhatsnew.com/2026/12/30/audiencia-ia-congreso-eeuu-9-febrero-altman-amodei-musk-pichai-zuckerberg/
+Guía para la IA 2027 (Monos estocásticos)
+https://cuonda.com/monos-estocasticos/guia-para-la-ia-2027-que-hacer-si-los-agentes-toman-el-control-de-la-empresa-y-te-invitan-a-su-boda
+15 Best Agent Harnesses Compared (MarkTechPost)
+https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/
+SpannerCG (MarkTechPost)
+https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/
+Qwen-Image-3.5 (MarkTechPost)
+https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/
+Commure (Latent Space)
+https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/
+Modelo de IA y cáncer colorrectal (WWWhat's new)
+https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/
+El Test de Turing, episodio 186
+https://podcasters.spotify.com/pod/show/el-test-de-turing/episodes/Opus-5-6-y-Sonnet-5-6-lo-nuevo-de-Claude-y-el-hackeo-a-Google-Ep--186-e3ve3m8
+
+
+IA práctica
+El Test de Turing, episodio 186: Opus 5.6 y Sonnet 5.6
+https://podcasters.spotify.com/pod/show/el-test-de-turing/episodes/Opus-5-6-y-Sonnet-5-6-lo-nuevo-de-Claude-y-el-hackeo-a-Google-Ep--186-e3ve3m8
+Guía para la IA 2027 (Monos estocásticos)
+https://cuonda.com/monos-estocasticos/guia-para-la-ia-2027-que-hacer-si-los-agentes-toman-el-control-de-la-empresa-y-te-invitan-a-su-boda
+Jarvis (Simon Willison)
+https://simonwillison.net/2026/Dec/30/jarvis/
+Quoting Amos Wenger (Simon Willison)
+https://simonwillison.net/2026/Dec/30/amos-wenger/
+AI Engineer Europe: temas de 2027 (Latent Space)
+https://latent.space/p/ainews-gemini-4-breach/
+
+
+Musk
+Cybercab: límites (Electrek)
+https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/
+Mascotas en el Cybercab (Teslarati)
+https://www.teslarati.com/tesla-cybercab-pets-rules-musk/
+Austria y la conducción asistida (Not a Tesla App)
+https://www.notateslaapp.com/news/5279/tesla-fsd-hits-speed-bump-in-austria-despite-eu-approval
+Intervención en Italia (Tesla Oracle)
+https://www.teslaoracle.com/2026/12/29/tesla-fsd-tad-user-faces-safety-critical-intervention-after-15000-km-of-self-driving/
+Giga Shanghai (Not a Tesla App)
+https://www.notateslaapp.com/news/5278/teslas-giga-shanghai-builds-1m-cars-in-a-year-for-the-first-time
+Consumer Reports (Teslarati)
+https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/
+Tesla y la inspección alemana (Auto Rebufo)
+https://www.youtube.com/watch?v=wv9g5drQZ7E
+Ayudas en China (Electrek)
+https://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/
+BYD en España (Electrek)
+https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/
+Puntos de recarga (Motorpasión)
+https://www.motorpasion.com/observatorio-motorpasion/europa-cambia-normas-atencion-piensas-instalar-punto-recarga-para-tu-coche-electrico-casa-2027
+Tesla y Claude (Electrek)
+https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/
+Robot Neo (Radar Robot)
+https://www.youtube.com/watch?v=9U3bXKe9sP0
+Turbina de 25 MW (Electrek)
+https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/
+Cargador en casa (Teslarati)
+https://www.teslarati.com/tesla-fsd-home-charger-option/
+Solar en Pakistán (Motorpasión)
+https://www.motorpasion.com/futuro-movimiento/pakistan-esta-inundando-sus-tejados-paneles-solares-que-ha-hundido-demanda-electrica-red-debajo-niveles-2021
+Monos estocásticos
+https://cuonda.com/monos-estocasticos/guia-para-la-ia-2027-que-hacer-si-los-agentes-toman-el-control-de-la-empresa-y-te-invitan-a-su-boda
+
+
+Apple
+El cable resucita (Loop Infinito, Xataka)
+https://www.ivoox.com/cable-resucita-audios-mp3_rf_186030586_1.html
+iMessage y cifrado poscuántico (9to5Mac)
+https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/
+Apple en 2027 (MacRumors)
+https://www.macrumors.com/guide/what-to-expect-from-apple-2027/
+iPhone 20 Pro de titanio (MacRumors)
+https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/
+iOS 28 (9to5Mac)
+https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/
+Fotos en iOS 27.3 (Applesfera)
+https://www.applesfera.com/ios/ios-27-3-esconde-funcion-muy-util-que-apple-todavia-tiene-apagada
+Mozilla y la DMA (9to5Mac)
+https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/
+Cuota en Brasil (9to5Mac)
+https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/
+Brecha en 37signals (9to5Mac)
+https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+Cambios en Gmail (Applesfera)
+https://www.applesfera.com/general/oficial-nuevas-normas-gmail-2027-eliminacion-funcion-enviar-recibir-correos-cuentas-externas
+Apple One de regalo (Applesfera)
+https://www.applesfera.com/servicios-apple/has-estrenado-iphone-ipad-mac-estas-navidades-apple-te-debe-regalo
+Verificación de edad (9to5Mac)
+https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/
+Siri Recap y accesibilidad (Curb Cuts)
+https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe
+Lidcordion (MacRumors)
+https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/
+
+
+Apps
+Ladybird para Windows (Ladybird)
+https://ladybird.org/posts/windows-alpha/
+Withings (soporte oficial)
+https://support.withings.com/hc/en-us/community/posts/54581480694033
+Transiciones criptográficas (NIST)
+https://csrc.nist.gov/projects/crypto-transitions
+Beating Neural Nets with Code
+https://trinkle23897.github.io/beating-neural-nets/
+Derecho a hablar con un humano (Washington Post)
+https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/
+Webs cerradas por vacaciones (Adrian Krebs)
+https://www.adriankrebs.ch/blog/holiday-shutdowns/
+IBM y los visados (Law Commentary)
+https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline
+Vision Pro 2026 (Birchtree)
+https://birchtree.me/apples-2026-report-card-vision-pro/
+AI USB Hub (Product Hunt)
+https://www.producthunt.com/products/ai-usb-hub
+RSS (chrs.wales)
+https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
+
+
+Side hustles
+How Sarah Bond Grew Her Website Traffic (Niche Pursuits)
+https://www.nichepursuits.com/sarah-bond/
+
+
+Inversiones
+Actas de la Fed (Cointelegraph)
+https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Robos récord (The Block)
+https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701
+Coinbase (Cointelegraph)
+https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Bittensor (Cointelegraph)
+https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Plazo fiscal europeo (Cointelegraph)
+https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Vantage vs VT Markets (Finantres)
+https://finantres.com/vantage-vs-vt-markets/
+Mega OPV (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-30/2026-el-ano-en-el-que-las-mega-opv-cambiaron-las-reglas-del-juego.html
+SpaceX en bolsa (Decrypt)
+https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok
+Kering (Cinco Días)
+https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html
+Mercados de predicción (The Block)
+https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058
+Euro digital (Cinco Días)
+https://cincodias.elpais.com/criptoactivos/2026-12-30/el-tortuoso-camino-del-euro-digital-la-apuesta-de-europa-para-ganar-autonomia-en-los-pagos.html
+Satoshi (Cointelegraph)
+https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+
+
+Inversiones en seguimiento
+Aviso sobre algoritmos (Cointelegraph)
+https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Ataque a curvas elípticas, sin verificar (Cointelegraph)
+https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+Cuentas de Ethereum (The Block)
+https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064
+El Ibex y la Fed (finanzas.com)
+https://www.finanzas.com/ibex-35/ibex-35-tira-toalla-rally-navidad.html
+Subrogación (Rankia)
+Subrogación (HelpMyCash)
+Subrogación (Javi Linares)
+
+
+Ciencia y Tecnología
+Observatorio Vera C. Rubin (Microsiervos)
+http://www.microsiervos.com/archivo/ciencia/inaugurado-observatorio-vera-rubin.html
+IA local y nube (Microsiervos)
+http://www.microsiervos.com/archivo/ia/ia-local-portatil-velocidad-nube.html
+Ataque a la DGT (Xataka)
+https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia
+Brecha en Hacienda (Xataka)
+https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento
+Portátiles Asus (Hipertextual)
+https://hipertextual.com/hardware/vulnerabilidad-touchpad-portatiles-asus/
+Balance climático (MIT Technology Review)
+https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
+Análisis de sangre para Alzheimer (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261229020635.htm
+Ejercicio y memoria (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261219225148.htm
+Gigafactoría en Tarragona (Xataka)
+https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona
+Metros y tranvías (Xataka)
+https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla
+IRIDE (Xataka)
+https://www.xataka.com/espacio/europa-acaba-dar-salto-para-vigilar-tierra-constelacion-iride-puede-ver-noche-a-traves-nubes
+Vida en Marte (ScienceDaily)
+https://www.sciencedaily.com/releases/2026/12/261230080907.htm
+Adopciones en Corea (Xataka)
+https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera
+Bateristas (Ars Technica)
+https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/
+
+
+Mejora personal
+How to do a year-end review (Fast Company)
+https://www.fastcompany.com/91652712/how-to-do-a-year-end-review-when-you-cant-remember-most-of-your-year?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss
+Acknowledging and Creating (Getting Things Done)
+https://gettingthingsdone.com/2026/12/acknowledging-2025-creating-2026/?utm_source=rss&utm_medium=rss&utm_campaign=acknowledging-2025-creating-2026
+Three years, three words (Jeroen Sangers)
+https://jeroensangers.com/2026/12/30/three-years-three-words-buiten.html
+Termostato inteligente (Lifehacker)
+https://lifehacker.com/home/is-smart-thermostat-worth-it?utm_medium=RSS
+Aislar ventanas (Lifehacker)
+https://lifehacker.com/home/how-to-insulate-your-windows-for-winter-without-replacing-them?utm_medium=RSS
+Memes de 2026 (Lifehacker)
+https://lifehacker.com/entertainment/top-memes-of-2026?utm_medium=RSS
+
+
+Aeronáutica y Espacio
+El panorama espacial en 2026 (Eureka)
+https://danielmarin.naukas.com/2026/12/31/el-panorama-espacial-en-2026/
+PLD Space completa tres MIURA 5 (Actualidad Aeroespacial)
+https://actualidadaeroespacial.com/pld-space-completa-tres-miura-5-y-prepara-su-primer-vuelo-para-2027/
+Artemis III tanking test (NASA)
+https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/
+Fuelling of Starliner commences (FlightGlobal)
+https://www.flightglobal.com/space/2026/12/fuelling-of-starliner-spacecraft-commences-as-january-launch-window-nears/
+ROTOR Act (FlightGlobal)
+https://www.flightglobal.com/ops-safety/2026/12/homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision/
+FAA orders Boeing 757 wing inspections (AeroTime)
+https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets
+Sri Lanka pilotless air taxis (AeroTime)
+https://www.aerotime.aero/articles/sri-lanka-pilotless-air-taxis-ehang-commercial-flights
+Air Europa y AerCap (Aviacionline)
+https://www.aviacionline.com/espanol/aviacion-comercial/espana/air-europa-tendra-el-50-de-un-joint-venture-con-aercap-para-financiar-hasta-17-airbus-a350-900_a6b35737a81a7620217caa5c3
+Icelandair A321XLR (FlightGlobal)
+https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/
+MRTT+ en Getafe (Defensa.com)
+http://www.defensa.com/industria/primer-airbus-a330-800-transformara-mrtt-version-dotara-espana
+SKY Airline (Aviacionline)
+https://www.aviacionline.com/espanol/aviacion-comercial/sky-airline-mantiene-sus-siete-a321neo-y-responde-al-rumor-de-un-traspaso-a-vietnam_a6b357acf81a7620217cb9c94
+Turkey S-400 (Breaking Defense)
+https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/
+Europe's 2026 defense winners (Defense News)
+https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/
+M1E3 Abrams (Defense News)
+https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/
+X-Bat tethered test (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/
+Taiwanese F-16 collision (FlightGlobal)
+https://www.flightglobal.com/defence/2026/12/taiwanese-f-16s-damaged-in-taxi-collision-at-arizonas-tucson-international-airport/
+Woven fabric for high oxygen (NASA)
+https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/
+
+
+Simulación 3D, CAE y FEM
+Mode Analysis for Electromagnetic Waveguides (COMSOL Blog)
+https://www.comsol.com/blogs/mode-analysis-for-electromagnetic-waveguides-in-comsol
+2026 NASA Engineering and Safety Center Honor Awards (NASA)
+https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/
+
+
+Fútbol
+Bellingham, seis años más (AS)
+https://as.com/futbol/bellingham-seis-anos-mas-f202612-n/
+Bellingham contract extension report (Managing Madrid)
+https://www.managingmadrid.com/117143/bellingham-real-madrid-contract-extesion-news-2026-rumors
+Los otros no del Real Madrid para enero (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268443/otros-no-real-madrid-enero.html
+Milan still interested in Endrick (Managing Madrid)
+https://www.managingmadrid.com/117140/milan-endric-rumors-reports-2026
+Konaté, un fichaje redondo (Marca)
+https://www.marca.com/futbol/real-madrid/2026/12/30/konate-fichaje-redondo.html
+Vinicius (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268226/vinicius.html
+El consejo de Rio Ferdinand al Arsenal (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268345/consejo-rio-ferdinand-arsenal-asumiria-riesgo-vinicius.html
+Mourinho vuelve sin treguas (AS)
+https://as.com/futbol/primera/mourinho-vuelve-sin-treguas-f202612-n/
+Entrenamiento ante socios (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268467/real-madrid-entrenara-socios-di-stefano.html
+Thiago Pitarch (Marca)
+https://www.marca.com/futbol/racing-santander/2026/12/30/thiago-pitarch-mi-salida-mejor-dos-partes.html
+Iraola aplasta a Emery (AS)
+https://as.com/futbol/internacional/iraola-aplasta-a-emery-f202612-n/
+Otro Rashford, otro United (AS)
+https://as.com/futbol/internacional/otro-rashford-otro-united-f202612-n/
+Chelsea (AS)
+https://as.com/futbol/internacional/del-otro-zidane-a-una-bomba-de-140m-f202612-n/
+Adiós 2026, adiós Arbeloa (AS)
+https://as.com/futbol/internacional/adios-2026-adios-arbeloa-f202612-n/
+Récord de lesiones en LaLiga (AS)
+https://as.com/futbol/primera/record-de-lesiones-en-laliga-f202612-n/
+Alexia y el London City (AS)
+https://as.com/futbol/femenino/la-llegada-de-alexia-dispara-al-london-city-f202612-n/
+Mercado de LaLiga en enero (Marca)
+https://www.marca.com/futbol/primera-division/2026/12/30/mercado-fichajes-busca-equipo-laliga-enero.html
+Bernabéu y Mundial 2030 (Managing Madrid)
+https://www.managingmadrid.com/real-madrid-cf-news/117137/real-madrid-have-no-plans-to-withdraw-the-bernabeu-from-the-2030-world-cup-report
+Diógenes Vinicius (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268352/real-madrid-lamenta-fallecimiento-diogenes-vinicius.html
+Reto de los jugadores (Mundo Deportivo)
+https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268340/curioso-reto-jugadores-real-madrid.html
+
+
+Cine y series
+Streaming Report Cards 2026 (Deadline)
+https://deadline.com/2026/12/streaming-service-report-cards-2026-1237259185/
+Netflix Christmas Day NFL (The Hollywood Reporter)
+https://www.hollywoodreporter.com/tv/tv-news/netflix-christmas-day-nfl-showdown-bills-broncos-ratings-1236787651/
+Dune: Part Three (The Hollywood Reporter)
+https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-box-office-400-million-part-two-1236786852/
+Specialty box office preview (Deadline)
+https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/
+Licántropo (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000239080/
+Box office 2027 (Deadline)
+https://deadline.com/2026/12/box-office-2027-preview-1237259239/
+Italian box office (Deadline)
+https://deadline.com/2026/12/italy-2026-box-office-odyssey-1237260261/
+Primetime en Prime Video (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000239397/
+Mejores series de 2026 (SensaCine)
+https://www.sensacine.com/noticias/series/noticia-1000237774/
+Marvel Canon Map (Espinof)
+https://www.espinof.com/directores-y-guionistas/18-anos-mcu-marvel-studios-esta-desarrollando-canon-map-herramienta-que-deberia-haber-estado-ahi-primer-momento
+James Cameron lawsuit (Variety)
+https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/
+Nick Park knighted (Variety)
+https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/
+El gigante de hierro (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000239401/
+The Rookie temporada 9 (SensaCine)
+https://www.sensacine.com/noticias/series/noticia-1000239391/
+Vaya tropa (SensaCine)
+https://www.sensacine.com/noticias/cine/noticia-1000239358/
+Rose Parade postponed (Deadline)
+https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/
+Audiencias 2026 (SensaCine)
+https://www.sensacine.com/noticias/series/noticia-1000239394/
+Sidney Kimmel (Deadline)
+https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/
+Law Roach y Zendaya (Variety)
+https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/
+
+
+Política en España
+Feijóo y la negociación con Vox (elDiario.es)
+https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html
+Clavijo (Europa Press)
+https://www.europapress.es/islas-canarias/noticia-clavijo-dice-feijoo-aun-no-pedido-apoyo-cc-investidura-celebra-haya-nuevo-gobierno-pronto-20261230151629.html
+Presidentes del PP (El Mundo)
+https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html
+Armengol y el calendario del PSOE (elDiario.es)
+https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html
+Moncloa y la visita a la tumba de Azaña (El Español)
+https://www.elespanol.com/espana/politica/20261230/moncloa-justifica-visita-tumba-azana-protesta-feijoo-derogara-ley-memoria-democratica/1003744511362_0.html
+Marcha en Madrid (Europa Press)
+https://www.europapress.es/nacional/noticia-mas-2000-personas-claman-vez-mas-madrid-contra-ataque-eeuu-cuba-trump-amenaza-20261230210112.html
+Protesta en Madrid (El Español)
+https://www.elespanol.com/espana/politica/20261230/psoe-apoya-protesta-favor-castrismo-dictadura-trump-enviando-eurodiputado-cepeda/1003744512116_0.html
+Lula sobre Cuba (The Objective)
+https://theobjective.com/internacional/2026-12-31/lula-justificacion-ataque-eeuu-cuba-irak-2003/
+El Papa sobre Cuba (Libertad Digital)
+https://www.youtube.com/watch?v=IQPd8asw_2g
+Carta al Congreso (The Objective)
+https://theobjective.com/internacional/2026-12-30/trump-carta-congreso-ataque-cuba/
+Ceuta cinco meses después (El Mundo)
+https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html
+Juan Jesús Vivas (El Mundo)
+https://www.elmundo.es/espana/2026/12/30/6b34f4abfc6c83935a8b458c.html
+Marruecos en la instrucción (El Mundo)
+https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html
+El Supremo y Puigdemont (20minutos)
+https://www.20minutos.es/nacional/supremo-no-ve-indicios-delito-sanchez-las-relevaciones-puigdemont-sobre-amnistia_7079187_0.html
+Ataque a la DGT (El País)
+https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html
+Hipotecas y Euríbor (El Independiente)
+https://www.elindependiente.com/espana/2026/12/31/hipotecas-escalada-euribor/
+Gripe (20minutos)
+https://www.20minutos.es/nacional/los-ingresos-hospitalarios-por-gripe-superan-ya-los-ano-pasado-los-contagios-siguen-disparados-entre-menores-plena-navidad_7079131_0.html
+Garzón (elDiario.es)
+https://www.eldiario.es/politica/baltasar-garzon-critica-supremo-incumple-dictamen-onu-descartar-revisar-condena_1_13767083.html
+Querella sobre la dana (Europa Press)
+https://www.europapress.es/comunitat-valenciana/noticia-ts-archiva-querella-contra-fiscal-magistrados-tsjcv-rechazaron-investigar-mazon-dana-20261230144205.html
+Festivos 2027 (20minutos)
+https://www.20minutos.es/nacional/vacaciones-dias-pedir-aprovechar-festivos-puentes_7079177_0.html
+Salvador Bartolozzi (ABC)
+https://www.abc.es/espana/madrid/salvador-bartolozzi-rey-mago-cuentos-20261231002846-nt.html
+
